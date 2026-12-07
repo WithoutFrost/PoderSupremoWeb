@@ -1,10 +1,14 @@
 import { nameClamping } from '../StringUtils';
 import { toast } from 'react-toastify';
 
-export const _NotificationStyle: React.CSSProperties = { width: '35vw', float: 'right', fontSize: '1.2vw' };
+export const _NotificationStyle: React.CSSProperties = {
+    width: 'min(92vw, 380px)',
+    fontSize: '14px',
+    lineHeight: 1.4,
+};
 
 class NotificationHub {
-    public style: React.CSSProperties = { width: '35vw', float: 'right', fontSize: '1.2vw' }
+    public style: React.CSSProperties = _NotificationStyle;
 
     public addedItemNotification(type: string, objectName: string, receiver: string = "lista de poderes do personagem"): void {
 

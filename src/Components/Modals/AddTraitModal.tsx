@@ -14,6 +14,7 @@ interface Props {
 
 export default function AddTraitModal(props: Props){
     const [featDescription, setFeatDescription] = useState<string>(props.sourceList[0].description);
+    const [selectedFeat, setSelectedFeat] = useState<ListedFeat | null>(props.sourceList[0] || null);
     const [baseFeats, setBaseFeats] = useState<Feat[]>(props.characterFeats);
     const [filterList, setFilterList] = useState<Feat[]>(props.filterList);
     const [unavaliableIDs, setUnavaliableList] = useState<number[]>(props.unavaliableItens)
@@ -32,7 +33,18 @@ export default function AddTraitModal(props: Props){
      * Encaminha para ser adicionado a característica em questão.
      * @param {number} featID ID da Característica.
     **/
-    const addFeat = (featID: number) => { props.onSelected(featID); }
+    const addFeat = (featID: number) => {
+        const feat = props.sourceList.find(elem => elem.id === featID);
+        const isMobile = typeof window !== 'undefined' && window.innerWidth <= 768;
+        if (feat) {
+            setFeatDescription(feat.description);
+            setSelectedFeat(feat);
+            if (isMobile) {
+                return;
+            }
+        }
+        props.onSelected(featID);
+    }
 
     /**
      * Apresenta a descrição da Característica listada.
@@ -41,6 +53,7 @@ export default function AddTraitModal(props: Props){
     const showDescription = (featID: number): void => {
         let feat: ListedFeat = props.sourceList.find(elem => elem.id === featID)!;
         if (feat === undefined) return;
+        setSelectedFeat(feat);
         setFeatDescription(feat.description);
     }
 
@@ -74,7 +87,21 @@ export default function AddTraitModal(props: Props){
                     (feature: ListedFeat) => <ListedFeatButton key={feature.id} feat={feature} addFeat={addFeat} mouseOver={showDescription} />)}
                 </div>
             </div>
-            <div className="add_trait_wrapper__description" dangerouslySetInnerHTML={htmlText()}/>
+            <div className="add_trait_wrapper__description">
+                {selectedFeat && (
+                    <div className="mobile-preview-bar">
+                        <strong className="mobile-preview-bar__title">{selectedFeat.name}</strong>
+                        <button
+                            type="button"
+                            className="mobile-preview-add-btn"
+                            onClick={() => props.onSelected(selectedFeat.id)}
+                        >
+                            + Adicionar
+                        </button>
+                    </div>
+                )}
+                <div dangerouslySetInnerHTML={htmlText()} />
+            </div>
         </div>
     );
 }

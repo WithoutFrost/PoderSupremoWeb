@@ -1129,6 +1129,104 @@ input:checked + .slider:before {
   font-size: 0.9rem;
 }
 
+/* Botões de Modificadores no Modal "Adicionar Modificadores" */
+.mod_button__block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: 8px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.mod_button__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.625rem;
+  padding-bottom: 0.25rem;
+}
+
+.mod_button__title {
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.mod__cost_field {
+  float: none;
+  padding-right: 0;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.mod_button__description {
+  font-size: 0.875rem;
+  line-height: 1.35;
+  font-family: var(--ff-secondary);
+}
+
+.modType__block {
+  font-size: 1.15rem;
+}
+
+.instaledMod,
+.includedMod,
+.includedMod:hover {
+  font-size: 0.9rem;
+}
+
+.mod_button__description .dangerButton {
+  font-size: 0.875rem;
+  padding: 3px 8px;
+}
+
+/* Poderes Alternativos (desktop + mobile) */
+.altEffect__container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  width: min(86vw, 960px);
+  max-width: 100%;
+}
+
+.altEffect__container .power_element__sectionTitles {
+  font-size: 1.1rem;
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.alternateEffect-listed-grid {
+  width: 100%;
+  margin-right: 0;
+  grid-template-columns: 4.5rem minmax(0, 1fr) 7.5rem;
+  gap: 0.625rem 0.75rem;
+  align-items: center;
+  padding: 0.625rem;
+}
+
+.alternateEffect-listed-grid input[type="checkbox"],
+.alternateEffect-listed-grid input[type="radio"],
+.altEffect__container input[type="checkbox"],
+.altEffect__container input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  accent-color: #ffe600;
+}
+
+/* Barra de confirmação para 2 toques no mobile (oculta no desktop) */
+.mobile-preview-bar,
+.mobile-preview-hint {
+  display: none;
+}
+
 /* Editor de Poder (Modal PowerElement) */
 .powerElement {
   width: min(92vw, 1140px);
@@ -2312,6 +2410,113 @@ input:checked + .slider:before {
     min-width: 30px;
     height: 30px;
     padding: 0 8px;
+  }
+
+  /* Poderes Alternativos no celular */
+  .altEffect__container {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .altEffect__container .power_element__sectionTitles {
+    font-size: 14.5px;
+    padding: 8px 10px;
+  }
+
+  .alternateEffect-listed-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    min-height: 120px;
+    max-height: none;
+    overflow: visible;
+    padding: 8px;
+  }
+
+  .alternateEffect-listed-grid > div:not(.listed_power) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 10px;
+    background: rgba(8, 16, 36, 0.8);
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  /* Modificadores, Poderes, Vantagens e Perícias: 1º toque lê, botão confirma */
+  .mobile-preview-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    position: sticky;
+    top: -10px;
+    margin: -10px -12px 10px;
+    padding: 10px 12px;
+    background: #0c1733;
+    border-bottom: 1px solid rgba(218, 165, 32, 0.55);
+    z-index: 5;
+  }
+
+  .mobile-preview-bar__title {
+    font-size: 15px;
+    color: #ffe600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mobile-preview-add-btn {
+    background: linear-gradient(180deg, #ffe600 0%, #eab308 100%);
+    color: #060b18;
+    border: 1px solid #fef08a;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .mobile-preview-add-btn:disabled {
+    background: #475569;
+    color: #cbd5e1;
+    border-color: #64748b;
+  }
+
+  .mobile-preview-hint {
+    display: block;
+    font-size: 14px;
+    color: #94a3b8;
+    text-align: center;
+    padding: 12px 6px;
+    margin: 0;
+  }
+
+  .mod_button__title,
+  .effect_button__title {
+    font-size: 17px;
+  }
+
+  .mod__cost_field,
+  .mod_button__description,
+  .effect__costPerRank,
+  .effect_button__description {
+    font-size: 13.5px;
+  }
+
+  .add_trait_wrapper__description {
+    padding: 10px 12px;
+    font-size: 14.5px;
+  }
+
+  .Toastify__toast-container {
+    width: 92vw !important;
+    left: 4vw !important;
+    right: 4vw !important;
+    bottom: 12px !important;
   }
 
   #extraction_modal,

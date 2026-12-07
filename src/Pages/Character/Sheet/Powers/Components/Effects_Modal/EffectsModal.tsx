@@ -63,6 +63,11 @@ export default function EffectsModal(props: Props) {
     const [effectTab, setTab] = useState<boolean>(true);
     const [currList, setList] = useState<number>(0);
     const [description, setDescription] = useState<ReactElement|undefined>(<></>);
+    const [selectedPreview, setSelectedPreview] = useState<{
+        key: string;
+        name: string;
+        onConfirm: () => void;
+    } | null>(null);
     const [copiedPower, setCopiedPower] = useState<(Power|undefined)>(GlobalVars._CopiedPower);
 
     const powerList = useMemo(() => {
@@ -109,10 +114,42 @@ export default function EffectsModal(props: Props) {
         return true;
     }
 
-    // Adicionar Efeitos, Poderes e Poderes Copiados.
-    const addPower = (effectID: number) => { props.onSelected(effectID);}
-    const addListedPower = (powerID: number) => { props.onListedSelected(powerID); }
-    const addCopiedPower = () => { props.storeCopiedPower() }
+    // Adicionar Efeitos, Poderes e Poderes Copiados (no celular, 1º toque abre descrição e botão Adicionar).
+    const handleSelectOrAdd = (
+        key: string,
+        name: string,
+        desc: ReactElement | undefined,
+        onConfirm: () => void
+    ) => {
+        const isMobile = typeof window !== 'undefined' && window.innerWidth <= 768;
+        setDescription(desc);
+        setSelectedPreview({ key, name, onConfirm });
+        if (isMobile) {
+            return;
+        }
+        onConfirm();
+    };
+
+    const addPower = (effectID: number) => {
+        const ef = baseEffects.find((e) => e.id === effectID);
+        handleSelectOrAdd(`eff-${effectID}`, ef?.name || 'Efeito', ef?.descriptionElement, () =>
+            props.onSelected(effectID)
+        );
+    };
+    const addListedPower = (powerID: number) => {
+        const pw = powerList.find((p) => p.id === powerID);
+        handleSelectOrAdd(`pwr-${powerID}`, pw?.name || 'Poder', pw?.descriptionElement, () =>
+            props.onListedSelected(powerID)
+        );
+    };
+    const addCopiedPower = () => {
+        handleSelectOrAdd(
+            `copied-${copiedPower?.id ?? 0}`,
+            copiedPower?.name || 'Poder Copiado',
+            copiedPower ? copiedPowerDescriptionElement(copiedPower) : undefined,
+            () => props.storeCopiedPower()
+        );
+    };
 
     const renderCounter  = useRef(0);
     renderCounter.current = renderCounter.current + 1;
@@ -212,7 +249,22 @@ export default function EffectsModal(props: Props) {
             </>}
         </div>
         <aside className="add_trait_wrapper__description">
+            {selectedPreview && (
+                <div className="mobile-preview-bar">
+                    <strong className="mobile-preview-bar__title">{selectedPreview.name}</strong>
+                    <button
+                        type="button"
+                        className="mobile-preview-add-btn"
+                        onClick={selectedPreview.onConfirm}
+                    >
+                        + Adicionar
+                    </button>
+                </div>
+            )}
             {description && <>{description}</>}
+            {!selectedPreview && (
+                <p className="mobile-preview-hint">Toque em um efeito ou poder acima para ler a descrição antes de adicionar.</p>
+            )}
         </aside>
     </div>
     </>);

@@ -140,8 +140,18 @@ export default function ModifiersModal(props: Props) {
     **/
     const addModifier = (modID: number) => {
         let mod: ListedModifier = avaliableModList.find(elem => elem.id === modID)!;
+        if (!mod) return;
+        const isMobile = typeof window !== 'undefined' && window.innerWidth <= 768;
+        if (isMobile) {
+            setHoverM(mod);
+            return;
+        }
         props.onSelected(mod);
     }
+
+    const canAddHoverMod = hoverMod
+        ? !isInvalidMod(localPower, hoverMod.id) && !listContainsModifier(hoverMod)
+        : false;
 
     /**
      * Filtro para lista de Modificadores. 
@@ -188,10 +198,21 @@ export default function ModifiersModal(props: Props) {
                 </div>
             </div>
             <div className="add_trait_wrapper__description">
-                {hoverMod && <>
+                {hoverMod ? <>
+                    <div className="mobile-preview-bar">
+                        <strong className="mobile-preview-bar__title">{hoverMod.name}</strong>
+                        <button
+                            type="button"
+                            className="mobile-preview-add-btn"
+                            disabled={!canAddHoverMod}
+                            onClick={() => canAddHoverMod && props.onSelected(hoverMod)}
+                        >
+                            {canAddHoverMod ? `+ Adicionar` : 'Indisponível'}
+                        </button>
+                    </div>
                     {isInvalidMod(localPower, hoverMod.id) && <h4 className="invalidCell">{whyInvalidMod()}</h4>}
-                </>}
-                <>{hoverMod?.descriptionElement && <>{hoverMod.descriptionElement}</>}</>
+                    {hoverMod.descriptionElement && <>{hoverMod.descriptionElement}</>}
+                </> : <p className="mobile-preview-hint">Toque em um modificador acima para ler sua descrição antes de adicionar.</p>}
             </div>
         </div>
     );

@@ -4,12 +4,34 @@ import ListedExtraSkill from "./ListedExtraSkill";
 
 type selectSkill = { onChange: any }
 
+const SKILL_NAMES: Record<number, string> = {
+    1: 'Especialidade',
+    2: 'Combate À Distância',
+    3: 'Combate Corpo-a-corpo',
+    4: 'Especialidade (FOR)',
+    5: 'Especialidade (VIG)',
+    6: 'Especialidade (AGI)',
+    7: 'Especialidade (DES)',
+    8: 'Especialidade (LUT)',
+    9: 'Especialidade (PRO)',
+    10: 'Especialidade (PRE)',
+};
+
 export default function ExtraSkillsModal(props: selectSkill) {
     const [description, setDescription] = useState<string>("");
+    const [selectedId, setSelectedId] = useState<number | null>(null);
 
-    function selectedSkill (id: number) { props.onChange(id); }
+    function selectedSkill (id: number) {
+        const isMobile = typeof window !== 'undefined' && window.innerWidth <= 768;
+        showDescription(id);
+        if (isMobile) {
+            return;
+        }
+        props.onChange(id);
+    }
 
     function showDescription (id: number): void {
+        setSelectedId(id);
         let noIntDescription: string = _ExtendedSkills[5][1].replace('<p><small>Intelecto – Apenas Treinado</small></p>', '');
         switch(id) {
             default: break;
@@ -83,7 +105,24 @@ export default function ExtraSkillsModal(props: selectSkill) {
                     />
                 </div>
             </div>
-            <div className="add_trait_wrapper__description" dangerouslySetInnerHTML={{__html: description}} />
+            <div className="add_trait_wrapper__description">
+                {selectedId !== null && (
+                    <div className="mobile-preview-bar">
+                        <strong className="mobile-preview-bar__title">{SKILL_NAMES[selectedId] || 'Perícia'}</strong>
+                        <button
+                            type="button"
+                            className="mobile-preview-add-btn"
+                            onClick={() => props.onChange(selectedId)}
+                        >
+                            + Adicionar
+                        </button>
+                    </div>
+                )}
+                <div dangerouslySetInnerHTML={{__html: description}} />
+                {selectedId === null && (
+                    <p className="mobile-preview-hint">Toque em uma perícia acima para ler a descrição antes de adicionar.</p>
+                )}
+            </div>
         </div>
     </>);
 }

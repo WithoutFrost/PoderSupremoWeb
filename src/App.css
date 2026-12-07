@@ -39,7 +39,7 @@ input::-webkit-inner-spin-button {
 }
 
 html {
-  font-size: calc(16px * var(--ui-zoom, 1.45));
+  font-size: calc(16px * var(--ui-zoom, 1));
 }
 
 html, body {
@@ -242,8 +242,8 @@ fieldset {
 ***************************************************/
 
 :root {
-  --menubar-height: 48px;
-  --ui-zoom: 1.45;
+  --menubar-height: 44px;
+  --ui-zoom: 1;
   /**********************************/
   /* Tamanho de Janelas */
   /**********************************/

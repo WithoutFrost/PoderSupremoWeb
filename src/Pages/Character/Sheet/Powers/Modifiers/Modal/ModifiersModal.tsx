@@ -149,10 +149,6 @@ export default function ModifiersModal(props: Props) {
         props.onSelected(mod);
     }
 
-    const canAddHoverMod = hoverMod
-        ? !isInvalidMod(localPower, hoverMod.id) && !listContainsModifier(hoverMod)
-        : false;
-
     /**
      * Filtro para lista de Modificadores. 
      * @param {ListedModifier} modifier O modificador atual na iteração.
@@ -166,6 +162,10 @@ export default function ModifiersModal(props: Props) {
         if(foundAdv === undefined) return false;
         else return true;
     }
+
+    const canAddHoverMod = hoverMod
+        ? !isInvalidMod(localPower, hoverMod.id) && !listContainsModifier(hoverMod)
+        : false;
 
     return(
         <div className="add_trait_modal">

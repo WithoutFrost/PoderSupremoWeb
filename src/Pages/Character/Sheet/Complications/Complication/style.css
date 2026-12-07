@@ -25,7 +25,7 @@
     width: 95%;
     border: 2px solid var(--clr-golden);
     border-radius: 5px;
-    font-size: 1.3vw;
+    font-size: 0.85rem;
 }
 .complication_description__text {
     resize: vertical;

@@ -15,7 +15,7 @@
 .ability_field__header {
     grid-column: span 2;
     text-align: center;
-    font-size: 2vw;
+    font-size: 1.3rem;
     border: 2px solid var(--clr-brd-primary);
     border-radius: 6px;
     color: var(--clr-secondary);
@@ -28,7 +28,7 @@
 .ability_field input[type=number] {
     width: 6vw;
     padding: 1.5vh 0 0 0;
-    font-size: 3vw;
+    font-size: 1.95rem;
     text-align: center;    
     color: var(--clr-primary);
     font-family: var(--ff-abi_num);
@@ -52,7 +52,7 @@
 .ability_field--disabled {
     width: 6vw;
     padding: 1.5vh 0 0 0;
-    font-size: 3vw;
+    font-size: 1.95rem;
     text-align: center;    
     font-family: var(--ff-abi_num);
     border: 0.5px solid white;

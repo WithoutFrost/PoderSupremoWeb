@@ -1129,8 +1129,12 @@ input:checked + .slider:before {
   font-size: 0.9rem;
 }
 
-/* Botões de Modificadores no Modal "Adicionar Modificadores" */
-.mod_button__block {
+/* Padronização unificada de TODOS os botões de lista nos modais de seleção
+   (Poderes, Modificadores, Vantagens e Opções de Poder) */
+.mod_button__block,
+.feat_button__block,
+.opt_button__block,
+.opt_button__block--installed {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
@@ -1138,9 +1142,12 @@ input:checked + .slider:before {
   border-radius: 8px;
   width: 100%;
   flex-shrink: 0;
+  text-align: left;
 }
 
-.mod_button__header {
+.mod_button__header,
+.feat_button__header,
+.opt_button__header {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -1148,20 +1155,26 @@ input:checked + .slider:before {
   padding-bottom: 0.25rem;
 }
 
-.mod_button__title {
+.mod_button__title,
+.feat_button__title,
+.opt_button__title {
   font-size: 1.15rem;
   line-height: 1.2;
 }
 
-.mod__cost_field {
+.mod__cost_field,
+.feat__cost_field {
   float: none;
   padding-right: 0;
   font-size: 0.875rem;
   white-space: nowrap;
   flex-shrink: 0;
+  font-family: var(--ff-secondary);
 }
 
-.mod_button__description {
+.mod_button__description,
+.feat_button__description,
+.opt_button__description {
   font-size: 0.875rem;
   line-height: 1.35;
   font-family: var(--ff-secondary);
@@ -2496,15 +2509,35 @@ input:checked + .slider:before {
   }
 
   .mod_button__title,
-  .effect_button__title {
+  .effect_button__title,
+  .feat_button__title,
+  .opt_button__title {
     font-size: 17px;
   }
 
   .mod__cost_field,
+  .feat__cost_field,
   .mod_button__description,
+  .feat_button__description,
+  .opt_button__description,
   .effect__costPerRank,
   .effect_button__description {
     font-size: 13.5px;
+  }
+
+  /* Equipamentos e Múltiplos Equipamentos no celular */
+  .equip_button_headers {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .equip_button_headers button,
+  .--equip_modal button {
+    font-size: 15px !important;
+    padding: 8px 12px;
+    width: 100%;
   }
 
   .add_trait_wrapper__description {

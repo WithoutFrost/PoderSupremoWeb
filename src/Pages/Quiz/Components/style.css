@@ -21,7 +21,7 @@
 }
 
 .quiz_header__subheader{
-    font-size: 3vw;
+    font-size: 1.95rem;
     font-weight: bold;
     border: var(--brd-style-primary);
     border-radius: 10px;
@@ -43,7 +43,7 @@
 .quiz_header__icon, .quiz_header__icon--selected {
     border: var(--brd-style-primary);
     border-radius: 6px;
-    font-size: 1.1vw;
+    font-size: 0.85rem;
     display: grid;
     align-items: center;
     justify-items: center;

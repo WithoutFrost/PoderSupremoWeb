@@ -11,14 +11,14 @@
 }
 #appVersion__modal span:first-of-type {
     text-align: center;
-    font-size: 2.5vw;
+    font-size: 1.63rem;
     font-weight: bold;
 }
 
 #appVersion__modal p::before { content: "• "; }
-#appVersion__modal p { font-size: 1.3vw; }
+#appVersion__modal p { font-size: 0.85rem; }
 #appVersion__modal summary {
     color: var(--clr-golden);
-    font-size: 2vw;
+    font-size: 1.3rem;
 }
 #appVersion__modal summary:hover { cursor: pointer; }

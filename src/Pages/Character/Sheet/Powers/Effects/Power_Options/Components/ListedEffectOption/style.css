@@ -32,13 +32,13 @@
 .mod__cost_field {
     float: right;
     padding-right: 2vw;
-    font-size: 1.3vw;
+    font-size: 0.85rem;
 }
 /* Descrição dentro do botão */
-.opt_button__description { font-size: 1.1vw; }
+.opt_button__description { font-size: 0.85rem; }
 
 /* Campo com o + ou - do Modificador. */
-.modType__block { font-size: 2vw; }
+.modType__block { font-size: 1.3rem; }
 
 /***********************************/
 /* Opções Base */

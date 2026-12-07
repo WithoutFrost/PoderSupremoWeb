@@ -32,7 +32,7 @@
 }
 
 /* Para botões */
-.listed_power button { font-size: 1.3vw; }
+.listed_power button { font-size: 0.85rem; }
 .listed_power--disabled--invalid, .listed_power--disabled button { font-style: italic; }
 
 /* Nome do Poder */

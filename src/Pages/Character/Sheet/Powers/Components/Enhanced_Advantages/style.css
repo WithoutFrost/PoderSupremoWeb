@@ -3,7 +3,7 @@
     display: grid;
     grid-column: span 5;
     align-content: flex-start;
-    font-size: 1.6vw;
+    font-size: 1.04rem;
     overflow-y: auto;
     border: 2px solid var(--clr-tertiary);
     border-radius: var(--brd-radius-primary);
@@ -11,7 +11,7 @@
     font-family: var(--ff-primary);
 }
 
-.enhanced_advantages_section__table select { font-size: 1.6vw; }
+.enhanced_advantages_section__table select { font-size: 1.04rem; }
 
 .enhanced_adv__sectionTitle {
     display: grid;
@@ -19,7 +19,7 @@
 }
 .enhanced_adv__sectionTitle .power_element__sectionTitles {
     text-align: center;
-    font-size: 2vw;
+    font-size: 1.3rem;
 }
 .enhanced_adv__sectionTitle .power_element__sectionTitles,
 .enhanced_adv__sectionTitle button {

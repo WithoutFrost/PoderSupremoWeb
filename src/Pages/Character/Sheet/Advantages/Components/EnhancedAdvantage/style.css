@@ -2,7 +2,7 @@
     display: grid;
     grid-template-columns: 80% auto;
     grid-column: span 4;
-    font-size: 1.6vw; 
+    font-size: 1.04rem; 
     color: lightblue;
     width: 100%;
 }

@@ -16,7 +16,7 @@
 
 /* Botão de Adicionar Imagens */
 #add_img__bt {
-    font-size: 1.5vw;
+    font-size: 0.98rem;
     width: 50%;
     border-radius: var(--brd-rds-primary);
     align-self: flex-start;
@@ -50,7 +50,7 @@
     width: fit-content;
     border-radius: 6px;
     padding: 0.3vh 0.6vw;
-    font-size: 1vw !important;
+    font-size: 0.85rem !important;
 }
 
 @keyframes gal_scale_in {

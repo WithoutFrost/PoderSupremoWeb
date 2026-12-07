@@ -1,6 +1,6 @@
 .defense__enhanced_ranks {
     cursor: default;
-    font-size: 1.3vw;
+    font-size: 0.85rem;
     font-weight: bold;
     background-color: var(--clr-secondary);
     border-radius: 0 0 20px 20px;

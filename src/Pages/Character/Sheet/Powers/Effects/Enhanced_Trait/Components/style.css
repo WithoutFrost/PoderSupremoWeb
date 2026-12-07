@@ -20,5 +20,5 @@
     align-items: center;
     color: var(--clr-primary);
     font-family: var(--ff-primary);
-    font-size: calc(var(--fs-primary) + 0.5vw);
+    font-size: calc(var(--fs-primary) + 0.25rem);
 }

@@ -17,13 +17,13 @@
     color: var(--clr-body-primary);
     background-image: var(--clr-bg-gradient-top-bot);
     padding: 2%;
-    font-size: 1.5vw;
+    font-size: 0.98rem;
 }
 
 #config_page input, #config_page select {
     border: var(--brd-style-primary);
     border-radius: 5px;
-    font-size: 1.5vw;
+    font-size: 0.98rem;
 }
 #config_page input[type=text], #config_page select {
     min-width: 25vw;
@@ -70,12 +70,12 @@
 .config_option__numberInputBlock input { width: 10vw; }
 .config_option__numberInputBlock button { 
     border: var(--brd-style-primary); 
-    font-size: 1.5vw;
+    font-size: 0.98rem;
 }
 
 /* Campo com as Informações */
 #config_option__info {
-    font-size: 1.2vw;
+    font-size: 0.85rem;
     text-align: left;
 }
 
@@ -84,7 +84,7 @@
     align-self: center;
     text-align: center;
     color: var(--clr-primary);
-    font-size: 2vw;
+    font-size: 1.3rem;
     font-family: var(--ff-primary);
     letter-spacing: 0.5px;
     margin: 2% 0;
@@ -102,17 +102,17 @@
 /* Cabeçalho */
 #config_page__showcase header { 
     font-family: var(--ff-primary); 
-    font-size: 1.35vw;
+    font-size: 0.88rem;
 }
 #config_page__showcase header span {
     color: var(--clr-primary);
-    font-size: 2vw;
+    font-size: 1.3rem;
 }
 
 /* Filtro */
 #config_page__showcase .filter-field { margin: 0.5vh 0; }
 #config_page__showcase .filter-field input {
-    font-size: 1.2vw;
+    font-size: 0.85rem;
     width: 60%;
 }
 #config_page__showcase .filter-field button { width: fit-content; }

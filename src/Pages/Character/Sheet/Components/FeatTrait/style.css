@@ -5,7 +5,7 @@
     align-items: center;
     box-sizing: border-box;
 }
-.feature__name { font-size: 1.6vw; }
+.feature__name { font-size: 1.04rem; }
 .feature__block:hover {
     border-width: 1px;
     border-style: solid;

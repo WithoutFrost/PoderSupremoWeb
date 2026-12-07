@@ -11,17 +11,17 @@
     grid-auto-flow: column; 
     grid-row: span 2;
     column-gap: 0.5vh;
-    font-size: 2vw;
+    font-size: 1.3rem;
 }
 .power_rank__block b { 
     font-family: var(--ff-primary); 
 }
-.power_rank__block .power_rank__total { font-size: 2vw; }
+.power_rank__block .power_rank__total { font-size: 1.3rem; }
 .power_rank__input {
     --moz-appearance: textfield;
     border-radius: 6px;
     border: var(--brd-style-primary);
-    font-size: 4vw;
+    font-size: 2.2rem;
     width: 5vw;
 }
 

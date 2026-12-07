@@ -2,7 +2,7 @@
 /* Aflições */
 /*************************************/
 .affliction__input { 
-    font-size: 1.3vw;
+    font-size: 0.85rem;
     border-radius: var(--brd-rds-primary);
     border: var(--brd-style-primary); 
 }

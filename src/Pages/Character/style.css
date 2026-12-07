@@ -69,7 +69,7 @@
 }
 .section__addButton__button {
     width: 100%;
-    font-size: 3.0vh;
+    font-size: 1.44rem;
     font-weight: bold;
     border: 2px solid var(--clr-primary);
     color: var(--clr-primary);
@@ -101,7 +101,7 @@
 /* Botão de Adicionar Poderes, utilizado em várias seções. */
 .addPower__button {
     width: 100%;
-    font-size: 2vw;
+    font-size: 1.3rem;
     border: 2px solid var(--clr-primary);
     color: var(--clr-primary);
 }

@@ -46,7 +46,7 @@
     text-align: center;
 }
 #store_options__block button {
-    font-size: 2vw;
+    font-size: 1.3rem;
     border: 1px solid var(--clr-primary-dk);
 }
 
@@ -67,7 +67,7 @@
     resize: none;
     float: right;
     background-color: lightgrey;
-    font-size: 1vw;
+    font-size: 0.85rem;
     width: 98%;
 }
 

@@ -1,5 +1,5 @@
 .listed_error_item {
-    font-size: 1.3vw;
+    font-size: 0.85rem;
     color: white;
     border-radius: var(--brd-rds-primary);
     background-image: radial-gradient(red, black);

@@ -34,7 +34,7 @@
 }
 
 .modal-header {
-    font-size: 2vw;
+    font-size: 1.3rem;
     font-weight: bold;
     border-radius: 8px 8px 0 0;
     background-color: var(--clr-primary-drkst);

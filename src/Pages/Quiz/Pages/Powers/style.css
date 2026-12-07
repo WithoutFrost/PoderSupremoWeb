@@ -8,12 +8,12 @@
     margin: 5% 0;
 }
 #quiz_elemental_descriptor__page .quiz_header__subheader {
-    font-size: 2.5vw;
+    font-size: 1.63rem;
     font-weight: normal;
 }
 
 #power__descriptor {
-    font-size: 3vw;
+    font-size: 1.95rem;
     width: 90%;
     padding: 1vh 1vw;
     border-radius: 6px;

@@ -18,7 +18,7 @@
 
 /* Título do Equipamento */
 .vehicleHQ_modal__title { 
-    font-size: 2vw;
+    font-size: 1.3rem;
     border: 3px solid var(--clr-golden);
     border-radius: var(--brd-rds-primary);
     padding: 2px;
@@ -44,14 +44,14 @@
     border: 2px solid var(--clr-primary-drkst);
     border-radius: 6px;
     padding: 0.8vh 1vw;
-    font-size: 1.6vw;
+    font-size: 1.04rem;
 }
 
 /* Texto de Total de Graduações em poderes (Dano, Característica Aumentada, etc.) */
 .vehicleHQ_trait__total {
     border-radius: 6px;
     border: var(--brd-style-primary);
-    font-size: 2vw;
+    font-size: 1.3rem;
     font-weight: bold;
     align-self: center;
     background-image: var(--clr-bg-gradient-left);
@@ -128,7 +128,7 @@
     margin: 0 3vw;
 
     color: white;
-    font-size: 1.3vw;
+    font-size: 0.85rem;
     text-align: left;
 }
 

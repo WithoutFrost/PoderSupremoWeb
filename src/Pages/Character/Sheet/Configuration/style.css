@@ -4,7 +4,7 @@
     align-items: center;
     row-gap: 1vh;
     margin-top: 1vh;
-    font-size: 2vw;
+    font-size: 1.3rem;
 }
 
 #configuration-section div { padding-left: 1vw; }
@@ -67,17 +67,17 @@
     border: var(--brd-style-primary);
     border-radius: 6px;
     width: 50%;
-    font-size: 4vw !important;
+    font-size: 2.2rem !important;
     height: 95%;
 }
 .config-modal__powerPoints {
     text-align: center;
     border: double;
     font-weight: bold;
-    font-size: 1.3vw;
+    font-size: 0.85rem;
 }
 
 /* Total de Pontos de Poder */
 #config_total_PP {
-    font-size: 2vw;
+    font-size: 1.3rem;
 }

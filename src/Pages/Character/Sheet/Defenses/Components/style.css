@@ -38,7 +38,7 @@
 
 /* Total das Defesas */
 .defense_comp__totalText {
-    font-size: 3.4vw;
+    font-size: 2.2rem;
     font-weight: bold;
 }
 
@@ -46,7 +46,7 @@
 .defense_comp__totalInput {
     height: 4vh;
     width: 4vw;
-    font-size: 2.5vw;
+    font-size: 1.63rem;
     padding: 2vh 0.3vw;
 
     text-align: center;
@@ -64,7 +64,7 @@
     height: 3vh;
     width: 5vw;
     padding: 1vh 0;
-    font-size: 2vw;
+    font-size: 1.3rem;
     font-family: var(--ff-abi_num);
     border-radius: 5px;
     background-image: var(--clr-bg-gradient-left-ltr);

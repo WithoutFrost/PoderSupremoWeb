@@ -5,11 +5,11 @@
     row-gap: 1vh;
 }
 #equipment_section button { cursor: pointer; }
-#equipment_section__header { font-size: 2vw; }
+#equipment_section__header { font-size: 1.3rem; }
 
 .--equip_modal button { cursor: pointer; }
 .--equip_modal button:not(.equip_listed__header){
-    font-size: 1.2vw;
+    font-size: 0.85rem;
 }
 
 .equipments__container {
@@ -22,7 +22,7 @@
     grid-template-columns: 5% 45% 30% 10% 5%;
     align-items: center;
     text-align: center;
-    font-size: 1.3vw;
+    font-size: 0.85rem;
     padding-left: 1vw;
     border-radius: 5px;
 }

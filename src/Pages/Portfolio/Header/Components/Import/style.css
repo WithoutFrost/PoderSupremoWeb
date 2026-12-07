@@ -8,7 +8,7 @@
 }
 
 #imported_modal__title {
-    font-size: 2vw;
+    font-size: 1.3rem;
     font-weight: bold;
     text-align: center;
 }
@@ -25,7 +25,7 @@
     justify-items: center;
 }
 #imported_itens__section .listed_exp_imp_char {
-    font-size: 2vw;
+    font-size: 1.3rem;
 }
 
 #import__action_grid {
@@ -34,7 +34,7 @@
 }
 #import__action_grid button { font-size: var(--fs-primary); }
 
-.import_button { font-size: 2vw; }
+.import_button { font-size: 1.3rem; }
 .import_button:disabled {
     border-color: dimgrey;
 }

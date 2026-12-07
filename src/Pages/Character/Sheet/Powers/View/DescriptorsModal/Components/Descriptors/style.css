@@ -6,7 +6,7 @@
     row-gap: 1vh;
 }
 .descriptors-field button {
-    font-size: 2vw;
+    font-size: 1.3rem;
     border: var(--brd-style-primary);
     width: 90%;
 }
@@ -27,9 +27,9 @@
     border-radius: 6px;
     background-image: var(--clr-bg-gradient-top-bot-ltst);
 }
-.descriptors-table button { font-size: 1.8vh; }
+.descriptors-table button { font-size: 0.86rem; }
 .descriptors-table input[type=text]{ 
-    font-size: 1.3vw;
+    font-size: 0.85rem;
     max-width: 12vw;
 }
 

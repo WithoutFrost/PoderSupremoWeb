@@ -28,7 +28,7 @@
 }
 .attack_selection__add_text {
     grid-column: span 2;
-    font-size: 1.8vw;
+    font-size: 1.17rem;
     text-align: center;
     color: white;
 }
@@ -53,7 +53,7 @@
     border-radius: 5px;
     padding: 0.5vh 0;
 }
-.attack_list .dangerButton { font-size: 1.5vw; }
+.attack_list .dangerButton { font-size: 0.98rem; }
 
 /* Botão de Abrir o Modal */
 .attack_modal__opener {

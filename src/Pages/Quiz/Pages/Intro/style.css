@@ -26,7 +26,7 @@
     border-right: var(--brd-style-primary);
     border-radius: var(--brd-rds-primary);
     padding: 1%;
-    font-size: 1.3vw;
+    font-size: 0.85rem;
 }
 .quiz_step:hover {
     background-color: var(--clr-primary-dk);
@@ -66,6 +66,6 @@
     row-gap: 0.5vh;
 }
 #quiz_intro__footer .homePageButtons {
-    font-size: 2.2vw;
+    font-size: 1.43rem;
     width: 60%;
 }

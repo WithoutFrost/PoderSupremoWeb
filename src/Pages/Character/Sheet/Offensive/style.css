@@ -1,7 +1,7 @@
 #offensive-section {
     display: grid;
     row-gap: 1vh;
-    font-size: 2vw;
+    font-size: 1.3rem;
     letter-spacing: var(--lttr-spc-primary);
 }
 /* Tabela da Lista de Ofensiva */
@@ -31,7 +31,7 @@
 .offensive-section__table__range-section {
     grid-column: span 4;
     padding-left: 0.5vw;
-    font-size: 2vw;
+    font-size: 1.3rem;
     font-weight: bold;
     color: var(--clr-primary);
 }
@@ -51,7 +51,7 @@
 .offensive_item__benchmarks {
     display: grid;
     grid-column: span 4;
-    font-size: 1.25vw;
+    font-size: 0.85rem;
     padding-left: 2vw;
     font-family: var(--ff-secondary);
 }

@@ -2,7 +2,7 @@
     display: grid; 
 }
 .add_mod__button {
-    font-size: 2vw;
+    font-size: 1.3rem;
     padding: 0.5vh 1vw;
     margin: 0.5vh 1vw;
     border-radius: var(--brd-rds-primary);

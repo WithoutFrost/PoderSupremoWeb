@@ -45,6 +45,6 @@
     background-color: var(--Primary__BGColor);
     font-family: var(--ff-secondary);
     color: white;
-    font-size: 1.1vw;
+    font-size: 0.85rem;
     padding-left: 1%;
 }

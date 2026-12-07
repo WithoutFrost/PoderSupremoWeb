@@ -5,7 +5,7 @@
     width: 100%;
     border: var(--brd-style-primary);
     padding: 0.8vh 0;
-    font-size: 2vw;
+    font-size: 1.3rem;
 }
 
 .options_table {

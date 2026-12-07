@@ -11,7 +11,7 @@
     font-size: var(--fs-primary);
     padding: 0 1vw;
 }
-#quiz_end__page aside .homePageButtons { font-size: 1.8vw; }
+#quiz_end__page aside .homePageButtons { font-size: 1.17rem; }
 
 #quiz_end__char_sheet {
     height: 75vh;

@@ -1,0 +1,56 @@
+/* Cabeçalho */
+.effect_tab_header {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    align-content: flex-end;
+}
+
+/* **************************** */
+/* Botão de Aba para Efeitos */
+/* **************************** */
+/* Geral dos Botões */
+.add_pwr__tab_btn {
+    padding: 0.25vh 0;
+    font-size: var(--fs-primary);
+    cursor: pointer;
+}
+
+.effct_selected { 
+    border: var(--brd-style-primary); 
+    background-image: none !important; /* var(--BrightGradLeftLighter); */
+    background-color: var(--clr-golden);
+    color: black;
+}
+
+/* Dos Efeitos */
+.tab_left {
+    background-image: var(--clr-bg-gradient-left-ltr);
+    border-radius: 10px 0 0 0;
+}
+.tab_left:hover {
+    background-image: none; 
+    background-color: var(--clr-golden);
+}
+/* Dos Poderes */
+.tab_right {
+    background-image: var(--clr-bg-gradient-right-ltr);
+    border-radius: 0 10px 0 0;
+}
+.tab_right:hover {
+    background-image: none; 
+    background-color: var(--clr-bg-secondary-ltst);
+    color: white;
+}
+
+/* *************************** */
+/* Select de lista de poderes */
+/* *************************** */
+.add_power__selection {
+    border-radius: 0 10px 0 0;
+    font-family: var(--ff-primary);
+    text-align: center;
+    font-size: var(--fs-primary);
+    background-color: var(--clr-bg-secondary-ltst);
+    color: var(--clr-primary);
+}
+.add_power__selection option { background-color: var(--clr-bg-primary-drkst); }

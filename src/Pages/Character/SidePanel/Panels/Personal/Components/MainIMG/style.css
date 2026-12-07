@@ -1,0 +1,24 @@
+#main_image__img {
+    max-width: 90%;
+    /* max-height: min(); */
+    border-radius: 10px;
+    border: 2px solid black;
+    cursor: pointer;
+}
+#main_image__img:hover { 
+    border-color: var(--clr-secondary); 
+}
+
+#main_image--empty {
+    font-size: 2vw;
+    border-radius: 10px;
+    border: 2px solid black;
+    padding: 50% 20%;
+    max-width: 70%;
+    justify-self: center;
+}
+
+#main_image--occupied {
+    display: flex;
+    flex-direction: column;
+}

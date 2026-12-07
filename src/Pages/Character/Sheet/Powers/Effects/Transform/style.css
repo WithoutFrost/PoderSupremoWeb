@@ -1,0 +1,25 @@
+.transform__block {
+    grid-column: span 5;
+
+    display: grid; 
+    grid-auto-flow: column; 
+    align-items: center;
+    align-content: center;
+
+    margin: 0 2vw;
+    padding: 0.8vh 1vw;
+
+    color: var(--clr-primary-drkst);
+    border: 2px solid var(--clr-primary-drkst);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    border-radius: 6px;
+}
+.transform__block input { max-width: 90%; }
+.transform__block input, 
+.transform__block select {
+    max-width: 90%;
+    font-size: var(--fs-primary);
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}
+.transform__block select { padding: 0.1vh 0; }

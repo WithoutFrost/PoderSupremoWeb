@@ -1,0 +1,9 @@
+#credits_modal {
+    color: var(--clr-golden);
+    overflow-y: auto;
+    background-image: var(--clr-bg-gradient-top-bot);
+    color: white;
+    padding: 5%;
+    width: 50vw;
+}
+#credits_modal * a { color: var(--clr-golden); }

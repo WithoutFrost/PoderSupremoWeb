@@ -1,0 +1,36 @@
+/* SubTítulos dentro de Poderes */
+.powerView__subSectionTitle {
+    font-size: 1.6vw;
+    font-weight: bold;
+    padding-right: 1vw;
+}
+
+/* ************************************* */
+/* Listagem de Poderes */
+/* ************************************* */
+/* Bloco Pai da Lista */
+.powerList__block {
+    min-height: var(--hsz-pwr-lists);
+    max-height: var(--hsz-pwr-lists);
+    grid-column: span 5;
+    display: grid;
+}
+
+/* Lista de Poderes */
+.powerList__block__list, .arrayList__block__list {
+    display: grid;
+    align-content: flex-start;
+    overflow-y: auto;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: 3px;
+    padding: 0.5vh 0.3vw;
+    height: fit-content;
+    max-height: calc(var(--hsz-pwr-lists) - 1vw);
+    background-color: var(--clr-brd-primary);
+}
+
+.power__select {
+    font-size: var(--fs-primary);
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+}

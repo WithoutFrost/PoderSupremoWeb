@@ -1,0 +1,12 @@
+/* Total de Equipamento */
+.equipment_totalSpent {
+    display: grid; 
+    align-content: center;
+    background-image: var(--clr-bg-gradient-left-ltr);
+    text-align: center;
+    font-weight: bold;
+    color: var(--clr-primary-dk);
+    padding: 0.5vh 0;
+    border: 2px solid var(--clr-primary-dk);
+    border-radius: 6px;
+}

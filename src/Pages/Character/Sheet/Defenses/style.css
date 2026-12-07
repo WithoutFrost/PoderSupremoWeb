@@ -1,0 +1,24 @@
+#defenses-section {
+    display: grid;
+    text-align: center;
+    align-content: flex-start;    
+    row-gap: 20%;
+}
+
+/* Campo para Esquiva, Aparar e Resistência */
+.defenses-section__activeDefense {
+    display: grid;
+    margin-top: 5%;
+    row-gap: 10%;
+}
+#defenses-section__toughness {
+    grid-column: span 3;
+    display: grid;
+    align-items: center;
+}
+
+/* Campo para Fortitude e Vontade */
+#defenses-section__passiveDefenses {
+    display: grid;
+    grid-auto-flow: column;
+}

@@ -1,0 +1,6 @@
+.partial__uneven .default_rank__input {
+    color: black;
+}
+.modifier_block__trait {
+    border: var(--brd-style-primary);
+}

@@ -1,0 +1,12 @@
+.Tab-Panel {
+    display: grid;
+    height: var(--sz-body-section);
+}
+
+.Tab-Content {
+    color: var(--clr-body-primary);
+    /* background-color: black; */ 
+    background-image: var(--clr-bg-body);
+    height: var(--sz-body-section);
+    overflow-y: hidden;
+}

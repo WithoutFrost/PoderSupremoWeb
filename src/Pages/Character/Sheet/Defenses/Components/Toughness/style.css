@@ -1,0 +1,35 @@
+/* Corpo de Toughness */
+#toughness_section {
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: repeat(4, auto);
+    color: var(--clr-primary);
+    font-size: 2vw;
+    background-color: rgba(17, 16, 84, 0.8);
+    border-radius: 6px;
+    padding: 1vh 1vw;
+    column-gap: 1vw;
+}
+
+/* Números */
+.toughness__values { font-family: var(--ff-abi_num); }
+
+/* Texto de total de Resistência */
+#toughness__total {
+    display: grid;
+    font-size: 3.5vw;
+    font-weight: bold;
+    background-color: rgba(105, 105, 105, 0.5);
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 0.5vh 2vw;
+}
+
+/* Campo de Descrição sobre Resistência */
+#toughness__description {
+    font-size: var(--fs-primary);
+    font-style: italic;
+}
+
+/* Texto de Nulo. */
+.defense_comp__nullText { font-family: var(--ff-primary); }

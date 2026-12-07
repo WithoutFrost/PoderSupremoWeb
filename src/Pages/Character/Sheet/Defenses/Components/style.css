@@ -1,0 +1,77 @@
+/* Div de Defesas */
+.defense_comp, .defense_comp--invalid {
+    display: grid;
+    font-size: var(--fs-secondary);
+    grid-template-columns: repeat(2, auto);
+    row-gap: 1vh;
+    text-align: center;
+    /* align-items: center; */
+    justify-content: center;
+    /* align-items: flex-start; */
+    width: 100%;
+}
+
+.defense_comp--invalid, 
+.defense_comp--invalid input,
+.defense_comp--invalid span,
+.defense_comp--invalid button { 
+    color: red;
+}
+
+/* Corpo da Defesa */
+.defense_comp__body {
+    display: grid;
+    grid-auto-flow: column;
+    color: var(--clr-primary);
+    font-size: var(--fs-primary);
+    background-color: rgba(17, 16, 84, 0.8);
+    border-radius: 6px;
+    padding: 1vh 0.8vw;
+    column-gap: 2vw;
+}
+
+.defense-body__section__rankInput {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+}
+
+/* Total das Defesas */
+.defense_comp__totalText {
+    font-size: 3.4vw;
+    font-weight: bold;
+}
+
+/* Total da Defesa */
+.defense_comp__totalInput {
+    height: 4vh;
+    width: 4vw;
+    font-size: 2.5vw;
+    padding: 2vh 0.3vw;
+
+    text-align: center;
+    color: var(--clr-primary);
+    font-family: var(--ff-abi_num);
+    
+    background-color: transparent;
+    border: 0.5px solid var(--clr-primary);
+    border-radius: 6px;
+}
+
+/* Campo de Habilidade */
+.defense_comp__abilityRank {
+    color: var(--clr-primary);
+    height: 3vh;
+    width: 5vw;
+    padding: 1vh 0;
+    font-size: 2vw;
+    font-family: var(--ff-abi_num);
+    border-radius: 5px;
+    background-image: var(--clr-bg-gradient-left-ltr);
+    border: 1px solid var(--clr-brd-primary);
+}
+
+/* Rodapé */
+.defense_comp__footer {
+    grid-column: span 2;
+}

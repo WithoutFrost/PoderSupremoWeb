@@ -1,0 +1,8 @@
+.advantages-section__table__enhanced {
+    display: grid;
+    grid-template-columns: 80% auto;
+    grid-column: span 4;
+    font-size: 1.6vw; 
+    color: lightblue;
+    width: 100%;
+}

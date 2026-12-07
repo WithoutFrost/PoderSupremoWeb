@@ -1,0 +1,53 @@
+.personal_tab {
+    display: grid;
+    grid-template-rows: 8% 90%;
+    margin-top: 2%;
+}
+.personal_tab input, .personal_tab textarea {
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+}
+
+.personal_tab input[type=text] { 
+    width: 95%; 
+    font-size: var(--fs-primary);
+}
+.personal_tab input[type=number] { 
+    font-size: var(--fs-primary);
+    padding: 0.3vh 0.2vw;
+    width: 20%;
+    text-align: center; 
+}
+.personal_tab button {
+    font-size: var(--fs-primary);
+    padding: 0.3vh 0.5vw;
+    text-align: center; 
+}
+
+.personal-charInfo {
+    display: grid;
+    /* grid-template-columns: 50% 50%; */
+    padding-left: 0.6vw;
+    font-size: var(--fs-primary);
+    height: fit-content;
+    align-items: center;
+    row-gap: 0.6vh;
+    column-gap: 0.3vw;
+}
+
+.char-infos {
+    width: 95%;
+    height: 300%; /* Não está pegando uma altura boa. */
+    resize: vertical;
+    font-family: var(--ff-secondary);
+    font-size: var(--fs-primary);
+    height: 30vh;
+}
+
+.personal-gallery {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: 2px black solid;
+    height: 100%;
+}

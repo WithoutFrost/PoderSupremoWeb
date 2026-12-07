@@ -1,0 +1,28 @@
+/*************************************/
+/* Opções de Poder */
+/*************************************/
+.add_option__button {
+    width: 100%;
+    border: var(--brd-style-primary);
+    padding: 0.8vh 0;
+    font-size: 2vw;
+}
+
+.options_table {
+    display: grid;
+    grid-column: span 5;
+    align-content: flex-start;
+    row-gap: 0.5vh;
+    width: 100%;
+    min-height: 5vh;
+    max-height: var(--hsz-pwr-section);
+    overflow-y: auto;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: var(--brd-rds-primary);
+    padding: 1vh 0.5vw;
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+}
+.options_table input[type=text] {
+    font-size: var(--fs-secondary);
+    width: 90%;
+}

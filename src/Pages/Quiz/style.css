@@ -1,0 +1,67 @@
+#quiz_page {
+    top: var(--menubar-height);
+    height: calc(100vh - var(--menubar-height));
+    width: 100vw;
+    box-sizing: border-box;
+    position: fixed;
+    display: grid;
+    align-items: flex-start;
+    align-content: center;
+    justify-content: center;
+    font-size: var(--fs-primary);
+    color: var(--clr-primary-dk);
+    background-image: var(--clr-bg-gradient-top-bot);
+    padding: 1%;
+}
+
+/* Cabeçalho da página inteira */
+#quiz_header { 
+    text-align: center;
+    grid-column: span 2;
+    font-family: var(--ff-primary);
+    font-size: 3vw;
+}
+
+/* Rodapé com botões para voltar a home ou recomeçar o quiz. */
+#quiz_footer {
+    grid-column: span 2; 
+    display: grid; 
+    grid-auto-flow: column;
+    align-content: center;
+    align-items: center;
+}
+
+/* Estilo Padrão para os Botões selecionáveis do quiz. */
+.quiz_choice {
+    border: var(--brd-style-primary);
+    border-radius: 6px;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+}
+
+.quiz_choice { background-color: #00000080; }
+.quiz_choice:hover {
+    color: black;
+    background-color: var(--QuizFontColor);
+    cursor: pointer;
+}
+.--icon_selected {
+    color: black;
+    background-color: var(--QuizFontColor);
+    font-weight: bold;
+}
+
+.quiz_choice__title {
+    font-size: 2vw;
+    padding: 1vh 0 1vh 0;
+    font-weight: bold;
+}
+.quiz_choice__description { background-color: #00000080; }
+
+.quiz_choice__description, .quiz_section__description { 
+    font-size: var(--fs-primary); 
+    padding: 0 2vw;
+    border-radius: 10px;
+}

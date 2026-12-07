@@ -1,0 +1,39 @@
+.info_window {
+    width: 60vw;
+    max-height: 70vh;
+    padding: 2vh 2vw;
+    overflow-y: auto;
+    color: #eee;
+}
+.info_window details summary {
+    font-size: 1.2em;
+    font-weight: bold;
+    border-bottom: 2px solid white;
+    margin: 1vh 0;
+}
+
+.conditions_table {
+    display: grid; 
+    text-align: center;
+    grid-template-columns: repeat(6, 16%);
+}
+.conditions_table header {
+    padding: 10px; 
+    background-color: var(--clr-secondary);
+    color: black;
+    border: 1px solid white;
+    border-radius: 8px; 
+    text-align: center;
+    font-weight: bold; 
+}
+.conditions_table section {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    padding: 10px;
+}
+  .conditions_table section:nth-child(even) { 
+    background-color: var(--clr-bg-tertiary);
+  }
+  .conditions_table section:nth-child(odd) { 
+    background-color: var(--clr-bg-primary);
+  }

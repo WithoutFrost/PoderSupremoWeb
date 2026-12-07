@@ -1,0 +1,83 @@
+#configuration-section {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+    row-gap: 1vh;
+    margin-top: 1vh;
+    font-size: 2vw;
+}
+
+#configuration-section div { padding-left: 1vw; }
+#configuration-section select { font-size: var(--fs-primary); }
+
+.config-Field input[type=text] {
+    font-size: var(--fs-primary);
+}
+
+.config-Field fieldset input[type=number] {
+    text-align: center;
+    font-size: var(--fs-primary);
+    width: 2vw;
+}
+
+/******************************************/
+/* Modal de Configuração do Herói */
+/******************************************/
+.config-container {
+    height: 27vh;
+    width: 45vw;
+    color: var(--clr-golden);
+}
+
+.configuration-names {
+    width: 95%;
+    font-size: var(--fs-primary);
+}
+
+/* Todos os campos */
+.config-grid {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    row-gap: 0.8vh;
+    text-align: center;
+}
+/* Títulos */
+.config-grid strong { font-size: var(--fs-primary); }
+/* Todos Inputs */
+.config-grid input {
+    font-size: var(--fs-primary);
+    background-color: whitesmoke;
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+}
+.config-grid input:focus { background-color: lightblue; }
+.config-grid input [type=text] { width: 95%; }
+
+.config-grid select { 
+    font-size: var(--fs-primary);
+    width: 98%;
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+}
+
+/* campo de nível de podder */
+.config-modal__powerLevel {
+    text-align: center;
+    font-weight: bold;
+    border: var(--brd-style-primary);
+    border-radius: 6px;
+    width: 50%;
+    font-size: 4vw !important;
+    height: 95%;
+}
+.config-modal__powerPoints {
+    text-align: center;
+    border: double;
+    font-weight: bold;
+    font-size: 1.3vw;
+}
+
+/* Total de Pontos de Poder */
+#config_total_PP {
+    font-size: 2vw;
+}

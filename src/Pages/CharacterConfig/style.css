@@ -1,0 +1,131 @@
+/* Página completa. */
+#config_page {
+    position: fixed;
+    top: var(--menubar-height);
+    left: 0;
+    right: 0;
+    height: calc(100vh - var(--menubar-height));
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    grid-template-rows: auto 60% auto;
+    align-content: flex-start;
+    justify-content: center;
+    row-gap: 3%;
+    column-gap: 1.5%;
+    text-align: center;
+    color: var(--clr-body-primary);
+    background-image: var(--clr-bg-gradient-top-bot);
+    padding: 2%;
+    font-size: 1.5vw;
+}
+
+#config_page input, #config_page select {
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+    font-size: 1.5vw;
+}
+#config_page input[type=text], #config_page select {
+    min-width: 25vw;
+    max-width: 100%;
+}
+
+/* Cabeçalho principal */
+#config_page__header {
+    display: grid;
+    font-family: var(--ff-primary);
+    color: var(--clr-primary);
+    grid-column: span 2;
+}
+
+/* Seção à Esquerda com as alterações. */
+#config_page__options_block { 
+    display: grid;
+    align-content: flex-start;
+    row-gap: 2%;
+}
+#config_page__options_block span { font-weight: bold; }
+
+/* Bloco de Grid. */
+.config_option__columns { 
+    display: grid; 
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center
+}
+.config_option__columns input[type=number] {
+    padding: 1%;    
+    text-align: center;
+    font-weight: bold;
+}
+
+.config_option__numberInputBlock {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-self: center;
+    column-gap: 2%;
+}
+.config_option__numberInputBlock input { width: 10vw; }
+.config_option__numberInputBlock button { 
+    border: var(--brd-style-primary); 
+    font-size: 1.5vw;
+}
+
+/* Campo com as Informações */
+#config_option__info {
+    font-size: 1.2vw;
+    text-align: left;
+}
+
+/* Total de Pontos do Personagem de Jogador. */
+#config_option__totalPoints {
+    align-self: center;
+    text-align: center;
+    color: var(--clr-primary);
+    font-size: 2vw;
+    font-family: var(--ff-primary);
+    letter-spacing: 0.5px;
+    margin: 2% 0;
+}
+#config_option__totalPoints span { font-weight: bold; }
+
+/************************
+** Seção à Direita 
+************************/
+#config_page__showcase { 
+    display: grid; 
+    align-content: flex-start;
+}
+
+/* Cabeçalho */
+#config_page__showcase header { 
+    font-family: var(--ff-primary); 
+    font-size: 1.35vw;
+}
+#config_page__showcase header span {
+    color: var(--clr-primary);
+    font-size: 2vw;
+}
+
+/* Filtro */
+#config_page__showcase .filter-field { margin: 0.5vh 0; }
+#config_page__showcase .filter-field input {
+    font-size: 1.2vw;
+    width: 60%;
+}
+#config_page__showcase .filter-field button { width: fit-content; }
+
+#config_page__template_list {
+    display: grid;
+    align-content: flex-start;
+    row-gap: 2%;
+    text-align: left;
+    padding: 2%;
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+    min-height: 40vh;
+    max-height: 100%;
+    overflow: auto;
+}

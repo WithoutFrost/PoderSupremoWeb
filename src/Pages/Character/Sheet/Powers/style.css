@@ -1,0 +1,90 @@
+/* Janela de Poder */
+#power_tab {
+    display: grid;
+    align-content: flex-start;
+    height: 100%;
+    color: black;
+}
+#power_tab__add_pwr .addPower__button { font-size: 3.0vh; }
+
+/* Tabela de Poderes */
+#powers_table {
+    display: grid;
+    height: fit-content;
+    overflow-y: auto;
+    height: 97%;
+    width: 100%;
+    padding: 1vh 0;
+    row-gap: 0.5vh;
+}
+
+/* Janela do Poder */
+.powerElement {
+    display: grid;
+    row-gap: 0.4vh;
+    column-gap: 0.5%;
+    align-items: center;
+    grid-template-columns: 30% repeat(4, 16%);
+    padding: 0.3vh 0.3vw;
+    font-size: 1.3vw;
+    width: 80vw;
+    max-height: 78vh;
+    overflow-y: auto;
+    color: var(--clr-body-primary);
+}
+.powerElement input[type=number]{ text-align: center; }
+.powerElement input[type=text]  { width: 85%; }
+.powerElement button            { min-height: fit-content; }
+
+/* MiniTítulos dentro do PowerModalElement */
+.powerElementInnerTitles {
+    font-weight: bold;
+    font-size: var(--fs-primary);
+}
+
+.invalidCell { 
+    color: red; 
+    border-color: red;
+}
+.invalidCell input, .invalidCell select {
+    border-color: red;
+}
+
+/* Texto de Total de Graduações em poderes (Dano, Característica Aumentada, etc.) */
+.power_rank__total {
+    border-radius: 6px;
+    border: var(--brd-style-primary);
+    font-size: 2.5vw;
+    font-weight: bold;
+    align-self: center;
+    background-image: var(--GradientLeft);
+    padding: 1vh 0;
+    text-align: center;
+}
+
+/* Classes para o bloco de texto com total de graduações e total de pontos */
+.static_powerRank_block {
+    display: grid;
+    grid-row: span 2;
+}
+.static_powerRank_block_items {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+}
+.static_powerRank_block_items b {
+    font-size: 2vw;
+    font-family: var(--ff-primary);
+}
+
+/* Títulos de seções de poderes. */
+.power_element__sectionTitles {
+    background-image: var(--clr-bg-gradient-left-ltr);
+    font-weight: bold;
+    color: var(--clr-primary-dk);
+    margin: 1vh 0;
+    padding: 0.5vh 0;
+    border: 2px solid var(--clr-primary-dk);
+    border-radius: 6px;
+    padding: 0.25vh 1vw;
+}

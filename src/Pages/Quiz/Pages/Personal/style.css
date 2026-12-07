@@ -1,0 +1,45 @@
+#quiz_personal__page header, 
+#quiz_personal__page footer {
+    grid-column: span 2;
+    text-align: center;
+}
+#quiz_personal__page header .quiz_header__subheader { font-size: 2.0vw; }
+
+#quiz_personal__page {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    align-items: flex-start;
+    width: 90vw;
+    margin: 1% 0;
+}
+#quiz_personal__page .personal_tab { transform: scale(0.95); }
+#quiz_personal__page #gallery_grid, #quiz_personal__page #add_img__bt,
+#quiz_personal__page #gallery_panel__title { 
+    display: none; 
+}
+
+/* Parte da Galeria */
+#quiz_personal__page .gallery_panel {
+    padding: 2vh 1vw 10vh 1vw;
+    background-color: #F5F5F5;
+    transform: scale(0.90);
+}
+#quiz_personal__page .gallery_panel span:not([class]) {
+    color: black;
+}
+
+/* Parte com os dados do Personagem */
+#quiz_personal__page .personal_tab {
+    padding: 0.1vh 1vw;
+    border-radius: 6px;
+}
+
+#quiz_personal__page .sidePanelTitles {
+    background-image: none;
+    color: inherit;
+    background-color: #00000090;
+    border-radius: 10px;
+    padding: 0.5vh 1vw;
+}
+
+#quiz_personal__page .homePageButtons { font-size: 2.0vw; }

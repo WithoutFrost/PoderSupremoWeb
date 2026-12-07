@@ -1,0 +1,20 @@
+.equipmentModal__header {
+    display: grid;
+    grid-auto-flow: column;
+    align-content: center;
+    margin: 0 2vw;
+}
+
+.copy_equipment__button {
+    /* height: 3.3vh; */
+    width: 2.5vw;
+    padding: 0.2vh 0.2vw;
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+    background-color: var(--clr-bg-primary-drkst);
+    margin-left: 0.3vw;
+}
+.copy_equipment__button:hover {
+    cursor: pointer;
+    background-color: var(--clr-golden);
+}

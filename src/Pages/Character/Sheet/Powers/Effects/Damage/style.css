@@ -1,0 +1,21 @@
+.damage_header {
+    grid-column: span 3;
+    display: grid;
+    row-gap: 0.3vh;
+}
+
+.strengthBased_block {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    color: var(--clr-primary-dk);
+    background-image: var(--clr-bg-gradient-left-ltr);
+    margin: 1vh 0;
+    padding: 0.7vh 0;
+    border: 2px solid var(--clr-primary-dk);
+    border-radius: 6px;
+    cursor: pointer;
+}

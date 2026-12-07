@@ -1,0 +1,53 @@
+.descriptors-field { 
+    display: grid;
+    overflow-y: hidden;
+    height: fit-content;
+    justify-items: center;
+    row-gap: 1vh;
+}
+.descriptors-field button {
+    font-size: 2vw;
+    border: var(--brd-style-primary);
+    width: 90%;
+}
+
+.descriptors-table { 
+    display: grid;
+    grid-template-columns: repeat(3, 30%);
+    width: 50vw;
+    column-gap: 1vw;
+    row-gap: 0.5vh;
+    align-items: flex-start;
+    align-content: flex-start;
+    min-height: 10vh;
+    max-height: 15vh;
+    overflow-y: overlay;
+    padding: 0.5vh 1vw;
+    border: 2px solid var(--clr-brd-abilities);
+    border-radius: 6px;
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+}
+.descriptors-table button { font-size: 1.8vh; }
+.descriptors-table input[type=text]{ 
+    font-size: 1.3vw;
+    max-width: 12vw;
+}
+
+/* Campo de Trait Text dentro do Descriptors */
+.descriptors-table .textTrait input[type=text] {
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}
+
+.descriptors_headers {
+    display: grid; 
+    grid-auto-flow: column;
+    background-image: var(--clr-bg-gradient-left-ltr);
+    text-align: center;
+    font-weight: bold;
+    color: var(--clr-primary-dk);
+    margin: 1vh 0;
+    padding: 0.5vh 0;
+    border: 2px solid var(--clr-primary-dk);
+    border-radius: 6px;
+}

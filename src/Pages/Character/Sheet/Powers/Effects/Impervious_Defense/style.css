@@ -1,0 +1,21 @@
+.impervious_defense__block {
+    display: grid; 
+    grid-auto-flow: column; 
+    grid-column: span 5; 
+    align-items: center;
+    align-content: center;
+
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    margin: 0 2vw;
+    padding: 0.5vh 0;
+    color: var(--clr-primary-drkst);
+    border: 2px solid var(--clr-primary-drkst);
+    border-radius: 6px;
+    padding: 0.8vh 1vw;
+}
+.impervious_defense__block select {
+    font-size: var(--fs-primary);
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    padding: 0.1vh 0;
+}

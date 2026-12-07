@@ -1,0 +1,218 @@
+.portfolio-header {
+    background-image: var(--clr-bg-gradient-left);
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: 13vw 40vw 10vw 18vw 10vw;
+    column-gap: 0.8vw;
+}
+
+.home-header-icon {
+    align-items: center;
+    padding: 0.5vh 0 0 2vw;
+    max-height: 8.5vh;
+    max-width: 10vw;
+}
+.home-header-icon:hover {
+    cursor: pointer;
+    box-shadow: rgba(255, 255, 255, 0.25) 0px 54px 55px, rgba(255, 255, 255, 0.12) 
+    0px -12px 30px, rgba(255, 255, 255, 0.12) 0px 4px 6px, rgba(255, 255, 255, 0.17) 
+    0px 12px 13px, rgba(255, 255, 255, 0.09) 0px -3px 5px;
+}
+
+/*****************************************/
+/*** Campo com Seleção de Personagens ***/
+/*****************************************/
+.port-characters { 
+    display: grid; 
+    grid-template-columns: 70% 30%;
+    align-items: center;
+}
+
+.character-selection {
+    color: var(--clr-body-primary);
+    background-image: var(--clr-bg-gradient-left-ltr);
+    border: 1px solid var(--clr-brd-primary);
+    border-radius: 6px;
+    padding: 0.4vh 0.5vw;
+    font-size: var(--fs-primary);
+    font-family: var(--ff-primary);
+    width: 100%;
+}
+
+.character-selection option,
+.second-char-selection option,
+.second-char-selection optgroup {
+    background-color: var(--clr-bg-tertiary);
+}
+.second-char-selection optgroup {
+    letter-spacing: var(--lttr-spc-primary);
+}
+
+.second-char-selection {
+    color: var(--clr-body-primary);
+    background-image: var(--clr-bg-gradient-left-ltr);
+    border: 1px solid var(--clr-brd-primary);
+    border-radius: 6px;
+    padding: 0.4vh 0.5vw;
+    font-size: calc(var(--fs-primary) - 0.2vw);
+    font-family: var(--ff-primary);
+    width: 90%;
+}
+
+.character-buttons-select {
+    display: flex;
+    margin-top: 1vh;
+    gap: 0;
+}
+
+/*****************************************/
+/*** Bloco de Pontos de Poder ****/
+/*****************************************/
+.port-character-points {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--clr-body-primary);
+    font-size: 2.5vw;
+}
+
+.char-points-title,
+.char-points {
+    z-index: 2;
+}
+.char-points-title {
+    font-weight: bold;
+    text-align: center;
+    cursor: help;
+    background-color: var(--clr-secondary);
+    border-radius: 6px 0 0 6px;
+    color: white;
+    padding: 0 0.3vw;
+}
+
+.char-points {
+    background-color: var(--clr-bg-tertiary);
+    width: fit-content;
+    height: fit-content;
+    cursor: help;
+    padding: 0 0.4vw;
+    border-radius: 0 6px 6px 0;
+}
+
+
+/*****************************************/
+/*** Bloco de Erros ****/
+/*****************************************/
+.port-character-errors {
+    display: grid;
+    font-size: var(--fs-primary);
+    color: var(--clr-body-primary);
+    align-items: center;
+    text-align: center;
+    z-index: 2;
+}
+
+.char-error-allright {
+    background-color: var(--clr-secondary);
+    padding: 0.01vh 0.3vw;
+    border-radius: 6px;
+}
+.char-error-normal { font-weight: bold; }
+.char-quotation-error { 
+    color: white;
+    background-color: red;
+    cursor: pointer;
+    border-radius: var(--brd-radius-port_item);
+    padding: 0.01vh 0.3vw;
+    border-radius: 6px;
+}
+
+/*****************************************/
+/*** Opções do Portfólio ****/
+/*****************************************/
+.port-options {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.listed_char__options {
+    height: 3.3vh;
+    width: 2.3vw;
+    margin-left: 0.5vw;
+    padding: 0.2vh 0.2vw;
+    border-radius: 5px;
+    border: var(--brd-style-primary);
+    background-color: var(--clr-bg-primary-drkst);
+    color: white;
+    font-size: 1.5vw;
+}
+.listed_char__options:hover {
+    cursor: pointer;
+    background-color: var(--clr-golden);
+}
+
+/*****************************************/
+/******* Modal de Extração e Import ******/
+/*****************************************/
+.importModal {
+    display: grid;
+    row-gap: 0.2vh;
+    border: 2px solid black;
+    border-radius: 6px;
+    padding: 1vw;
+    max-height: 80vh;
+    max-width: 80vw;
+    justify-items: center;
+}
+
+/***********************************/
+/*** Modal de Retornar ao Home ****/
+/*********************************/
+.return-home-modal {
+    display: flex;
+    flex-direction: column;
+    color: black;
+    font-size: 2vw;
+    font-weight: bold;
+
+    text-align: center;
+}
+
+.return-home-modal button {
+    width: 100%;
+}
+
+/* Modal com a lista de erros */
+#validation-panel-tab {
+    min-height: 40vh;
+    max-height: 65vh;
+    width: 75vw;
+    overflow-y: auto;
+    padding: 0 1vw 0 1vw;
+    font-size: var(--fs-primary);
+    text-align: left;
+
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-content: flex-start;    
+}
+#validation-panel-tab .homePageButtons {
+    font-size: var(--fs-primary);
+    border-radius: 5px;
+}
+
+#validation-panel-tab section {
+    max-height: 40vh;
+    overflow-y: auto;
+}
+
+#validation-panel-header {
+    text-align: center;
+    background-color: red;
+    color: white;
+    height: fit-content;
+    grid-column: span 2;
+}

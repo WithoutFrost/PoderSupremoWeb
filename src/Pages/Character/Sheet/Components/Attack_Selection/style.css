@@ -1,0 +1,79 @@
+.attack_selection__modal {
+    color: var(--clr-golden);
+    display: grid;
+    grid-template-rows: auto 30vh auto;
+    grid-template-columns: 20% 80%;
+    align-content: flex-start;
+    align-items: center;
+    height: 40vh;
+    column-gap: 1vw;
+    row-gap: 1vh;
+    padding: 0 2vw;
+}
+.attack_selection__modal input {
+    height: 2vw;
+    font-size: var(--fs-secondary);
+    align-self: flex-start;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}
+.attack_selection__modal header {
+    grid-column: span 2;
+    font-weight: bold;
+    display: grid;
+    grid-template-columns: 20% 70%;
+    column-gap: 3vw;
+    /* align-items: center; */
+    align-items: center;
+}
+.attack_selection__add_text {
+    grid-column: span 2;
+    font-size: 1.8vw;
+    text-align: center;
+    color: white;
+}
+
+/*  */
+.attack_selection__add_option {
+    font-size: var(--fs-primary);
+}
+
+/* Itens da Lista de Ataques */
+.attack_list {
+    display: grid;
+    grid-column: span 2;
+    grid-template-columns: 90% 10%;
+    align-content: flex-start;
+    align-items: center;
+    justify-items: center;
+    height: 29vh;
+    width: 50vw;
+    overflow-y: auto;
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+    padding: 0.5vh 0;
+}
+.attack_list .dangerButton { font-size: 1.5vw; }
+
+/* Botão de Abrir o Modal */
+.attack_modal__opener {
+    display: grid; 
+    grid-auto-flow: column;
+    padding-right: 0.3vw;
+    align-items: center;
+    justify-content: space-between;
+}
+.attack_modal__opener img {
+    max-width: 1.5vw;
+    padding: 0.4vh;
+}
+
+/* Ataques */
+.attack_selection {
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    width: 95%;
+    padding: 0.5vh 0;
+    padding-left: 0.5vw;
+    font-size: calc(var(--fs-primary) + 2px);
+}

@@ -1,0 +1,44 @@
+.character_image__thumb {
+    max-height: min(100%, 180px);
+    max-width: min(100%, 180px);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.vacant_image {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    font-size: 1vw;
+    border: 2px dotted black;
+    border-radius: 8px;
+    padding: 0.5vh 0.5vw;
+}
+
+/* Campo padrão quando tem imagem */
+.occupied_img_block { 
+    display: grid; 
+    align-items: center;
+}
+
+/*  */
+.img_field {
+    display: grid;
+    align-items: flex-end;
+    justify-items: center;
+}
+
+.img_field fieldset { 
+    visibility: hidden;
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-items: center;
+}
+.img_field:hover fieldset {
+    visibility: visible;
+}
+
+.img_field fieldset button {
+    height: 3vh;
+}

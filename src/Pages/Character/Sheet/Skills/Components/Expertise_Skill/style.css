@@ -1,0 +1,10 @@
+.expertise-input {
+    width: 100%;
+    font-size: var(--fs-primary);
+    box-sizing: border-box;
+    border: var(--brd-style-primary);
+}
+.expertise-input:focus {
+    z-index: 1;
+    width: fit-content;
+}

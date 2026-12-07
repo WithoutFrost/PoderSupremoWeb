@@ -1,0 +1,7 @@
+/*
+** Lista de Itens para Exportar ou Importar.
+*/
+.export_import__listed_character {
+    font-size: var(--fs-primary);
+    padding-left: 1vw;
+}

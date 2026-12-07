@@ -1,0 +1,52 @@
+/*  */
+.feature__block {
+    display: grid;
+    grid-template-columns: 50% 30% 15% 5%;
+    align-items: center;
+    box-sizing: border-box;
+}
+.feature__name { font-size: 1.6vw; }
+.feature__block:hover {
+    border-width: 1px;
+    border-style: solid;
+    border-image: linear-gradient(
+        to left, 
+        rgba(0, 0, 0, 1) 1%, 
+        var(--clr-primary) 50%, 
+        rgba(0, 0, 0, 1) 100%) 100% 0 100% 0/3px 0 3px 0 stretch;   
+}
+
+/* Lista */
+.feat_list__block { display: grid; }
+
+/* Bloco com Botão de Adicionar características */
+.feat_list__addButton_block { 
+    text-align: center; 
+    display: grid;
+}
+.feat_list__addButton_block button { 
+    font-size: var(--fs-header-secondary);
+    margin: 0 1vw;
+    border: var(--brd-style-primary);
+}
+
+.feature-input-text {
+    font-size: var(--fs-primary);
+    width: 90%;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}
+
+.feat_list__list {
+    display: grid;
+    align-items: flex-start;
+    overflow-y: auto;
+    border: 2px solid var(--clr-primary-dk);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    min-height: 14vh;
+    max-height: 18vh;
+    overflow-y: auto;
+    border-radius: 5px;
+    padding-top: 0.3vh;
+    padding-left: 0.3vh;
+}

@@ -1,0 +1,66 @@
+.modifier_block {
+    display: grid;
+    /*                  Nome, Graduação, Campo, Parcial, Deletar*/
+    grid-template-columns: 25% 15% 40% 15% 5%;
+    align-items: center;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+.modifier_block input[type=text] {
+    font-size: var(--fs-secondary);
+    width: 90%;
+    height: fit-content;
+    border-radius: var(--brd-rds-primary);
+}
+.modifier_block select { 
+    font-size: 1.3vw;
+    width: fit-content;
+    border-radius: var(--brd-rds-primary);
+}
+
+
+.modifier_block__trait:focus,
+.modifier_block__trait--invalid:focus {
+    z-index: 1;
+}
+
+/*
+** Parcial, onde a graduação é igual o valor
+*/
+.mod_block__partial_ranks fieldset input {
+    color: var(--clr-golden);
+    font-weight: bold;
+}
+
+/* Texto de quando Modificador tem um máximo que altera como funciona (Sutil, Indireto, Dimensional) */
+.modifier__max_rank_trait {
+    background-image: var(--clr-bg-gradient-left-ltr);
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    border: 2px solid white;
+    border-radius: var(--brd-rds-primary);
+    margin: 0 1vw 0 0;
+}
+
+/* Para Múltiplos Capangas */
+.multipleMinion:disabled { 
+    color: var(--clr-primary);
+    background-color: gray; 
+}
+
+/* Para Área */
+.area_mod__selection {
+    border: var(--brd-style-primary);
+}
+
+/* Limitado a Eventos Cósmicos */
+/* Modificador Inválido */
+.invalidMod { 
+    color: red;
+    border-color: red;
+}
+.invalidMod span { font-style: italic; }
+.invalidMod .modifier_block__trait { 
+    border-color: red;
+}

@@ -1,0 +1,6 @@
+#ability__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    row-gap: 40%;
+    margin-top: 10%;
+}

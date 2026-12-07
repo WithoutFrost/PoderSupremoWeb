@@ -1,0 +1,35 @@
+/* Tabela de Características Aumentadas */
+.enhanced_trait_table {
+    display: grid;
+    grid-column: span 5;
+    align-content: flex-start;
+    min-height: var(--hsz-pwr-section);
+    max-height: var(--hsz-pwr-section);
+    overflow-y: auto;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: 10px;
+    padding: 1vh 0 1vh 0.5vw;
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+}
+
+.enhanced_mod__sectionTitle {
+    display: grid;
+    grid-column: span 5;
+}
+.enhanced_mod__sectionTitle .power_element__sectionTitles {
+    text-align: center;
+    font-size: 2vw;
+}
+.enhanced_mod__sectionTitle .power_element__sectionTitles,
+.enhanced_mod__sectionTitle button {
+    width: 100%;
+}
+
+/* Vantagens Aumentadas */
+.enhanced_trait__advantages { grid-column: span 5; }
+.enhanced_trait__advantages .enhanced_advantages_section__table {
+    grid-column: span 5;
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    min-height: var(--hsz-pwr-section);
+    max-height: var(--hsz-pwr-section);
+}

@@ -1,0 +1,50 @@
+/* Cabeçalho das Seções */
+#characterPage__header {
+    color: white;
+    display: grid;
+    grid-auto-flow: column;
+    border-top: 1px solid var(--clr-brd-primary);
+    width: 100%;
+}
+
+/**********************************/
+/****** Botões do Cabeçalho ******/
+/**********************************/
+.header__button, .header__button--selected {
+    display: grid;
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+    font-size: var(--fs-header-secondary);
+    color: var(--clr-primary);
+}
+.header__button:hover { cursor: pointer; }
+
+/* Fundo de Botão Não-Selecionado */
+.header__button { background-image: var(--clr-bg-gradient-top-bot); }
+/* Fundo de Botão Selecionado */
+.header__button--selected { background-color: var(--Primary__BGColor); }
+
+/* Imagem do Botão */
+.header__button__icon { 
+    width: 3vw;
+    height: 4vh;
+    padding-top: 0.5vh;
+}
+
+/* Barra de Contagem de Pontos */
+.header__button__progressBar {
+    width: 80%;
+    height: 1vh;
+}
+
+/**********************************/
+/* Descrição do item do Cabeçalho */
+/**********************************/
+#header__button__description {
+    background-color: var(--Primary__BGColor);
+    font-family: var(--ff-secondary);
+    color: white;
+    font-size: 1.1vw;
+    padding-left: 1%;
+}

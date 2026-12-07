@@ -1,0 +1,89 @@
+.panel-grid {
+    display: grid;
+    grid-template-rows: 8% 92%;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    background-color: #111;
+    font-family: var(--ff-secondary);
+    font-size: var(--fs-primary);
+}
+.panel-grid select, .panel-grid button {
+    cursor: pointer;
+    font-size: var(--fs-primary);
+    font-family: var(--ff-primary);
+}
+
+/***************/
+/** Cabeçalho */
+/***************/
+#panel__header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    background-image: var(--clr-bg-gradient-left-ltr);
+    width: 100%;
+}
+#panel__header select {
+    font-weight: bold;
+    background-color: var(--clr-secondary);
+    color: #111;
+    border: 1px solid var(--clr-brd-primary);
+    border-radius: var(--brd-rds-primary);
+    width: fit-content;
+}
+#panel__header select:hover { background-color: var(--clr-bg-golden); }
+#panel__header select:hover option { 
+    background-color: var(--clr-bg-secondary-ltst); 
+    color: #111;
+}
+#panel__header select:hover option:hover { 
+    background-color: var(--clr-bg-secondary-ltst); 
+    color: white;
+}
+
+#panel__header button {
+    max-width: fit-content;
+    background-color: var(--clr-secondary);
+    color: #111;
+    border: 1px solid var(--clr-brd-primary);
+    padding: 0.2vh 0.6vw;
+    font-weight: bold;
+}
+#panel__header button:hover { background-color: var(--clr-bg-golden); }
+#panel__header button:disabled {
+    cursor: default;
+    background-color: lightgrey;
+}
+
+/************************/
+/* Corpo de Informações */
+/************************/
+#sidePanel__body {
+    background-color: #eee;
+    border: 5px solid var(--clr-brd-primary);
+    padding: 5px;
+    font-size: var(--fs-secondary);
+    width: 34vw;
+}
+#resume-body {
+    height: 99%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/*************************/
+/* Janela da Ficha Maior */
+/*************************/
+.modal-content:has(#panel__sheet_modal) {
+    margin: 0;
+    max-width: 60%;
+}
+#panel__sheet_modal {
+    max-height: 80vh;
+    padding: 1%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}

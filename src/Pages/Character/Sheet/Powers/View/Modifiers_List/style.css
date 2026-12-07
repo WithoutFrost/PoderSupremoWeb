@@ -1,0 +1,35 @@
+.add_mod { 
+    display: grid; 
+}
+.add_mod__button {
+    font-size: 2vw;
+    padding: 0.5vh 1vw;
+    margin: 0.5vh 1vw;
+    border-radius: var(--brd-rds-primary);
+    border: 2px solid var(--clr-primary-dk);
+}
+.add_mod__button:hover {
+    color: black;
+    cursor: pointer;
+}
+.add_mod__button img { width: 2vw; }
+
+/* Lista de Modificadores */
+.modifier_list--invalid,
+.modifier_list { 
+    grid-column: span 5; 
+    padding: 1vh 1vw;
+    border-radius: 12px;
+}
+.modifier_container {
+    border: 2px solid var(--clr-primary-dk);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    min-height: 14vh;
+    max-height: 18vh;
+    overflow-y: auto;
+    border-radius: 5px;
+    padding-top: 0.3vh;
+    padding-left: 0.3vh;
+}
+.modifier_list--invalid { color: red; }
+.modifier_container input[type=number] { width: 2vw; }

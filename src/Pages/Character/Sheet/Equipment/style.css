@@ -1,0 +1,92 @@
+#equipment_section {
+    display: grid;
+    align-content: flex-start;
+    height: 73vh;
+    row-gap: 1vh;
+}
+#equipment_section button { cursor: pointer; }
+#equipment_section__header { font-size: 2vw; }
+
+.--equip_modal button { cursor: pointer; }
+.--equip_modal button:not(.equip_listed__header){
+    font-size: 1.2vw;
+}
+
+.equipments__container {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+}
+.equipments_container__list {
+    display: grid;
+    grid-template-columns: 5% 45% 30% 10% 5%;
+    align-items: center;
+    text-align: center;
+    font-size: 1.3vw;
+    padding-left: 1vw;
+    border-radius: 5px;
+}
+.equipments_container__list header { font-family: var(--ff-primary); }
+
+.equip_button_headers {
+    display: grid;
+    grid-auto-flow: column;
+    align-content: flex-start;
+    align-items: center;
+    /* grid-template-columns: auto auto; */
+    text-align: center;
+    font-size: var(--fs-primary);
+    letter-spacing: var(--lttr-spc-primary);
+    font-family: var(--ff-primary);
+}
+.equip_button_headers .addPower__button {
+    font-size: var(--fs-primary);
+}
+
+/* ***************************************** */
+/* 1.9.8 Modal */
+/* NADA funcionou como eu queria. Tive que usar medidas fixas. Tomar no rego. */
+/* ***************************************** */
+.add_equipment_modal {
+    display: grid;
+    align-content: flex-start;
+    width: 80vw;
+    height: 80vh;
+    font-weight: normal;
+    grid-template-rows: auto 90%;
+}
+.add_equipment_modal * { box-sizing: border-box; }
+
+.add_equipment_modal header.grid_column button {
+    border-radius: 10px 10px 0 0;
+    border: none;
+    border-top: var(--brd-style-primary);
+    box-sizing: border-box;
+}
+
+.equip_tab--selected {
+    background-color: var(--clr-primary);
+    color: black;
+}
+
+
+.equip_modal__wrapper {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    height: 100%;
+}
+.equip_modal__description {
+    font-size: var(--fs-primary);
+    /* width: 50%; */
+    padding: 0.6vw;
+    overflow-y: auto;
+    text-align: left;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: 6px;
+    color: #EEEEEd;
+    height: 75vh;
+}
+.equip_list_column {
+    height: 70vh;
+    overflow-y: auto;
+}

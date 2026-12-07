@@ -1,0 +1,10 @@
+:root {
+    --opt_array: rgb(231, 171, 58);
+    --opt_multiPowers: rgb(134, 197, 6);
+    --opt_damage: rgb(248, 76, 76);
+    --opt_affliction: rgb(101, 216, 255);
+}
+.option_affli  { background-color: var(--opt_affliction); }
+.option_damag  { background-color: var(--opt_damage); }
+.option_multi  { background-color: var(--opt_multiPowers); }
+.option_array  { background-color: var(--opt_array); }

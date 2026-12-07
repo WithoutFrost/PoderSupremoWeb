@@ -1,0 +1,18 @@
+/* Crítico Aprimorado */
+.advantages-table__improvedCritical {
+    display: grid;
+    align-items: center;
+
+}
+.advantages-table__improvedCritical input { height: 1.8vw; }
+
+.advantages-table__improvedCritical select { 
+    font-size: 1.6vw;
+    width: 95%;
+}
+
+.improvedCritical__block {
+    display: grid;
+    grid-template-columns: 50% 20% 25% 5%;
+    align-items: center;
+}

@@ -1,0 +1,29 @@
+.power_totalSpent {
+    display: grid; 
+    background-image: var(--clr-bg-gradient-left-ltr);
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    font-weight: bold;
+    color: var(--clr-primary-dk);
+    margin: 1vh 0;
+    padding: 0.5vh 0;
+    border: 2px solid var(--clr-primary-dk);
+    border-radius: 6px;
+}
+
+.alteredParameter {
+    background-color: darkgoldenrod;
+    padding: 0.1vh 0.5vw;
+    border-radius: 2px;
+}
+
+.benefits_block {
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    color: white;
+    margin: 0 2vw;
+    padding: 0.5vh 0;
+    border: 2px solid white;
+    border-radius: 6px;
+    padding: 0.8vh 1vw;
+}

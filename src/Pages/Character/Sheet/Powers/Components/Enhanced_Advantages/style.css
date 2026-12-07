@@ -1,0 +1,27 @@
+/* Tabela de Vantagens Aumentadas */
+.enhanced_advantages_section__table {
+    display: grid;
+    grid-column: span 5;
+    align-content: flex-start;
+    font-size: 1.6vw;
+    overflow-y: auto;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: var(--brd-radius-primary);
+    padding: 1vh 0 1vh 0.5vw;
+    font-family: var(--ff-primary);
+}
+
+.enhanced_advantages_section__table select { font-size: 1.6vw; }
+
+.enhanced_adv__sectionTitle {
+    display: grid;
+    grid-column: span 5;
+}
+.enhanced_adv__sectionTitle .power_element__sectionTitles {
+    text-align: center;
+    font-size: 2vw;
+}
+.enhanced_adv__sectionTitle .power_element__sectionTitles,
+.enhanced_adv__sectionTitle button {
+    width: 100%;
+}

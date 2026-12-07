@@ -1,0 +1,19 @@
+/* Modal de Efeitos */
+.effectModal {
+    max-width: 60vw;
+    max-height: 60vh;
+    overflow-y: auto;
+    /* color: var(--clr-primary-dk); */
+    color: white;
+}
+.effect_selectable {
+    padding: 3px 5px;
+    border-radius: 5px;
+    color: white;
+    background-color: darkgoldenrod;
+    width: fit-content;
+}
+.effect_selectable:hover {
+    background-color: var(--clr-secondary);
+    font-weight: bold;
+}

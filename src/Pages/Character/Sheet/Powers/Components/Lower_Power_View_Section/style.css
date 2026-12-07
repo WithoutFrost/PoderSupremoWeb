@@ -1,0 +1,18 @@
+.power_extras {
+    grid-column: span 5;
+    display: grid;
+    grid-auto-flow: column;
+    column-gap: 2vw;
+    max-height: 15vh;
+    /* overflow-y: hidden; */
+}
+
+.power_extras__section {
+    display: grid; 
+    height: fit-content;
+    width: 25vw;
+}
+
+.listed_extra:before {
+    content: '• ';
+}

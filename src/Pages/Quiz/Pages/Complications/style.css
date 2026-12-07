@@ -1,0 +1,83 @@
+.quiz_complications__page {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    width: 95vw;
+}
+
+.quiz_complications__page .homePageButtons {
+    border-radius: 10px;
+    width: 80%;
+    font-size: 2vw;
+    margin: 2% 0;
+}
+
+.quiz_complications__page header {
+    grid-column: span 2;
+    text-align: center;
+}
+.quiz_complications__page header p {
+    font-size: 1.3vw;
+    padding: 0 1vw;
+}
+
+.quiz_complications__page .quiz_header__subheader { padding: 0.5vh 0; }
+.quiz_complications__page .quiz_choice { padding: 0.3vh 0; }
+
+/* Sides Title */
+.complication_section__titles {
+    font-size: 2.5vw;
+    font-weight: bold; 
+    text-align: center;
+    background-color: #00000060;
+    padding: 0.5vh 0.5vw;
+}
+
+/* Container Item da Listagem */
+.complication_item__block {
+    display: grid; 
+    row-gap: 0.5vh;
+    align-items: flex-start;
+}
+
+/* Lista de Motivações */
+#quiz_complications__motivations_block {
+    max-height: 50vh;
+    overflow-y: scroll;
+    margin: 0 0.5vw;
+    padding: 0 0.5vw;
+    border-top: 2px solid var(--clr-secondary);
+    border-bottom: 2px solid var(--clr-secondary);
+    border-radius: 10px;
+    background-color: #00000060;
+}
+#motivations_list {
+    display: grid;
+    padding: 1vh 0;
+    row-gap: 1%;
+}
+
+/* Lista de Complicações */
+#quiz_complications__complications_block {
+    display: grid;
+    row-gap: 1vh;
+    align-content: center;
+}
+
+#complications_list {
+    display: grid;
+    grid-template-columns: repeat(2, 45%);
+    height: 45vh;
+    width: 100%;
+    overflow-y: scroll;
+    padding: 0 1vw;
+    border-top: 2px solid var(--clr-secondary);
+    border-bottom: 2px solid var(--clr-secondary);
+    border-radius: 10px;
+    background-color: #00000060;
+
+    justify-content: center;
+    padding: 1vh 0;
+    column-gap: 5%;
+    row-gap: 1%;
+}
+#complications_list .quiz_choice { height: fit-content; }

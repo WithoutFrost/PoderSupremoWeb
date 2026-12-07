@@ -1,0 +1,181 @@
+.character-sheet {
+    width: 210mm;
+    box-sizing: border-box;
+    background-color: #eee;
+    /* margin: 0 auto; */
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    font-size: 12pt;
+    line-height: 1.5;
+    align-self: center;
+}
+.character-sheet * {
+    box-sizing: border-box;
+}
+
+.character-sheet li {
+    page-break-inside: avoid;
+}
+
+.character-sheet:not(:first-of-type) {
+    page-break-before: always;
+}
+
+/* ****************************** */
+/* Edição para os painéis */
+/* ****************************** */
+#resume-body .character-sheet #ps_journal-block {
+    display: none;
+}
+
+#resume-body .character-sheet {
+    transform-origin: top left;
+    align-self: center;
+    height: 100%;
+}
+
+#panel__sheet_modal .character-sheet {
+    height: 100vh;
+}
+
+#sheets_preview { 
+    position: relative;
+}
+
+/* ****************************** */
+.character-sheet header {
+    padding: 5px 0;
+    font-weight: bold;
+}
+
+.character-sheet .section-title {
+    font-size: 16pt;
+    font-weight: bold;
+    padding: 0 10px;
+    text-align: center;
+    text-transform: uppercase;
+    page-break-inside: avoid;
+}
+
+.character-sheet .subsection-title {
+    padding: 0 8px;
+    text-align: center;
+    text-transform: uppercase;
+    page-break-inside: avoid;
+}
+
+/* ******************* */
+/* Cabeçalho */
+/* ******************* */
+.main_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 22pt;
+    page-break-inside: avoid;
+}
+
+.power-level {
+    font-weight: bold;
+    border-radius: 20px;
+    white-space: nowrap;
+    font-size: 2vw;
+}
+
+/* ******************* */
+/* Corpo */
+/* ******************* */
+.body-block {
+    padding: 5px 10px;
+}
+
+/* ************ */
+/* Imagem */
+/* ************ */
+.sheet_char_image {
+    text-align: center;
+    border-radius: 5px;
+    margin: .5vh 0;
+    width: calc(210mm * .5);
+    max-height: calc(297mm * .5);
+}
+
+/* ************************* */
+/* Blocos de Habilidade */
+/* ************************* */
+.ps_abilities-block {
+    display: grid;
+    grid-template-columns: repeat(3, 33%);
+    text-align: center;
+}
+
+/* ************************* */
+/* Blocos de Defesa */
+/* ************************* */
+.ps_defenses-block {
+    display: grid;
+    text-align: center;
+    /* grid-template-columns: 17.5% 17.5% 30% 17.5% 17.5%; */
+    grid-template-columns: 50% 50%;
+    white-space: nowrap;
+}
+
+/* ************************* */
+/* Blocos de Perícia */
+/* ************************* */
+.ps_skills-block {
+    display: grid;
+    grid-template-columns: 40% repeat(4, 15%);
+}
+
+.ps_skill-item {
+    display: grid;
+    grid-template-columns: 40% repeat(4, 15%);
+    grid-column: span 5;
+    width: 100%;
+    page-break-inside: avoid;
+}
+.ps_skill-item header {
+    text-align: left;
+}
+
+.ps_skills-block div, .ps_skills-block header {
+    padding: 5px;
+}
+
+.ps_skills-block div {
+    display: grid;
+    align-items: center;
+    text-align: center;
+}
+
+/* ************************* */
+/* Blocos de Vantagens */
+/* ************************* */
+/* #ps_advantages-block {} */
+
+/* ************************* */
+/* Blocos de Poderes */
+/* ************************* */
+.ps_powers-block {
+    line-height: 1.2;
+}
+.ps_powers-block > div {
+    padding: 5px 0;
+}
+
+.ps_power_item {
+    page-break-inside: avoid;
+}
+/* ************************* */
+/* Blocos de Ofensiva */
+/* ************************* */
+.ps_offensive-block > div {
+    padding: 5px 0;
+    page-break-inside: avoid;
+}
+
+.ps_offensive-item {
+    page-break-inside: avoid;
+}

@@ -1,0 +1,75 @@
+.power_configuration {
+    background-color: var(--clr-bg-primary-drkst);
+    color: var(--clr-primary);
+    border: 2px solid var(--clr-primary);
+    border-radius: 5px;
+    width: fit-content;
+    padding: 0.5vh 0.5vw;
+    float: right;
+}
+.power_configuration:hover {
+    background-color: var(--clr-golden);
+    color: var(--clr-bg-primary-drkst);
+    border: 2px solid var(--clr-primary);
+    cursor: pointer;
+}
+.power_configuration:hover .power_config__dropdown {
+    display: block;
+}
+
+/* Dropdown de Configurações de Poder */
+.power_config__dropdown {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    background-color: var(--clr-bg-primary-drkst);
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+.dropdown-content { 
+    display: grid; 
+    border: 2px solid var(--clr-primary);
+    border-radius: 5px;
+    padding: 0.5vh 0.25vw;
+}
+/* Divs Botões */
+.power_config__opt:before { content: '• '; }
+.power_config__opt {
+    padding: 0.5vh 0.25vw;
+    color: var(--clr-primary-dk);
+}
+.power_config__opt:hover {
+    background-color: var(--clr-golden);
+    color: white;
+    border-radius: var(--brd-rds-primary);
+}
+.exclusive_option { color:lightblue; }
+.exclusive_option:hover { 
+    background-color:lightblue; 
+    color: black;
+}
+
+/******************************************************/
+/* Configurações para Vantagens Aumentadas em Poderes */
+/******************************************************/
+.power_config__advantages .enhanced_advantages_section__table {
+    width: 60vw;
+    height: 40vh;
+}
+
+/* Quando da erros no poder */
+.power--invalid { 
+    border-color: red; 
+}
+.power--invalid:hover {
+    border-color: red;
+    background-color: red;
+}
+.pwr_error_bt { 
+    color: red; 
+    font-weight: bold;
+}
+.pwr_error_bt:hover { 
+    background-color: red; 
+    color: black !important;
+}

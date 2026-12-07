@@ -1,0 +1,24 @@
+#quiz_end__page {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+#quiz_end__page aside {
+    display: grid;
+    height: fit-content;
+    align-items: end;
+    font-size: var(--fs-primary);
+    padding: 0 1vw;
+}
+#quiz_end__page aside .homePageButtons { font-size: 1.8vw; }
+
+#quiz_end__char_sheet {
+    height: 75vh;
+    overflow-y: auto;
+    border: 2px solid var(--QuizFontColor);
+    border-radius: 6px;
+    color: black;
+    background-color: #00000080;
+    transform: scale(0.95);
+}

@@ -1,0 +1,35 @@
+/* Lista de Poderes em um Arranjo */
+.arrayList__block__list {
+    grid-template-columns: 5% 85% 10%;
+}
+/* .arrayList__block__list .lst--disabled {
+    background-image: var(--clr-bg-gradient-disabled-drkr);
+} */
+
+.array_removable {
+    grid-column: span 2;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--ff-primary);
+    font-size: var(--fs-header-primary);
+}
+
+.array_base_power {
+    /* margin: 1vh 2vw; */
+    padding: 1vh 1vw;
+    color: var(--clr-primary-drkr);
+    border: 2px solid var(--clr-primary-dkr);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    border-radius: 6px;
+}
+.array_base_power .powerElementInnerTitles { 
+    font-weight: bold; 
+    font-family: var(--ff-primary);
+}
+
+.array_comp__off_button {
+    font-size: var(--fs-header-primary);
+    border: var(--brd-style-primary);
+    cursor: pointer;
+}

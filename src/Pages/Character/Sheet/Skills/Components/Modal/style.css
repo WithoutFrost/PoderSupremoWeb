@@ -1,0 +1,24 @@
+/****************************/
+/* A totalidade do "botão" */
+/****************************/
+.listed_skill__block {
+    display: grid;
+    width: 90%;
+    padding-left: 2.5vw;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    color: var(--clr-golden);
+    background-color: var(--clr-bg-primary-drkst);
+    border: var(--brd-style-primary);
+    border-radius: 30px 0 0 30px;
+}
+.listed_skill__block:hover {
+    background-color: var(--clr-golden);
+    color: var(--clr-bg-primary-drkst);
+    cursor: pointer;
+}
+.listed_skill__block:hover .listed_skill__header { border-color: var(--clr-bg-primary-drkst); }
+
+.listed_skill__title {
+    font-size: var(--fs-primary);
+}

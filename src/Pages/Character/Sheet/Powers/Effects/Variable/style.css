@@ -1,0 +1,37 @@
+/*************************************/
+/* Variável */
+/*************************************/
+.variable-list-grid {
+    display: grid;
+    grid-template-columns: 10% 90%;
+    grid-column: span 5;
+    margin-right: 10px;
+    align-items: center;
+    row-gap: 1vh;
+    max-height: 30vh;
+    overflow-y: auto;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: 10px;
+}
+
+/* Campo de Limitador e Pontuação */
+.variable__header {
+    grid-column: span 5;
+    display: grid; 
+    grid-template-columns: 70% auto auto;
+    justify-self: center;
+    align-items: center;
+    width: 90%;
+
+    margin: 1vh 2vw;
+    padding: 1vh 1vw;
+
+    color: var(--clr-primary-dk);
+    border: 2px solid var(--clr-primary-dk);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    border-radius: 6px;
+    font-weight: bold;
+}
+.variable__allocated {
+    font-size: var(--fs-primary);
+}

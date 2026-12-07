@@ -1,0 +1,63 @@
+.gallery_panel {
+    display: grid;
+    text-align: center;
+    margin: 0 10%;
+    gap: 0.3vh;
+    width: 80%;
+    min-height: fit-content;
+    max-height: 99%;
+}
+.gallery_panel .sidePanelTitles {
+    color: white;
+    background-image: var(--clr-bg-gradient-left-ltr);
+    border-radius: 6px;
+    padding: 0 0.5vw;
+}
+
+/* Botão de Adicionar Imagens */
+#add_img__bt {
+    font-size: 1.5vw;
+    width: 50%;
+    border-radius: var(--brd-rds-primary);
+    align-self: flex-start;
+    justify-self: center;
+    height: fit-content;
+}
+
+/* Texto quando não tem imagem */
+.change_main_image__text { cursor: pointer; }
+.change_main_image__text:hover { 
+    background-color: black;
+    color: white;
+    padding: 0 0.5vw;
+    line-break: avoid;
+}
+
+.gallery_grid {
+    display: grid;
+    width: 100%;
+    justify-content: space-evenly;
+    grid-template-columns: repeat(2, auto);
+    
+    column-gap: 2vw;
+}
+.gallery_item {
+    display: grid;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.gallery_item button {
+    width: fit-content;
+    border-radius: 6px;
+    padding: 0.3vh 0.6vw;
+    font-size: 1vw !important;
+}
+
+@keyframes gal_scale_in {
+    0% { transform: scale(0.8); }
+    100% { transform: scale(1); }
+}
+@keyframes gal_scale_out {
+    0% { transform: scale(1); }
+    100% { transform: scale(0.8); }
+}

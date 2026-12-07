@@ -1,0 +1,124 @@
+/* Home Conteúdo por Completo */
+#homePage {
+    height: calc(100vh - var(--menubar-height));
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(3, 25%);
+    grid-template-rows: 40% 30% 10%;
+    row-gap: 10%;
+    column-gap: 5%;
+    text-align: center;
+    color: white;
+    background-color: black;
+    align-content: flex-start;
+    justify-content: center;
+    background-image: url('../../Media/HomePageBG.jpeg');
+    background-repeat: no-repeat; /* Do not repeat the image */
+    background-size: cover; /* Resize the background image to cover the entire container */
+}
+
+/* Cabeçalho com a Imagem */
+.home-header { 
+    grid-column: span 3;
+    color: var(--clr-primary);
+    font-weight: bold;
+    font-size: var(--fs-primary);
+    padding-top: 6%;
+}
+.home-header img {
+    width: 33%;
+}
+
+/* Opções da Home */
+.homeOptionGrid {
+    display: grid;
+    height: fit-content;
+    background-color: var(--clr-bg-primary);
+    border-radius: 0 0 6px 6px;
+    height: 80%;
+}
+.homeOptionGrid p {
+    font-size: 1.3vw;
+    padding: 0.1vh 1vw;
+}
+
+/***********************/
+/* Botões da Home */
+/***********************/
+.homePageButtons, .homePageValidBt, .homePageInvalidBt {
+    color: var(--clr-primary);
+    cursor: pointer;
+    font-weight: bold;
+    background-image: linear-gradient(var(--Secondary__BGColor), var(--clr-bg-tertiary));
+    border: 1px solid var(--clr-brd-primary);
+    border-radius: 0 0 0 0;
+    width: 100%;
+    font-size: 2.8vw;
+    padding: 1vh 0;
+    font-family: var(--ff-primary);
+    letter-spacing: var(--lttr-spc-primary);
+}
+.homePageButtons a, .homePageValidBt a, .homePageInvalidBt a { 
+    text-decoration: none; 
+}
+.homePageButtons a:visited, .homePageValidBt a:visited, .homePageInvalidBt a:visited {
+    color: inherit;
+}
+.homePageButtons:hover { 
+    background-image: none;
+    background-color: lightblue;
+    color: black;
+}
+.homePageButtons:disabled {
+    background-image: linear-gradient(#00000075, #80808045);
+    font-style: italic;
+    color: #00000070;
+    cursor: default;
+}
+
+.--homeBT_selected {
+    background-image: none;
+    background-color: lightblue;
+    color: black;
+}
+
+/* Label de Carregar Ficha */
+.homePageButtons label {
+    cursor: pointer;
+}
+
+/* Botão com Invalidez */
+.homePageInvalidBt { 
+    background-image: none;
+    background-color: red;
+}
+.homePageInvalidBt:hover{ 
+    background-image: none;
+    background-color: red;
+}
+
+/* Botão com Validez */
+.homePageValidBt { 
+    background-image: none;
+    color: white;
+    background-image: linear-gradient(lawngreen, lightgreen, whitesmoke);
+}
+.homePageValidBt:hover{ 
+    background-image: none;
+    color: black;
+    background-image: linear-gradient(lawngreen, lightgreen, whitesmoke);
+}
+
+/***********************/
+/* Créditos */
+/***********************/
+.homePage-footer {
+    grid-column: span 3;
+    width: fit-content;
+    justify-self: center;
+}
+.homePage-footer .homePageButtons {
+    font-size: var(--fs-primary);
+    font-weight: normal;
+    padding: 1vh 1vw;
+}

@@ -1,0 +1,33 @@
+.portfolio-page {
+    /* 
+    background-image: url('../../Media/poder-supremo-fundo-cropped.jpeg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    */
+    background-color: black;
+    display: grid;
+    grid-template-rows: 10% 90%;
+    height: calc(100vh - var(--menubar-height));
+    font-family: var(--ff-primary);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 1.0vw;
+}
+::-webkit-scrollbar-track {
+    border-radius: 10px;
+    background-color: var(--clr-bg-secondary-ltst);
+}
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background-color: var(--clr-bg-primary);
+    box-shadow: inset 0 0 6px var(--clr-secondary);
+}
+
+.minButton, .plusButton {
+    font-size: var(--sz-bt-primary);
+    font-weight: bold;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}

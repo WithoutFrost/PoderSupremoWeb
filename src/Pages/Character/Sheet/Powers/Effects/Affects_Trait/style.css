@@ -1,0 +1,28 @@
+.affect_trait {
+    grid-column: span 5;
+
+    display: grid; 
+    grid-template-columns: 20% 25% 15% 35%;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 2%;
+
+    margin: 0 2vw;
+    padding: 0.8vh 1vw;
+
+    color: var(--clr-primary-drkst);
+    border: 2px solid var(--clr-primary-drkst);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    border-radius: 6px;
+}
+
+.affect_trait__trait { width: 100%; }
+
+.affect_trait__trait, .affect_trait__select {
+    font-size: var(--fs-primary);
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    padding: 0.1vh 0;
+}
+
+.affect__invalid { border-color: red ; }

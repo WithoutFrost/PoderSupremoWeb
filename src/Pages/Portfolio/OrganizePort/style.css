@@ -1,0 +1,24 @@
+#reorderPage {
+    background-image: var(--clr-bg-gradient-top-bot);
+    color: white;
+    padding: 5%;
+    display: grid;
+    grid-template-rows: 20% 70%;
+    align-content: flex-start;
+    height: 50vh;
+}
+#reorderPage header { text-align: center; }
+
+#reorderPage__character_list {
+    display: grid;
+    align-content: flex-start;
+    padding: 2%;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}
+
+.reorderPage__listed_character {
+    display: grid;
+    grid-template-columns: 60% repeat(3, 10%);
+}
+.reorderPage__listed_character * { font-size: 1.5vw; }

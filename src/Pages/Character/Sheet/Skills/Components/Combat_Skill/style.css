@@ -1,0 +1,9 @@
+.attack-selection-field {
+    width: 100%;
+    font-size: var(--fs-primary);
+    box-sizing: border-box;
+}
+.attack-selection-field:focus {
+    z-index: 1;
+    width: fit-content;
+}

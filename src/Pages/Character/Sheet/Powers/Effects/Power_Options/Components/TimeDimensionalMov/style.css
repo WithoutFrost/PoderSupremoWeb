@@ -1,0 +1,9 @@
+.option_timeDimensional__text {
+    background-image: var(--clr-bg-gradient-left-ltr);
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    border: 2px solid white;
+    border-radius: var(--brd-rds-primary);
+    margin: 0 1vw 0 0;
+}

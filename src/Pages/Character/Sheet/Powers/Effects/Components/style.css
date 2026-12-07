@@ -1,0 +1,7 @@
+/* Ao filtrar poderes, exibe um texto mostrando quantos estão filtrados */
+.filterCount {
+    color: dimgrey;
+    padding-left: 2vw;
+    font-size: var(--fs-primary); 
+    font-style: italic;
+}

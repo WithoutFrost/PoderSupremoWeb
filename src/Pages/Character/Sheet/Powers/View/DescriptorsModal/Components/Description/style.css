@@ -1,0 +1,14 @@
+
+/* Descrição do Poder */
+.power_description {
+    margin-left: 0.3vw;
+}
+.power_description textarea {
+    min-height: 12vh;
+    max-height: 12vh;
+    width: 98%;
+    white-space: pre-wrap;
+    resize: vertical;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}

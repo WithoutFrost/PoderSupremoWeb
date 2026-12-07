@@ -1,0 +1,71 @@
+/* Área de texto de descrição */
+#quiz_intro {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    row-gap: 2vh;
+}
+
+/* Descrição do Quiz, na Intro. */
+#quiz_intro_description {
+    grid-column: span 2;
+    text-align: left;
+    padding: 0 15%;
+    color: white;
+    font-size: var(--fs-primary);
+}
+
+/* Container dos passos do quiz */
+#quiz_intro__steps_block { 
+    display: grid;
+    padding: 0 5%;
+}
+.quiz_step {
+    border-top: var(--brd-style-primary);
+    border-left: var(--brd-style-primary);
+    border-right: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    padding: 1%;
+    font-size: 1.3vw;
+}
+.quiz_step:hover {
+    background-color: var(--clr-primary-dk);
+    color: black;
+    font-weight: bold;
+}
+.quiz_step:last-of-type { border-bottom: var(--brd-style-primary); }
+
+/* Descrição dos passos do Quiz, na Intro. */
+#quiz_intro__steps_description {
+    height: 30vh;
+    overflow-y: auto;
+    text-align: left;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    align-self: center;
+    color: white;
+    font-size: var(--fs-primary);
+    padding: 0 5%;
+}
+#quiz_intro__steps_description a { color: var(--linksColors); }
+
+/* Para os passos do quiz que contém vários itens a serem adicionados */
+.grid__three_col {
+    display: grid;
+    align-items: flex-start;
+    gap: 1vw;
+    text-align: center;
+    grid-template-columns: repeat(3, 33%);
+}
+
+/* Rodapé do Intro do Quiz */
+#quiz_intro__footer {
+    grid-column: span 2;
+    display: grid;
+    text-align: center;
+    row-gap: 0.5vh;
+}
+#quiz_intro__footer .homePageButtons {
+    font-size: 2.2vw;
+    width: 60%;
+}

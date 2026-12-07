@@ -1,0 +1,14 @@
+.summon_morph__naming {
+    font-size: 1.1vw;
+    border-radius: 3px;
+    margin-left: 2vw;
+    border: var(--brd-style-primary);
+    box-sizing: border-box;
+    color: dimgray;
+}
+.summon_morph__subtitle::before { content: '← '; }
+.summon_morph__subtitle {
+    font-size: 1vw;
+    font-style: italic;
+    margin-left: 1vw;
+}

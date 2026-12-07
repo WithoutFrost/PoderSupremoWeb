@@ -1,0 +1,29 @@
+.filter-field {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding-top: 0.2vh;
+    height: fit-content;
+}
+
+.filter-field input { 
+    width: 95%; 
+    height: 100%;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    color: black;
+    font-size: var(--fs-primary);
+    box-sizing: border-box;
+}
+.filter-field input:hover { background-color: lightblue; }
+
+.filter-field button { 
+    width: 10%;
+    height: 100%;
+    color: white;
+    background-color: red;
+}
+.filter-field button:hover {
+    color: red;
+    background-color: white;
+}

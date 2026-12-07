@@ -1,0 +1,6 @@
+.defense_comp__body__section {
+    display: grid;
+    text-align: center;
+    align-content: center;
+    row-gap: 0.2vh;
+}

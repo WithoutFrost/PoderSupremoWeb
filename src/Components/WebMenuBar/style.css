@@ -1,0 +1,475 @@
+.web-menubar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--menubar-height);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  background: linear-gradient(180deg, #0c1633 0%, #060b18 100%);
+  border-bottom: 1px solid rgba(218, 165, 32, 0.55);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  color: #e2e8f0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.web-menubar * {
+  box-sizing: border-box;
+}
+
+.web-menubar__left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.web-menubar__brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #ffe600 0%, #daa520 100%);
+  color: #060b18;
+  font-family: var(--ff-primary), sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.web-menubar__groups {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.web-menubar__group {
+  position: relative;
+}
+
+.web-menubar .web-menubar__trigger {
+  appearance: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 6px 14px;
+  height: 34px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+}
+
+.web-menubar .web-menubar__trigger:hover,
+.web-menubar .web-menubar__trigger.is-open {
+  background-color: #162a5c;
+  color: #ffe600;
+  border-color: rgba(255, 230, 0, 0.35);
+}
+
+.web-menubar .web-menubar__trigger.is-muted {
+  color: #64748b;
+}
+
+.web-menubar .web-menubar__trigger.is-muted:hover {
+  color: #94a3b8;
+  background-color: rgba(22, 42, 92, 0.45);
+  border-color: transparent;
+}
+
+.web-menubar__dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 245px;
+  max-height: calc(100vh - 54px);
+  overflow-y: auto;
+  padding: 5px;
+  border-radius: 6px;
+  background-color: #0b142c;
+  border: 1px solid rgba(218, 165, 32, 0.6);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.75);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 10000;
+}
+
+.web-menubar .web-menubar__item {
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  color: #f1f5f9;
+  font-family: inherit;
+  font-size: 15px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.1s ease, color 0.1s ease;
+}
+
+.web-menubar .web-menubar__item:hover:not(:disabled) {
+  background-color: #005db3;
+  color: #ffe600;
+}
+
+.web-menubar .web-menubar__item:disabled {
+  background: transparent;
+  color: #475569;
+  cursor: not-allowed;
+}
+
+.web-menubar__item-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.web-menubar__shortcut {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #94a3b8;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 3px;
+  padding: 1px 5px;
+  flex-shrink: 0;
+}
+
+.web-menubar .web-menubar__item:hover:not(:disabled) .web-menubar__shortcut {
+  color: #ffe600;
+  border-color: rgba(255, 230, 0, 0.4);
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.web-menubar .web-menubar__item:disabled .web-menubar__shortcut {
+  opacity: 0.45;
+}
+
+.web-menubar__separator {
+  height: 1px;
+  margin: 4px 6px;
+  background-color: rgba(218, 165, 32, 0.25);
+}
+
+.web-menubar__right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.web-menubar__port-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 300px;
+}
+
+.web-menubar__port-name {
+  font-weight: 600;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.web-menubar__badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.web-menubar__badge.is-unsaved {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+.web-menubar__badge.is-saved {
+  background-color: rgba(34, 197, 94, 0.16);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.web-menubar .web-menubar__quickbtn {
+  appearance: none;
+  background: linear-gradient(180deg, #ffe600 0%, #eab308 100%);
+  color: #060b18;
+  border: 1px solid #fef08a;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 6px 14px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: filter 0.12s ease, transform 0.08s ease;
+}
+
+.web-menubar .web-menubar__quickbtn:hover {
+  background: linear-gradient(180deg, #fef08a 0%, #facc15 100%);
+  color: #060b18;
+  filter: brightness(1.04);
+}
+
+.web-menubar__zoom {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(218, 165, 32, 0.4);
+  border-radius: 5px;
+  overflow: hidden;
+  background: rgba(15, 29, 64, 0.7);
+}
+
+.web-menubar .web-menubar__zoom-btn,
+.web-menubar .web-menubar__zoom-val {
+  appearance: none;
+  background: transparent;
+  border: none;
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  height: 32px;
+  padding: 0 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.web-menubar .web-menubar__zoom-val {
+  min-width: 44px;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffe600;
+}
+
+.web-menubar .web-menubar__zoom-btn:hover:not(:disabled),
+.web-menubar .web-menubar__zoom-val:hover {
+  background-color: #162a5c;
+  color: #ffe600;
+}
+
+.web-menubar .web-menubar__zoom-btn:disabled {
+  color: #475569;
+  cursor: not-allowed;
+}
+
+.web-menubar__env-tag {
+  font-size: 13px;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+@media (max-width: 780px) {
+  .web-menubar__env-tag,
+  .web-menubar__port-name {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   MOBILE HAMBURGER & SLIDE-OUT DRAWER (<= 768px)
+   ========================================================================== */
+.web-menubar .web-menubar__hamburger {
+  display: none;
+  appearance: none;
+  background: rgba(22, 42, 92, 0.75);
+  border: 1px solid rgba(218, 165, 32, 0.55);
+  border-radius: 6px;
+  color: #ffe600;
+  font-size: 18px;
+  width: 36px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.web-mobile-drawer__backdrop {
+  position: fixed;
+  top: var(--menubar-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 9998;
+  display: flex;
+}
+
+.web-mobile-drawer {
+  width: min(310px, 86vw);
+  height: 100%;
+  background: #081024;
+  border-right: 1px solid rgba(218, 165, 32, 0.55);
+  box-shadow: 8px 0 28px rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #f1f5f9;
+}
+
+.web-mobile-drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(218, 165, 32, 0.35);
+  background: #0c1633;
+}
+
+.web-mobile-drawer__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffe600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.web-mobile-drawer .web-mobile-drawer__close {
+  appearance: none;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: #f8fafc;
+  width: 34px;
+  height: 34px;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.web-mobile-drawer__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.web-mobile-drawer__section {
+  border: 1px solid rgba(49, 60, 124, 0.6);
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(13, 26, 66, 0.45);
+}
+
+.web-mobile-drawer .web-mobile-drawer__group-btn {
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.web-mobile-drawer .web-mobile-drawer__group-btn.is-expanded {
+  background: rgba(22, 42, 92, 0.85);
+  color: #ffe600;
+}
+
+.web-mobile-drawer .web-mobile-drawer__group-btn.is-muted {
+  color: #64748b;
+}
+
+.web-mobile-drawer__chevron {
+  font-size: 14px;
+}
+
+.web-mobile-drawer__items {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 6px 8px;
+  gap: 2px;
+  background: rgba(5, 10, 24, 0.65);
+}
+
+.web-mobile-drawer .web-mobile-drawer__item {
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 14.5px;
+  padding: 11px 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.web-mobile-drawer .web-mobile-drawer__item:active:not(:disabled),
+.web-mobile-drawer .web-mobile-drawer__item:hover:not(:disabled) {
+  background: #005db3;
+  color: #ffe600;
+}
+
+.web-mobile-drawer .web-mobile-drawer__item:disabled {
+  color: #475569;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .web-menubar {
+    padding: 0 10px;
+  }
+
+  .web-menubar .web-menubar__hamburger {
+    display: inline-flex;
+  }
+
+  .web-menubar__groups,
+  .web-menubar__zoom {
+    display: none;
+  }
+
+  .web-menubar__right {
+    gap: 6px;
+  }
+
+  .web-menubar .web-menubar__quickbtn {
+    font-size: 13px;
+    padding: 5px 10px;
+    height: 32px;
+  }
+}

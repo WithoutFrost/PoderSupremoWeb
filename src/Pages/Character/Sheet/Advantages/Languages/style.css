@@ -1,0 +1,32 @@
+/*********************************/
+/************ Idiomas ************/
+/*********************************/
+#languages-header {
+    background-color: var(--Primary__BGColor);
+}
+#languages-table {
+    display: grid;
+    grid-template-columns: repeat(4, 24%);
+    align-content: flex-start;
+    max-height: 14vh;
+    width: 100%;
+    row-gap: 0.2vh;    
+    overflow-y: auto;
+}
+#languages-table .textTrait {
+    box-sizing: border-box;
+    border: 2px var(--clr-tertiary) solid;
+    border-radius: 4px;
+    padding: 0.1em;
+    background-color: var(--clr-golden);
+}
+#languages-table .textTrait button {
+    width: fit-content;
+    border-radius: 5px;
+    font-size: var(--fs-secondary);
+}
+#languages-table .textTrait input { 
+    width: 90%;
+    border-radius: 4px;
+    padding-left: 0.5vw;
+}

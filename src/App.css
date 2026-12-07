@@ -1,0 +1,414 @@
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+/* Teste inicial, todo mundo ficou levemente mais encaixado mas também 
+forado lugar. */
+/* 
+* {
+  box-sizing: border-box;
+} 
+*/
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+html {
+  font-size: calc(16px * var(--ui-zoom, 1.45));
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  box-sizing: border-box;
+  cursor: default;
+}
+
+#root {
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  padding-top: var(--menubar-height);
+  overflow: hidden;
+}
+
+#App {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  margin-top: 0;
+  overflow: hidden;
+}
+
+body {
+  user-select: none;
+}
+
+/**********************************/
+/* Todos os botões do Programa */
+/**********************************/
+body button {
+  border-radius: var(--brd-rds-primary);
+  background-color: var(--clr-bg-primary-drkst);
+  color: var(--clr-primary);
+  height: fit-content;
+  font-family: var(--ff-primary);
+  cursor: pointer;
+}
+body button:hover {
+  color: var(--clr-bg-primary-drkst);
+  background-color: var(--clr-primary);
+}
+body button:disabled {
+  color: var(--clr-bg-primary-drkst);
+  background-color: grey;
+  border-color: black;
+}
+
+small {
+  font-size: 0.85rem;
+  font-style: italic;
+  cursor: default;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+}
+
+/****************/
+.table__header {
+  padding: 10px; 
+  background-color: var(--clr-secondary);
+  color: black;
+  border-radius: 8px; 
+  text-align: center;
+  font-weight: bold;
+}
+.table__light {
+  padding: 10px; 
+  background-color: var(--clr-bg-tertiary);
+  border-radius: 8px;
+}
+.table__CenterLight {
+  padding: 10px; 
+  background-color: var(--clr-bg-primary); 
+  border-radius: 8px; 
+  text-align: center;
+}
+.table__dark {
+  padding: 10px; 
+  border-radius: 8px;
+  background-color: var(--clr-bg-secondary);
+  font-weight: bold;
+  text-align: center;
+}
+
+.CustomTables {
+  border: 2px solid black;
+  border-radius: 15px;
+}
+/* Elemento */
+.behindTheMask { display: grid; }
+.behindTheMask header {
+  background-color: black; 
+  color: white;
+  font-size: 1.8vw;
+  padding: 5px; 
+  font-weight: bold;
+  border-radius: var(--brd-rds-primary);
+}
+.behindTheMask article {
+  background-color: var(--clr-bg-primary);
+  color: white;
+  padding: 5px; 
+  border-radius: var(--brd-rds-primary);
+}
+
+/*  */
+.sucess_result__table { 
+  display: grid; 
+  border: 2px solid black; 
+  text-align: center;
+}
+.sucess_result__table header {
+  padding: 10px; 
+  background-color: var(--clr-secondary);
+  color: black;
+  border: 2px solid white;
+  border-radius: 8px; 
+  text-align: center;
+  font-weight: bold; 
+}
+.sucess_result__table section {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  padding: 10px;
+}
+.sucess_result__table section:nth-child(even) { 
+  background-color: var(--clr-bg-tertiary);
+}
+.sucess_result__table section:nth-child(odd) { 
+  background-color: var(--clr-bg-primary);
+}
+
+/* Descrição de Efeito */
+.description__borderedBlock {
+  padding: 5px;
+  border: 2px solid white;
+  background-color: var(--clr-bg-secondary-lt);
+}
+.description__exampleBlock {
+  padding-left: 10px;
+  font-style: italic;
+}
+.power_effects__description { font-style: italic; }
+.power_effects__description span { font-weight: bold; }
+
+/**********************************/
+/* Para ToolTip */
+/**********************************/
+.def_toolTipText, .listed_mods_tooltip, .warning-tooltip { 
+  max-width: 60vw;
+  max-height: 60vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  text-align: left;
+  font-family: var(--ff-secondary);
+  /* font-size: 80% !important; */
+  padding: 1rem !important; 
+}
+.small_tooltip { 
+  max-width: 20vw;
+  max-height: 60vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  text-align: left;
+  font-size: 55% !important;
+  font-family: var(--ff-secondary);
+  padding: 1rem !important; 
+}
+.warning-tooltip { 
+  color: red !important; 
+  font-size: 1.5vw;
+  background-color: rgba(255, 255, 255, .5) !important;
+}
+.listed_mods_tooltip {
+  width: fit-content !important;
+  border-radius: 10px !important;
+}
+
+/* Header Tooltip */
+.header__button__toolTip {
+  font-size: 2vw !important;  
+  font-family: var(--ff-primary) !important;
+  background-color: #00000020;
+}
+
+/**************************************************
+** Usando essas diretrizes: 
+**  https://www.fixate.it/blog/make-your-css-variable-names-suck-less
+***************************************************/
+
+:root {
+  --menubar-height: 48px;
+  --ui-zoom: 1.45;
+  /**********************************/
+  /* Tamanho de Janelas */
+  /**********************************/
+  --sz-body-section: 100%;
+
+  /**********************************/
+  /* Cores */
+  /**********************************/
+  --clr-body-primary: #eee;
+  --clr-primary: #FFE600;
+  --clr-primary-dk: #FFD337;
+  --clr-primary-dkr: #EAD000;
+  --clr-primary-drkst: #F2A21E;
+  --clr-secondary: #0085FF;
+  --clr-tertiary: #352B20;
+  --clr-golden: #daa520; /* Golden Rod daa520 */
+  
+  --clr-bg-primary: #111054; 
+  --clr-bg-primary-lt: #0121A0;
+  --clr-bg-primary-drkst: #000;
+  --clr-bg-tertiary: #384265;
+  --clr-bg-secondary: #00376B;
+  --clr-bg-secondary-lt: #005db3;
+  --clr-bg-secondary-ltst: #0085FF;
+  --clr-bg-secondary-sft-lght: #76b7f3;
+  --clr-bg-golden: var(--clr-primary);
+  --clr-brd-abilities: var(--clr-bg-tertiary);
+
+  --brd-radius-port_item: 0; /* antes 10px. */
+
+  /* Font-Sizes (Escala em rem controlada por --ui-zoom, sem distorcer tooltips) */
+  --fs-primary: 1.15rem;
+  --fs-secondary: 0.9rem;
+  --fs-header-primary: 1.45rem;
+  --fs-header-secondary: 1.15rem;
+  --sz-bt-primary: 1.1rem;
+
+  /* Borders */
+  --brd-style-primary: 2px solid var(--clr-golden);
+  --brd-style-secondary: 2px solid var(--clr-primary);
+  /* Default Radius */
+  --brd-rds-primary: 3px;
+
+  /* Modal de Elemento */
+  --hsz-pwr-section: 12vh;
+  --hsz-pwr-lists: 35vh;
+  --hsz-pwr-modal: 70vh;
+
+  --clr-bg-body: var(--clr-bg-gradient-top-bot); /* black;*/
+
+  --ff-primary: 'BEBAS NEUE';
+  --ff-secondary: Arial, Helvetica, sans-serif;
+  --ff-abi_num: 'NEOESPORT';
+
+  /* Botões */
+  --clr-brd-primary: #313c7c; /* Um azul quase branco */
+  --Primary__BGColor: #132241;   /* Um azul leve escuro */
+  --Secondary__BGColor: #0d1a42; /* Um azul claro mais escuro */
+
+  /* Gradient Backgrounds */
+  --clr-bg-gradient-top-bot: linear-gradient(black, black, var(--Secondary__BGColor));
+  --clr-bg-gradient-top-bot-lt: linear-gradient(black, var(--Secondary__BGColor));
+  --clr-bg-gradient-top-bot-ltr: linear-gradient(black, var(--Secondary__BGColor), var(--Secondary__BGColor));
+  --clr-bg-gradient-top-bot-ltst: linear-gradient(var(--Secondary__BGColor), var(--clr-bg-secondary));
+
+  /* Seção e Subseção de Itens */
+  --clr-bg-gradient-left-ltr: linear-gradient(to left, var(--Primary__BGColor), var(--clr-bg-tertiary));
+
+  --clr-bg-gradient-left: linear-gradient(to left, var(--Primary__BGColor), var(--Secondary__BGColor));
+
+  --clr-bg-gradient-right: linear-gradient(to right, var(--Primary__BGColor), var(--Secondary__BGColor));
+
+  --clr-bg-gradient-right-ltr: linear-gradient(to right, var(--Primary__BGColor), var(--clr-bg-tertiary));
+
+
+  /* Bright Gradients */
+  --BrightGradLeftLighter: linear-gradient(to left, var(--clr-bg-secondary-lt), var(--clr-bg-secondary-ltst));
+  --BrightGradRightLighter: linear-gradient(to right, var(--clr-bg-secondary-lt), var(--clr-bg-secondary-ltst));
+
+  /* Gradient Disabled */
+  --clr-bg-gradient-disabled: linear-gradient(grey, darkgrey, grey);
+  --clr-bg-gradient-disabled-drkr: linear-gradient(darkgrey, dimgray, darkgrey);
+
+  /* Espaçamento necessário para a BEBAS NEUE */
+  --lttr-spc-primary: 0.5px;
+
+  /********************************/
+  /************* Quiz *************/
+  /********************************/
+
+  --QuizBGColor: linear-gradient(black, black);
+  --QuizFontColor: goldenrod;
+  --linksColors: var(--clr-secondary);
+
+}
+
+textarea {
+  font-family: var(--ff-secondary);
+}
+
+.personal_tab, 
+.skill_table {
+  letter-spacing: var(--lttr-spc-primary);
+}
+
+.h_100 { height: 100%; }
+.h_50 { height: 50%; }
+.h_40 { height: 40%; }
+.h_30 { height: 30%; }
+.w_100 { width: 100%; }
+.w_50 { width: 50%; }
+.grid_display { display: grid; }
+.grid_column { display: grid; grid-auto-flow: column; }
+.grid_center { align-items: center; }
+.grid_span1 { grid-column: span 1; }
+.grid_span2 { grid-column: span 2; }
+.grid_span3 { grid-column: span 3; }
+.grid_span4 { grid-column: span 4; }
+.grid_span5 { grid-column: span 5; }
+
+.grid { display: grid; }
+.flex { display: flex; }
+.align_center { align-items: center; }
+.align_self_center { align-self: center; }
+
+.flex_start { 
+  align-items: flex-start; 
+  align-content: flex-start;
+}
+.space-around { align-content: space-around; }
+.space-evenly { align-content: space-evenly; }
+
+.floatR { float: right; }
+
+.txt_center { text-align: center; }
+.txt_right { text-align: right; }
+
+.small {
+  font-size: 1vw;
+}
+
+.fs_secondary { font-size: var(--fs-secondary); }
+
+.vis_hidden { visibility: hidden; }
+.display_none { display: none; }
+
+.white { color: white; }
+.lightblue { color: lightblue; }
+
+.def_border { border: var(--brd-style-primary) }
+.def_fs { font-size: var(--fs-primary); }
+
+.hr_black { border-color: black; }
+
+.bordered_item {
+  border: var(--brd-style-primary);
+  border-radius: var(--brd-rds-primary);
+}
+
+/* ****************************************** */
+/* Extração de Fichas */
+/* ****************************************** */
+#sheet-export hr { page-break-before: always; }
+#sheet-export .main_header,
+#sheet-export .section-title,
+#sheet-export p {
+  page-break-inside: avoid;
+}

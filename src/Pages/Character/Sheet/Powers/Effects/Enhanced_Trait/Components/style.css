@@ -1,0 +1,24 @@
+.trait_selection {
+    display: grid;
+    grid-template-columns: 40% 30% repeat(2, auto);
+    grid-column: span 5;
+    align-content: center;
+    justify-items: center;
+}
+.trait_selection select {
+    border: var(--brd-style-primary);
+    border-radius: 3px;
+    font-size: var(--fs-primary);
+} 
+.trait_selection button,
+.trait_selection fieldset input[type=number] { 
+    font-size: var(--fs-primary);
+}
+
+.trait_selection__total {
+    display: grid;
+    align-items: center;
+    color: var(--clr-primary);
+    font-family: var(--ff-primary);
+    font-size: calc(var(--fs-primary) + 0.5vw);
+}

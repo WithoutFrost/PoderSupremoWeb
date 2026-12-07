@@ -1,0 +1,20 @@
+#quiz_elemental_descriptor__page {
+    display: grid;
+    align-items: center;
+    text-align: center;
+    row-gap: 10%;
+    width: 95vw;
+    height: 50vh;
+    margin: 5% 0;
+}
+#quiz_elemental_descriptor__page .quiz_header__subheader {
+    font-size: 2.5vw;
+    font-weight: normal;
+}
+
+#power__descriptor {
+    font-size: 3vw;
+    width: 90%;
+    padding: 1vh 1vw;
+    border-radius: 6px;
+}

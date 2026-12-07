@@ -1,0 +1,47 @@
+.equipment_container {
+    display: grid;
+    align-content: flex-start;
+    /* grid-template-rows: 10% 20% 60%; */
+    row-gap: 1vh;
+    height: 60vh;
+    width: 60vw;
+    color: white;
+}
+.equipment_container header {
+    display: grid;
+    grid-auto-flow: column;
+    align-content: center;
+}
+
+.equipment_container .equip_button_headers * {
+    font-size: 1.2vw;
+}
+
+.equipment_container__power_list {
+    margin-top: 1vh;
+    display: grid;
+    grid-template-columns: 5% 50% 30% 10% 5%;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    height: fit-content;
+    max-height: 100%;
+    overflow-y: auto; 
+    font-family: var(--ff-primary);
+}
+
+
+/* Equipamento Personalizado */
+.customEquip input {
+    border: var(--brd-style-primary);
+    border-radius: 5px;
+
+}
+.customEquip input[type=text] {
+    text-align: center;
+    max-width: 90%;
+}
+.customEquip input[type=number] {
+    width: 3vw;
+    text-align: center;
+}

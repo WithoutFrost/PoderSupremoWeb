@@ -1,0 +1,21 @@
+.multiple_powers__header {
+    grid-column: span 2;
+    font-family: var(--ff-primary);
+    font-size: var(--fs-header-primary);
+}
+.multiple_powers__header input[type=checkbox] {
+    height: 2vh;
+    width: 2vw;
+}
+
+.powerList__block__list .lst--disabled {
+    background-image: linear-gradient(black, dimgrey, black);
+}
+
+.device_header { 
+    font-size: var(--fs-primary); 
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.device_header select { font-size: 1.3vw; }

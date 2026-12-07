@@ -1,0 +1,148 @@
+.vehicleHQ_modal {
+    color: var(--clr-primary);
+    min-height: 50vh;
+    width: 70vw;
+    display: grid;
+    row-gap: 1vh;
+    grid-template-columns: 50% 50%;
+    text-align: center;
+    padding: 1vh 0;
+}
+/* Input de Texto */
+.vehicleHQ_modal input[type=text] { max-width: 90%; }
+.vehicleHQ_modal input[type=number]:focus { background-color: lightblue; }
+
+/* Botões de abas */
+.vehicleHQ_modal .grid_column { margin: 0 2vw; }
+.vehicleHQ_modal .grid_column button { font-size: var(--fs-primary); }
+
+/* Título do Equipamento */
+.vehicleHQ_modal__title { 
+    font-size: 2vw;
+    border: 3px solid var(--clr-golden);
+    border-radius: var(--brd-rds-primary);
+    padding: 2px;
+    background-color: whitesmoke;
+}
+.vehicleHQ_modal__title:focus { background-color: lightblue; }
+
+/* Cabeçalhos */
+.equipment_subHeader {
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    color: white;
+    margin: 0 2vw;
+    border: 2px solid white;
+    border-radius: 6px;
+    padding: 0.8vh 1vw;
+    font-size: var(--fs-primary);
+    font-weight: bold;
+}
+.equipment_sub_subHeader {
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    color: var(--clr-primary-drkst);
+    margin: 0 2vw;
+    border: 2px solid var(--clr-primary-drkst);
+    border-radius: 6px;
+    padding: 0.8vh 1vw;
+    font-size: 1.6vw;
+}
+
+/* Texto de Total de Graduações em poderes (Dano, Característica Aumentada, etc.) */
+.vehicleHQ_trait__total {
+    border-radius: 6px;
+    border: var(--brd-style-primary);
+    font-size: 2vw;
+    font-weight: bold;
+    align-self: center;
+    background-image: var(--clr-bg-gradient-left);
+    padding: 1vh 1vw;
+    text-align: center;
+}
+
+/* Seção com os Campos de Características e Poderes */
+.vehicleHQ_modal__trait_powers {
+    display: grid;
+    grid-column: span 2;
+    row-gap: 1vh;
+}
+
+/* Os Campos de Características com Graduações e tudo mais */
+.vehicleHQ_modal__rank_blocks {
+    display: grid;
+    grid-auto-flow: column;
+    column-gap: 1vw;
+    padding: 0.5vh 0;
+    margin: 0 2vw;
+}
+.vehicleHQ_modal__rank_blocks button  { 
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    font-size: var(--fs-header-secondary);
+}
+
+/* Botão de Adicionar Poder em Equipamentos */
+.vehicleHQ__add_power_bt {
+    font-size: var(--fs-header-secondary);
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    margin: 0 2vw;
+}
+
+/* Campo Container das Listas de Poderes e Cômodos */
+.vehicleHQ__features_block {
+    display: grid;
+    text-align: left;
+    grid-column: span 2;
+    overflow-y: auto;
+    color: white;
+}
+.vehicleHQ__features_block .feat_list__list { margin: 0 3vw;}
+
+/************************************************************************/
+/* Na seção de veículos, tenho os itens de Características, poderes e etc. separadamente */
+/************************************************************************/
+.vehicleHQ_modal__traits {
+    display: grid;
+    grid-column: span 2;
+    width: 70vw;
+    grid-template-columns: repeat(2, 50%);
+}
+.vehicleHQ_modal__traits .vehicleHQ_modal__power_list,
+.vehicleHQ_modal__traits .feat_list__list {
+    min-height: 20vh;
+}
+
+/* Lista de Velocidade */
+.vehicle_movement_list {
+    display: grid;
+    overflow-y: auto;
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    border-left: 2px solid var(--clr-primary-dk);
+    border-right: 2px solid var(--clr-primary-dk);
+    border-bottom: 2px solid var(--clr-primary-dk);
+    border-radius: 0 0 5px 5px;
+    min-height: 0vh;
+    max-height: 10vh;
+    overflow-y: auto;
+    padding: 0.5vh 0.3vh;
+    margin: 0 3vw;
+
+    color: white;
+    font-size: 1.3vw;
+    text-align: left;
+}
+
+/**/
+.vehicleHQ_modal__power_list {
+    display: grid;
+    overflow-y: auto;
+    border: 2px solid var(--clr-primary-dk);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    min-height: 20vh;
+    max-height: 25vh;
+    overflow-y: auto;
+    border-radius: 5px;
+    padding-top: 0.3vh;
+    padding-left: 0.3vh;
+    margin: 0 3vw;
+}

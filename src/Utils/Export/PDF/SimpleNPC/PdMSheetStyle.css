@@ -1,0 +1,36 @@
+.npcs_character-sheet { 
+    display: block; 
+    background-color: #eee;
+}
+
+.npcs_character-sheet li {
+    margin-left: -12pt;
+}
+
+/* Espaçamento entre seções */
+.npcs_character-sheet section { 
+    margin: 1% 0;
+    padding: 1%;
+}
+
+/*** Cabeçalho ***/
+.npcs_character-sheet header {
+    padding: 1%;
+    font-weight: bold;
+}
+.sheet_header__powerLevel { float: right; }
+
+/****************
+** Habilidades
+** Defesas
+****************/
+.sheet_abilities__block,
+.sheet_defenses__block {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0.5%;
+}
+.sheet_abilities__item,
+.sheet_defenses__item {
+    padding: 0.5% 0.8%;
+}

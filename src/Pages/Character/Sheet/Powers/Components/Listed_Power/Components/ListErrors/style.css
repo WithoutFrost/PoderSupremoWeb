@@ -1,0 +1,12 @@
+.listed_error_item {
+    font-size: 1.3vw;
+    color: white;
+    border-radius: var(--brd-rds-primary);
+    background-image: radial-gradient(red, black);
+    border: 2px solid red;
+    padding: 1px 0.5vw;
+    text-align: center;
+    font-style: normal;
+    cursor: help;
+}
+.listed_error_item:hover { filter: saturate(0.5); }

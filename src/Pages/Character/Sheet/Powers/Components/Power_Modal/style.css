@@ -1,0 +1,22 @@
+/*
+* Input do Título.
+*/
+.power__title_input { 
+    font-size: var(--fs-primary);
+    border: 3px solid var(--clr-golden);
+    border-radius: 6px;
+    padding: 2px;
+    background-color: whitesmoke;
+}
+.power__title_input:focus {
+    background-color: lightblue;
+}
+
+.Centered-Cells     { 
+    text-align: center; 
+    align-self: flex-start;
+}
+.LeftPosition-Cells { 
+    text-align: start; 
+    align-self: flex-start;
+}

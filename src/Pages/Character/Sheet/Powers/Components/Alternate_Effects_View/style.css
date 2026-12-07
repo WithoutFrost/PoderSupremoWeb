@@ -1,0 +1,12 @@
+/* Container dos Efeitos Alternativos */
+.altEffect__container { display: grid; }
+
+.altEffect__container input[type=checkbox],
+.altEffect__container input[type=radio]  {
+    cursor: pointer;
+}
+/* Configuração de CSS do título */
+.altEffect__container .power_element__sectionTitles {
+    font-size: 2vw;
+    text-align: center;
+}

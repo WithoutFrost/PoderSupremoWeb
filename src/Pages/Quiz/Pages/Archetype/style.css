@@ -1,0 +1,57 @@
+#archtype_page { 
+    display: grid; 
+    grid-auto-columns: 20% 80%;
+}
+#archtype_page .quiz_header__subheader:first-of-type { grid-column: span 2; }
+
+#archetype_list_container {
+    margin-top: 5%;
+    height: 55vh;
+    overflow-y: scroll;
+    padding: 0 1vw;
+    border-top: 2px solid var(--clr-secondary);
+    border-bottom: 2px solid var(--clr-secondary);
+    border-radius: 10px;
+    background-color: #00000060;
+}
+#archetype_list {
+    display: grid;
+    padding: 2% 0;
+    row-gap: 1%;
+}
+
+/* Espaço da descrição dos Arquétipos e dos Kits */
+#archetype_showcase {
+    display: grid;
+    align-content: flex-start;
+    margin: 0 1vw;
+    row-gap: 10%;
+}
+/* Área com Descrição dos Arquétipos */
+#archetype_showcase__description {
+    margin-top: 5%;
+    border: var(--brd-style-primary);
+    border-radius: 10px;
+    padding: 0 1vw;
+    background-color: #00000070;
+    font-size: 1.4vw;
+}
+#archetype_showcase__description p:last-of-type { text-align: center; }
+
+/* Grid com Espaço para Descrição dos Kits */
+#archetype_items__block {
+    display: grid;
+    grid-template-columns: repeat(3, 33%);
+    text-align: center;
+    row-gap: 5%;
+}
+.archetype_item__title {
+    font-size: 2vw;
+    font-weight: bold;
+    border-radius: 6px;
+    text-align: center;
+}
+.archetype_item__description {
+    font-size: 1.4vw;
+    padding: 0 2%;
+}

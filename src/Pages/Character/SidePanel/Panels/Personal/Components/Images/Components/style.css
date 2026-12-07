@@ -1,0 +1,21 @@
+.img_fieldBT {
+    height: fit-content;
+    padding: 0.5vh 0.5vw;
+}
+.img_fieldBT img { max-width: 1vw; }
+#main_image--occupied .img_fieldBT { 
+    width: fit-content;
+    align-self: center;
+}
+
+.img_modal__container {
+    max-width: 70vw;
+    max-height: 80vh;
+    text-align: center;
+    padding: 2vh 0;
+}
+.img_modal__container img {
+    max-width: 100%;
+    max-height: 75vh;
+    border-radius: var(--brd-rds-primary);
+}

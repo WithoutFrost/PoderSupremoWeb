@@ -1,0 +1,19 @@
+.extract_option__selection,
+.extract_option button {
+    font-size: 1.5vw;
+}
+
+.extract_option button { 
+    border-radius: 0 0;
+    width: 100%;
+    word-wrap: break-word;
+}
+
+.extract_option__selection {
+    background-color: var(--clr-bg-primary-drkst);
+    color: var(--clr-primary);
+    min-width: 100%;
+    /* min-height: 100%; */
+    font-family: var(--ff-primary);
+    text-align: center;
+}

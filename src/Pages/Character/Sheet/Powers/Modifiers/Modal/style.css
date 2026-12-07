@@ -1,0 +1,141 @@
+:root {
+    --extraC: lightgreen;
+    --flawC: #d42020;
+    --exclusiveC: lightblue;
+    --installedC: #CBC3E3;
+}
+/*************************************/
+/* A totalidade do "botão" de Modificador */
+/***********************************/
+.mod_button__block {
+    display: grid;
+    padding: 1.8vh 2vw;
+    background-color: var(--clr-bg-primary-drkst);
+    border-radius: 30px 0 0 30px;
+    width: 100%;
+    font-family: var(--ff-primary);
+    letter-spacing: var(--lttr-spc-primary);
+    text-align: left;
+}
+
+/***********************************/
+/* Cabeçalho */
+/***********************************/
+.mod_button__header {
+    display: grid;
+    grid-auto-flow: column;
+    border-bottom: 1px solid var(--clr-golden);
+}
+/* Título do Modificador */
+.mod_button__title {
+    font-size: var(--fs-primary);
+    font-weight: bold;
+    letter-spacing: var(--lttr-spc-primary);
+}
+/* Custo do Modificador */
+.mod__cost_field {
+    float: right;
+    padding-right: 2vw;
+    font-size: 1.3vw;
+}
+/* Descrição dentro do botão */
+.mod_button__description { font-size: 1.1vw; }
+
+/* Campo com o + ou - do Modificador. */
+.modType__block { font-size: 2vw; }
+
+/* Botão de remover */
+.mod_button__description .dangerButton { 
+    font-size: 1.1vw;
+    cursor: pointer;
+    color: white;
+}
+.mod_button__description .dangerButton:hover { 
+    color: red;
+    background-color: white;
+}
+
+/***********************************/
+/* Modificadores já instalado. */
+/***********************************/
+.instaledMod { 
+    color: white;
+    border: 2px solid white;
+    font-size: 1.1vw;
+    background-color: #FFFFFF75;
+}
+.instaledMod .mod_button__header { border-color: white; }
+
+/***********************************/
+/* Modificadores exclusivos */
+/***********************************/
+.exclusiveMod { 
+    color: var(--exclusiveC);
+    border: 2px solid var(--exclusiveC);
+    cursor: pointer;
+}
+.exclusiveMod:hover { 
+    color: var(--clr-bg-primary-drkst);
+    border-color: var(--clr-bg-primary-drkst);
+    background-color: var(--exclusiveC);
+}
+.exclusiveMod .mod_button__header { border-color: var(--exclusiveC); }
+.exclusiveMod:hover .mod_button__header { border-color: var(--clr-bg-primary-drkst); }
+
+/***********************************/
+/* Modificadores Extras */
+/***********************************/
+.extraMod { 
+    color: var(--extraC);
+    border: 2px solid var(--extraC);
+    cursor: pointer;
+}
+.extraMod:hover { 
+    color: var(--clr-bg-primary-drkst);
+    border-color: var(--clr-bg-primary-drkst);
+    background-color: var(--extraC);
+}
+.extraMod .mod_button__header { border-color: var(--extraC); }
+.extraMod:hover .mod_button__header { border-color: var(--clr-bg-primary-drkst); }
+
+/***********************************/
+/* Modificadores Falhas */
+/***********************************/
+.flawMod { 
+    color: var(--flawC);
+    border: 2px solid var(--flawC);
+    cursor: pointer;
+}
+.flawMod:hover { 
+    border-color: var(--clr-bg-primary-drkst);
+    color: var(--clr-bg-primary-drkst);
+    background-color: var(--flawC);
+}
+.flawMod .mod_button__header { border-color: var(--flawC); }
+.flawMod:hover .mod_button__header { border-color: var(--clr-bg-primary-drkst); }
+
+/***********************************/
+/* Modificadores Indisponíveis */
+/***********************************/
+.invalidedListedMod,
+.invalidedListedMod:hover {
+    font-style: italic;
+    color: grey;
+    border: 2px solid lightgray;
+    background-color: #d3d3d350;
+    cursor: default;
+}
+.invalidedListedMod .mod_button__header,
+.invalidedListedMod:hover .mod_button__header { border-color: #d3d3d3; }
+
+/***********************************/
+/* Modificadores já instalado. */
+/***********************************/
+.includedMod, .includedMod:hover { 
+    color: white;
+    border: 2px solid white;
+    font-size: 1.1vw;
+    background-color: #FFFFFF75;
+}
+.includedMod .mod_button__header { border-color: white; }
+.includedMod:hover { cursor: help; }

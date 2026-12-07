@@ -1,0 +1,8 @@
+/* Modal completo de */
+.descriptors__container {
+    display: grid;
+}
+
+.descriptors__container .power_element__sectionTitles {
+    font-size: 2vw;
+}

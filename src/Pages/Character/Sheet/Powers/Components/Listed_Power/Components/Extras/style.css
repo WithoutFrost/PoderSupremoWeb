@@ -1,0 +1,41 @@
+/*  */
+.listedPower__content {
+    display: grid; 
+    width: 75%;
+    margin-left: 20%;
+    font-family: var(--ff-primary);
+}
+
+.listed_option,
+.listed_multiPower,
+.listed_multiPower--disabled,
+.listed_AltEffect,
+.listed_AltEffect--disabled,
+.listed_trait {
+    width: 100%;
+    font-size: 1.3vw;
+    padding: 2px;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: black;
+}
+
+.listed_option { background-color: var(--clr-primary-dkr); }
+
+.listed_multiPower,
+.listed_AltEffect { background-color: lightgreen; }
+.listed_AltEffect:before { content: 'Ativo - '; }
+
+.listed_multiPower--disabled,
+.listed_AltEffect--disabled { background-color: lightgray; }
+.listed_AltEffect--disabled:before { content: 'Inativo - '; }
+
+.listed_trait { background-color: var(--clr-bg-secondary-sft-lght); }
+
+.listed_extras_flaws {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    column-gap: 0.5vw;
+    padding-right: 1vw;
+}

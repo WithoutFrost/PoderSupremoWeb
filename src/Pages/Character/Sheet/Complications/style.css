@@ -1,0 +1,14 @@
+#complications__body {
+    display: grid;
+    row-gap: 2vh;
+}
+
+#complications__body__list {
+    display: grid;
+    align-content: flex-start;
+    padding: 0 0.5vw;
+    font-size: var(--fs-header-secondary);
+    overflow-y: auto;
+    height: 68vh;
+    row-gap: 2vh;
+}

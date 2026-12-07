@@ -1,0 +1,30 @@
+.equipment_section__header {
+    font-size: var(--fs-primary);
+    font-family: var(--ff-primary);
+    letter-spacing: var(--lttr-spc-primary);
+    text-align: center;
+    color: white;
+    background-color: var(--clr-bg-primary-drkst);
+    border: var(--brd-style-primary);
+    border-radius: 10px 0 0 10px;
+    font-weight: bold;
+    padding: 1vh 0;
+    font-size: 2.5vw;
+}
+
+.equip_listed__header {
+    letter-spacing: var(--lttr-spc-primary);
+    font-weight: bold;
+    font-size: var(--fs-primary);
+    cursor: pointer;
+}
+
+
+.copiedEquip { 
+    color: lightgreen;
+    border-color: lightgreen;
+}
+.copiedEquip * { border-color: lightgreen; }
+.copiedEquip:hover {
+    background-color: lightgreen;
+}

@@ -1,0 +1,17 @@
+#progression_section { 
+    display: grid; 
+    row-gap: 1vh;
+}
+#progression_section__text {
+    font-size: var(--fs-primary);
+    padding: 2vh 1vw 0 1vw;
+    text-align: center;
+}
+
+#journals__list {
+    display: grid;
+    align-content: flex-start;
+    height: 63vh;
+    overflow-y: auto;
+    row-gap: 1vh;
+}

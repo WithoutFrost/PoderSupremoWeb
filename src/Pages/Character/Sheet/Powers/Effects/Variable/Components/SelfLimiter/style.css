@@ -1,0 +1,11 @@
+.variable__limiter {
+    display: grid; 
+    align-items: center;
+}
+.variable__limiter textarea { max-width: 90%; }
+.variable__limiter textarea {
+    max-width: 90%;
+    font-size: var(--fs-primary);
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+}

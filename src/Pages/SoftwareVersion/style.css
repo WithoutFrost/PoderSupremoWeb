@@ -1,0 +1,24 @@
+#appVersion__modal {
+    color: var(--clr-golden);
+    overflow-y: auto;
+    background-image: var(--clr-bg-gradient-top-bot);
+    color: white;
+    padding: 5%;
+    /* Por sei lá que razão, nunca fecha os 100% nem 100vh. */
+    /* 90.2vh foi o valor certo.*/
+    height: 50vh;
+    max-width: 45vw;
+}
+#appVersion__modal span:first-of-type {
+    text-align: center;
+    font-size: 2.5vw;
+    font-weight: bold;
+}
+
+#appVersion__modal p::before { content: "• "; }
+#appVersion__modal p { font-size: 1.3vw; }
+#appVersion__modal summary {
+    color: var(--clr-golden);
+    font-size: 2vw;
+}
+#appVersion__modal summary:hover { cursor: pointer; }

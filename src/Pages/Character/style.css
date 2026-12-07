@@ -1,0 +1,158 @@
+/************************************************/
+/**** Página Principal da ficha do personagem ***/
+/************************************************/
+/* Estilo válido para a página de ficha de personagem com e sem o painel lateral. */
+#characterPage--panelFull,
+#characterPage--panelLess {
+    display: grid;
+    grid-template-rows: 17% 83%;
+    height: 100%;
+    overflow-y: auto;
+}
+
+/* Estilo da página sem panel. */
+#characterPage--panelLess {
+    grid-template-columns: 97% 3%;    
+}
+
+/* Estilo da página com painel. */
+#characterPage--panelFull {
+    grid-template-columns: 60% 40%;
+}
+
+/************************************************/
+/* Painel Lateral */
+#characterPage__sidePanel { display: flex; }
+
+/* Botão de Esconder Painel Lateral. */
+#sidePanel__hideButton { 
+    width: 3vw;
+    font-size: var(--fs-primary);
+    background-color: black;
+    color: var(--clr-golden);
+    border: none;
+    border-radius: 2px;
+    padding: 0.5vh 0.3vw 0.5vh;
+    border: 1px white solid;
+    height: 100%;
+    font-size: var(--fs-primary);
+    font-weight: bold;
+    writing-mode: tb-rl;
+}
+#sidePanel__hideButton:hover {
+    font-weight: bold;
+    cursor: pointer;
+    background-image: linear-gradient(black, var(--clr-golden), black);
+    color: white;
+    border: 1px gold solid;
+}
+/* Texto do botão de esconder painel lateral */
+#sidePanel__hideButton__text {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+}
+
+/************************************************/
+/* Cabeçalhos */
+.section__header__text {
+    text-align: center;
+    font-size: var(--fs-header-primary);
+    font-weight: bold;
+    color: var(--clr-body-primary);
+    /* background-image: var(--clr-bg-gradient-top-bot-lt);*/
+    background-color: var(--Primary__BGColor);
+    letter-spacing: var(--lttr-spc-primary);
+}
+.section__addButton__block { text-align: center; }
+.section__addButton__block button { 
+    font-weight: bold;
+}
+.section__addButton__button {
+    width: 100%;
+    font-size: 3.0vh;
+    font-weight: bold;
+    border: 2px solid var(--clr-primary);
+    color: var(--clr-primary);
+}
+.section__addButton__button:hover {
+    border: 2px solid black;
+}
+
+/* Cabeçalhos em poderes */
+.powerElement__header_field,
+.powerElement__header_field--invalid {
+    display: grid; 
+    grid-auto-flow: column;
+    background-image: var(--clr-bg-gradient-left-ltr);
+    text-align: center;
+    font-weight: bold;
+    margin: 1vh 0;
+    padding: 0.5vh 0;
+    border: 2px solid var(--clr-primary-dk);
+    border-radius: 6px;
+}
+
+.powerElement__header_field { color: var(--clr-primary-dk); }
+.powerElement__header_field--invalid {
+    color: red;
+    border-color: red;
+}
+
+/* Botão de Adicionar Poderes, utilizado em várias seções. */
+.addPower__button {
+    width: 100%;
+    font-size: 2vw;
+    border: 2px solid var(--clr-primary);
+    color: var(--clr-primary);
+}
+.addPower__button:hover { border: 2px solid black; }
+
+/***********************************/
+/*** Botões Duos em Painel ***/
+.multipleOptions_modal__button {
+    border-top: 1px solid var(--clr-golden);
+    border-left: 1px solid var(--clr-golden);
+    border-right: 1px solid var(--clr-golden);
+    border-bottom: none;
+    border-radius: 10px 10px 0 0;
+    letter-spacing: var(--lttr-spc-primary);
+}
+.multiOpts_selected {
+    background-color: var(--clr-golden);
+    color: white;
+}
+.multiOpts_selected--selected:hover {
+    background-color: var(--clr-golden);
+    color: white;
+}
+
+/******************************/
+/* Botões Confirmação e Validação */
+/******************************/
+.confirmButton,
+.dangerButton {
+    font-size: var(--sz-bt-primary);
+    color: white;
+    width: fit-content;
+}
+/******************************/
+/* Botão Verde Confirmação */
+.confirmButton {
+    background-color: rgb(0, 185, 0);
+    font-weight: bold;
+}
+.confirmButton:hover {
+    color: rgb(0, 185, 0);
+    background-color: white;
+    border-color: rgb(0, 185, 0);
+}
+/******************************/
+/* Botão Vermelho negativo. */
+.dangerButton {
+    background-color: red;
+}
+.dangerButton:hover {
+    color: red;
+    background-color: white;
+    border-color: red;
+}

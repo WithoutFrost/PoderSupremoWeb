@@ -1,0 +1,57 @@
+#offensive-section {
+    display: grid;
+    row-gap: 1vh;
+    font-size: 2vw;
+    letter-spacing: var(--lttr-spc-primary);
+}
+/* Tabela da Lista de Ofensiva */
+#offensive-section__table {
+    display: grid;
+    overflow-y: auto;
+    height: 65vh;
+    row-gap: 1vh;
+    width: 100%;
+}
+/* Iniciativa */
+#offensive-section__initiative { padding: 1vw; }
+
+/* Campo com Item da Ofensiva de cada efeito */
+.offensive_item, .offensive_item--invalid {
+    font-size: var(--fs-primary);
+    grid-column: span 4;
+    display: grid;
+    grid-auto-columns: 30% 10% 15% 45%;
+    row-gap: 1vw;
+    padding: 1vh;
+    width: 90%;
+}
+.offensive_item--invalid { color: red; }
+
+/* Cada Seção: Alcance */
+.offensive-section__table__range-section {
+    grid-column: span 4;
+    padding-left: 0.5vw;
+    font-size: 2vw;
+    font-weight: bold;
+    color: var(--clr-primary);
+}
+/* Cabeçalho com Nome, Bônus, etc. */
+.offensive-section__table__traits-header {
+    grid-column: span 4;
+    display: grid;
+    grid-auto-columns: 30% 10% 15% 45%;
+    grid-auto-flow: column;
+    font-size: var(--fs-primary);
+    padding: 1vh;
+    width: 90%;
+}
+.offensive-section__table__traits-header:first-child div { padding-left: 1vw; }
+
+/* Benchmarks dos Efeitos */
+.offensive_item__benchmarks {
+    display: grid;
+    grid-column: span 4;
+    font-size: 1.25vw;
+    padding-left: 2vw;
+    font-family: var(--ff-secondary);
+}

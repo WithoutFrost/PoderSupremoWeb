@@ -1,0 +1,13 @@
+/* Título de Defesa */
+.defense_comp__header {
+    text-align: center;
+    font-size: 3.5vh;
+    padding: 1vh 0;
+    border: 2px solid var(--clr-brd-primary);
+    border-radius: 6px;
+    color: var(--clr-secondary);
+    background-image: var(--clr-bg-gradient-left-ltr);
+    writing-mode: vertical-lr;
+    text-orientation: mixed;
+    transform: scale(-1, -1); 
+}

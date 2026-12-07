@@ -1,0 +1,45 @@
+/* Para todos ListedPower, */
+.listed_power {
+    color: inherit;
+    display: grid;
+    row-gap: 0.5vh;
+    border-radius: 6px;
+    padding: 1vh 0 1vh 0.5vw;
+    margin-left: 0.5vw;
+    width: 95%;
+    height: fit-content;
+    font-size: var(--fs-primary);
+    background-image: var(--clr-bg-gradient-top-bot-ltst);
+    border: var(--brd-style-primary);
+    color: white;
+}
+
+/* Para desabilitado */
+.lst--disabled {
+    font-style: italic;
+    height: fit-content;
+    background-color: transparent;
+    background-image: var(--clr-bg-gradient-disabled);
+    color: dimgrey;
+    border: 2px solid dimgray;
+}
+/* Para inválido */
+.lst--invalid {
+    color: rgb(235, 0, 0);
+    /* background-image: radial-gradient(red, black, black); */
+    background-image: linear-gradient(black, rgba(255, 0, 0, 0.2), black);
+    border-color: red;
+}
+
+/* Para botões */
+.listed_power button { font-size: 1.3vw; }
+.listed_power--disabled--invalid, .listed_power--disabled button { font-style: italic; }
+
+/* Nome do Poder */
+.listed_power__name { font-family: var(--ff-primary); }
+
+.listed_power header {
+    display: grid;
+    grid-template-columns: 40% 20% 20% 10%;
+    column-gap: 5%;
+}

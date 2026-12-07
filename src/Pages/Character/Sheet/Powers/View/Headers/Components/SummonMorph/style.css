@@ -1,0 +1,75 @@
+.manager_summon_modal {
+    display: grid;
+    align-content: flex-start;
+    font-size: var(--fs-primary);
+    margin: 0 2vw;
+    margin-bottom: 2vh;
+}
+
+.import_summon_morph__button {
+    font-size: var(--fs-primary);
+    border: var(--brd-style-primary);
+}
+
+.summon_morph__power_name::before, .summon_morph__power_name::after {
+    content: '"';
+}
+.summon_morph__power_name {
+    font-style: italic;
+    font-weight: bold;
+}
+/*******************************************************************/
+/* Configurações para Gerenciar Invocar e Morfar */
+/******************************************************************/
+.summon_morph_manager__list {
+    display: grid;
+    align-content: flex-start;
+    border-radius: var(--brd-rds-primary);
+    border: var(--brd-style-primary);
+    height: 25vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.summon_morph__character {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 60% repeat(3, 10%);
+    padding: 1vh 1vw;
+}
+.summon_morph__character * { font-size: var(--fs-primary); }
+.summon_morph__character button {
+    border-radius: var(--brd-rds-primary);
+    border: var(--brd-style-primary);
+}
+
+/*******************************************************************/
+/* Configurações para carregar personagens para Invocar e Morfar */
+/******************************************************************/
+.imported_summon_modal {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    text-align: center;
+    padding: 2vh 2vw;
+    width: 60vw;
+}
+.imported_summon_modal .import_button { 
+    border: var(--brd-style-primary); 
+    margin: 1vh 1vw 0 1vw;
+}
+.imported_characters {
+    height: 30vh;
+    align-content: flex-start;
+    text-align: left;
+    box-sizing: border-box;
+    border: var(--brd-style-primary);
+    border-radius: var(--brd-rds-primary);
+    font-size: var(--fs-primary);
+    padding: 1vh 1vw;
+}
+
+.imported_summon_modal__buttons {
+    display: grid;
+    align-content: space-evenly;
+    margin: 0 1vw;
+}

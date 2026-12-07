@@ -1,0 +1,12 @@
+#advantages_section {
+    display: block;
+    height: inherit;
+    /* align-content: flex-start; */
+}
+
+.advantages_section__table {
+    height: 45vh;
+    padding: 1%;
+    overflow-y: overlay;
+}
+@-moz-document url-prefix() { .advantages_section__table { overflow-y: scroll; } }

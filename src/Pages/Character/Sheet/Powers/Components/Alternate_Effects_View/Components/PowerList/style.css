@@ -1,0 +1,31 @@
+/* Grid com a Lista de Poderes */
+.alternateEffect-listed-grid {
+    display: grid;
+    grid-template-columns: 5% 80% 10%;
+    margin-right: 10px;
+    align-content: flex-start;
+    min-height: 40vh;
+    max-height: 40vh;
+    width: 70vw;
+    overflow-y: auto;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: 10px;
+    padding: 1vh 1vw;
+}
+.alternateEffect-listed-grid input[type=checkbox] {
+    padding-top: 0.3vh;
+    height: 1.5vh;
+    width: 1.3vw;
+}
+
+/* Efeitos Alternativos */
+.alternate__activate {
+    display: grid;
+    align-content: center;
+    font-weight: bold;
+}
+.alternate-list--invalid .listed_power__name,
+.alternate-list--invalid .listed_power__spent {
+    color: red;
+    font-style: italic;
+}

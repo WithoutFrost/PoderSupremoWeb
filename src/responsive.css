@@ -1,0 +1,2336 @@
+/* ==========================================================================
+   Poder Supremo Web — 16:9 Modern Widescreen & Responsive Design System
+   Projetado nativamente para telas 16:9 (1280x720, 1366x768, 1920x1080, 2K+)
+   com adaptação limpa para tablets e mobile.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #050a18;
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+::-webkit-scrollbar-track {
+  border-radius: 6px;
+  background-color: #091229;
+}
+::-webkit-scrollbar-thumb {
+  border-radius: 6px;
+  background-color: #1e3a8a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #2563eb;
+}
+
+/* ==========================================================================
+   0. COMPONENTES GLOBAIS (ToggleSwitch, FilterHeader, Botões, Inputs)
+   ========================================================================== */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 2.75rem;
+  height: 1.375rem;
+  flex-shrink: 0;
+}
+
+.slider {
+  margin-left: 0;
+  border-radius: 999px;
+}
+
+.slider:before {
+  height: 1rem;
+  width: 1rem;
+  top: 3px;
+  left: 3px;
+  border-radius: 50%;
+}
+
+input:checked + .slider:before {
+  transform: translateX(1.375rem);
+}
+
+.filter-field {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  width: 100%;
+}
+
+.filter-field input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.438rem 0.75rem;
+  font-size: 0.875rem;
+  border: 1px solid rgba(218, 165, 32, 0.6);
+  border-radius: 6px;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.filter-field button {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   1. PORTFOLIO SHELL & HEADER (16:9)
+   ========================================================================== */
+.portfolio-page {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background-color: #050a18;
+}
+
+.portfolio-header {
+  display: grid;
+  grid-template-columns: auto minmax(13.75rem, 1fr) auto auto auto;
+  grid-auto-flow: initial;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.313rem 1rem;
+  border-bottom: 1px solid rgba(218, 165, 32, 0.35);
+  min-height: 3.375rem;
+}
+
+.portfolio-header > section {
+  min-width: 0;
+}
+
+.home-header-icon {
+  display: block;
+  padding: 0;
+  height: 2.75rem;
+  max-height: 2.75rem;
+  width: auto;
+  max-width: 7.813rem;
+  object-fit: contain;
+}
+
+.port-characters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem;
+  min-width: 0;
+}
+
+.character-selection {
+  flex: 1 1 15.625rem;
+  max-width: 480px;
+  min-width: 11.875rem;
+  padding: 0.5rem 0.875rem;
+  font-size: 1.375rem;
+  letter-spacing: 0.7px;
+}
+
+.second-char-selection {
+  flex: 1 1 13.125rem;
+  max-width: 400px;
+  width: auto;
+  padding: 0.375rem 0.75rem;
+  font-size: 1.188rem;
+}
+
+.character-buttons-select {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0;
+  flex-shrink: 0;
+}
+
+.listed_char__options {
+  width: 2.625rem;
+  height: 2.625rem;
+  margin-left: 0;
+  padding: 0.313rem;
+  object-fit: contain;
+  font-size: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.port-character-points {
+  display: inline-flex;
+  align-items: center;
+  font-size: clamp(1.5rem, 1.75vw, 2rem);
+  white-space: nowrap;
+}
+
+.char-points-title,
+.char-points {
+  padding: 0.375rem 0.875rem;
+  line-height: 1.15;
+}
+
+.port-character-errors {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  white-space: nowrap;
+}
+
+.char-error-allright,
+.char-quotation-error {
+  padding: 0.438rem 1rem;
+  line-height: 1.2;
+}
+
+.port-options {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.625rem;
+}
+
+.char_header__port_button {
+  margin-left: 0;
+  padding: 0.438rem 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.char_header__port_button img,
+.char_header__port_button_img {
+  width: 1.875rem;
+  height: 1.875rem;
+  object-fit: contain;
+  display: block;
+}
+
+/* ==========================================================================
+   2. CHARACTER PAGE TWO-PANE 16:9 WORKSPACE
+   ========================================================================== */
+#characterPage--panelFull,
+#characterPage--panelLess {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+#characterPage--panelFull {
+  grid-template-columns: minmax(0, 1fr) minmax(420px, 35%);
+}
+
+#characterPage--panelLess {
+  grid-template-columns: minmax(0, 1fr) 1.75rem;
+}
+
+#characterPage--panelFull > header,
+#characterPage--panelLess > header {
+  grid-column: 1 / -1;
+  min-width: 0;
+  width: 100%;
+  z-index: 5;
+}
+
+#characterPage__header {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: #060b18;
+  scrollbar-width: thin;
+}
+
+.header__button,
+.header__button--selected {
+  flex: 1 0 5.375rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 0.375rem 0.313rem 0.25rem;
+  font-size: clamp(0.938rem, 1.1vw, 1.188rem);
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: background-color 0.12s ease;
+}
+
+.header__button--selected {
+  border-bottom-color: var(--clr-primary);
+}
+
+.header__button__icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  padding-top: 0;
+  object-fit: contain;
+  display: block;
+}
+
+.header__button__progressBar {
+  width: 80%;
+  height: 0.25rem;
+  margin-top: 1px;
+}
+
+#header__button__description {
+  background-color: var(--Primary__BGColor);
+  font-family: var(--ff-secondary);
+  color: #e2e8f0;
+  font-size: 0.906rem;
+  line-height: 1.35;
+  padding: 0.313rem 1rem;
+  border-bottom: 1px solid rgba(218, 165, 32, 0.35);
+}
+
+#header__button__description p {
+  margin: 0;
+}
+
+.header__button__toolTip {
+  font-size: 0.9rem !important;
+  padding: 6px 10px !important;
+  z-index: 9500 !important;
+}
+
+.__react_component_tooltip {
+  z-index: 9500 !important;
+}
+
+/* ==========================================================================
+   3. TAB PANEL (ÁREA PRINCIPAL DA FICHA)
+   ========================================================================== */
+.Tab-Panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at top center, #0e1d44 0%, #050a18 75%);
+}
+
+.Tab-Content {
+  flex: 1;
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 1.125rem 1.5rem 2rem;
+  background: transparent;
+}
+
+.section__header__text {
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(49, 60, 124, 0.7);
+}
+
+.section__addButton__button,
+.addPower__button,
+#power_tab__add_pwr .addPower__button {
+  font-size: 1.188rem;
+  padding: 0.5rem 1.125rem;
+  border-radius: 8px;
+  letter-spacing: 0.7px;
+}
+
+/* ==========================================================================
+   4. PAINEL LATERAL (FICHA RESUMIDA / GALERIA)
+   ========================================================================== */
+#characterPage__sidePanel {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  border-left: 1px solid rgba(218, 165, 32, 0.35);
+  background-color: #0b1120;
+}
+
+#sidePanel__hideButton {
+  width: 1.75rem;
+  min-width: 1.75rem;
+  flex-shrink: 0;
+  font-size: 0.938rem;
+  padding: 0.25rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  justify-content: stretch;
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background-color: #0b1120;
+}
+
+#panel__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.625rem;
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#panel__header button,
+#panel__header select {
+  font-size: 1.063rem;
+  padding: 0.375rem 0.875rem;
+  border-radius: 5px;
+}
+
+#sidePanel__body {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0.625rem;
+  border: 3px solid var(--clr-brd-primary);
+  font-size: 1rem;
+}
+
+#resume-body {
+  height: 100%;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+/* ==========================================================================
+   5. HABILIDADES (Grade 4x2 equilibrada em 16:9)
+   ========================================================================== */
+#ability__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0.75rem auto 0;
+  align-items: stretch;
+}
+
+.ability_field {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: 0.75rem;
+  column-gap: 0.625rem;
+  background: linear-gradient(180deg, rgba(19, 34, 65, 0.85) 0%, rgba(10, 20, 46, 0.92) 100%);
+  border: 1px solid rgba(218, 165, 32, 0.45);
+  border-radius: 12px;
+  padding: 1rem 0.875rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  font-size: 1.063rem;
+  justify-items: center;
+  align-items: center;
+}
+
+.ability_field__header {
+  width: 100%;
+  font-size: 1.563rem;
+  padding: 0.438rem 0.625rem;
+  letter-spacing: 1px;
+  color: #60a5fa;
+}
+
+.ability_field input[type="number"],
+.ability_field--disabled {
+  width: 6rem;
+  height: 4.375rem;
+  padding: 0.375rem 0 0;
+  font-size: 2.75rem;
+}
+
+.ability_field__buttonGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.ability_field__buttonGrid button {
+  width: 2.375rem;
+  height: 2rem;
+  padding: 0;
+  font-size: 1.375rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ability_field__nullBlock {
+  gap: 0.625rem;
+  font-size: 1.063rem;
+  color: #cbd5e1;
+  margin: 2px 0;
+}
+
+.ability_field__pointsBlock {
+  font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  color: #93c5fd;
+}
+
+.ability_field__pointsBlock__points {
+  padding: 3px 0.75rem;
+  font-size: 1.188rem;
+}
+
+/* ==========================================================================
+   6. DEFESAS (Sem cortes em 16:9! Esquiva|Aparar, Resistência, Fortitude|Vontade)
+   ========================================================================== */
+#defenses-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0.5rem auto 1.25rem;
+}
+
+.defenses-section__activeDefense {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.125rem;
+  margin-top: 0;
+  width: 100%;
+}
+
+#defenses-section__passiveDefenses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: initial;
+  gap: 1.125rem;
+  width: 100%;
+}
+
+/* Oculta os <div /> vazios usados como espaçadores no layout antigo 4:3 */
+.defenses-section__activeDefense > div:empty,
+#defenses-section__passiveDefenses > div:empty {
+  display: none;
+}
+
+#defenses-section__toughness {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.defense_comp,
+.defense_comp--invalid {
+  display: grid;
+  grid-template-columns: 2.625rem minmax(0, 1fr);
+  row-gap: 0.375rem;
+  width: 100%;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.defense_comp__header {
+  font-size: 1.25rem;
+  padding: 0.625rem 0.25rem;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.defense_comp__body {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-flow: initial;
+  align-items: center;
+  justify-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 0.625rem;
+  background: linear-gradient(180deg, rgba(19, 34, 65, 0.85) 0%, rgba(10, 20, 46, 0.95) 100%);
+  border: 1px solid rgba(218, 165, 32, 0.4);
+  border-radius: 0 10px 10px 0;
+  font-size: 1rem;
+}
+
+.defense_comp__body__section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.defense-body__section__rankInput {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.defense_comp__totalInput {
+  width: 3.625rem;
+  height: 3rem;
+  padding: 0.25rem 0 0;
+  font-size: 1.625rem;
+}
+
+.defense_comp__abilityRank {
+  width: 3.625rem;
+  height: 2.875rem;
+  padding: 0.25rem 0 0;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.defense_comp__totalText {
+  font-size: 2rem;
+}
+
+/* Card de Resistência (Largura total) */
+#toughness_section {
+  display: grid;
+  grid-template-columns: 6.875rem repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  align-items: center;
+  justify-items: center;
+  gap: 0.5rem 0.875rem;
+  padding: 0.875rem 1.125rem;
+  font-size: 1.125rem;
+  background: linear-gradient(180deg, rgba(19, 34, 65, 0.85) 0%, rgba(10, 20, 46, 0.95) 100%);
+  border: 1px solid rgba(218, 165, 32, 0.4);
+  border-radius: 0 10px 10px 0;
+  width: 100%;
+}
+
+#toughness__total {
+  font-size: 2.375rem;
+  padding: 0.5rem 1.25rem;
+  min-width: 5.25rem;
+  text-align: center;
+}
+
+#toughness__description {
+  font-size: 0.875rem;
+  color: #cbd5e1;
+}
+
+/* ==========================================================================
+   7. PERÍCIAS (Tabela escaneável em 16:9)
+   ========================================================================== */
+#skills_section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+#skill_table {
+  display: grid;
+  grid-template-columns: minmax(10.625rem, 2.2fr) 4rem 9.25rem 3.75rem minmax(6.875rem, 1.4fr) 4.25rem 2.5rem;
+  align-items: center;
+  row-gap: 0.375rem;
+  column-gap: 0.375rem;
+  width: 100%;
+}
+
+#skill_table > small {
+  font-size: 0.906rem;
+  color: #94a3b8;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 0.375rem 0;
+}
+
+#skill_table > small:first-child {
+  text-align: left;
+  padding-left: 0.75rem;
+}
+
+#skill_body {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(10.625rem, 2.2fr) 4rem 9.25rem 3.75rem minmax(6.875rem, 1.4fr) 4.25rem 2.5rem;
+  align-items: center;
+  align-content: start;
+  row-gap: 0.375rem;
+  column-gap: 0.375rem;
+  height: auto;
+  max-height: none;
+  overflow-y: visible;
+  padding: 0.75rem 0.625rem;
+  background: rgba(10, 18, 40, 0.65);
+  border: 1px solid rgba(218, 165, 32, 0.45);
+  border-radius: 10px;
+}
+
+#skill_body > :nth-child(7n + 1) {
+  text-align: left;
+  padding-left: 0.375rem;
+}
+
+.skill_item {
+  font-size: 1.313rem;
+}
+
+.skill_item.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+}
+
+.skill_item input[type="number"] {
+  width: 3.75rem;
+  height: 2.25rem;
+  font-size: 1.188rem;
+  font-weight: 700;
+}
+
+.skill_item button {
+  min-width: 2rem;
+  height: 2.125rem;
+  padding: 0 0.5rem;
+  font-size: 1.188rem;
+  line-height: 1;
+}
+
+/* ==========================================================================
+   8. VANTAGENS & IDIOMAS (16:9)
+   ========================================================================== */
+#advantages_section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  height: auto;
+}
+
+.advantages_section__table {
+  height: auto;
+  max-height: none;
+  overflow-y: visible;
+  padding: 0.25rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.feature__block {
+  display: grid;
+  grid-template-columns: minmax(11.25rem, 1.2fr) minmax(11.25rem, 1.4fr) auto 2.25rem;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.875rem;
+  background: rgba(15, 29, 64, 0.72);
+  border: 1px solid rgba(49, 60, 124, 0.7);
+  border-radius: 8px;
+}
+
+.feature__block:hover {
+  border: 1px solid var(--clr-primary);
+  border-image: none;
+  background: rgba(20, 40, 88, 0.85);
+}
+
+.feature__name {
+  font-size: 1.375rem;
+  letter-spacing: 0.6px;
+}
+
+.feature-input-text {
+  font-size: 0.969rem;
+  font-family: var(--ff-secondary);
+  padding: 0.438rem 0.75rem;
+  width: 100%;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.feature__block .dangerButton,
+.feature__block button {
+  min-width: 2.25rem;
+  height: 2.25rem;
+  padding: 0 0.625rem;
+  font-size: 1.063rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#languages-table {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  gap: 0.625rem;
+  max-height: 13.75rem;
+  width: 100%;
+  padding: 0.5rem 0;
+}
+
+#languages-table .textTrait {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.313rem 0.5rem;
+  background-color: rgba(19, 34, 65, 0.85);
+  border: 1px solid rgba(218, 165, 32, 0.65);
+  border-radius: 6px;
+}
+
+#languages-table .textTrait input {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  padding: 0.313rem 0.5rem;
+  font-size: 0.875rem;
+  border: none;
+  border-radius: 4px;
+}
+
+#languages-table .textTrait button {
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0;
+  font-size: 0.813rem;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   9. PODERES (Lista moderna + Modal "Adicionar Poder" 16:9 limpo)
+   ========================================================================== */
+#power_tab {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  height: auto;
+}
+
+#powers_table {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  overflow-y: visible;
+  padding: 0.25rem 0;
+  gap: 0.75rem;
+}
+
+.listed_power {
+  width: 100%;
+  margin: 0;
+  padding: 0.875rem 1rem;
+  border-radius: 10px;
+  row-gap: 0.625rem;
+  background: linear-gradient(180deg, rgba(16, 36, 82, 0.92) 0%, rgba(9, 20, 48, 0.96) 100%);
+  border: 1px solid rgba(218, 165, 32, 0.55);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.listed_power header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.listed_power__name {
+  font-size: 1.5rem;
+  letter-spacing: 0.7px;
+  color: #f8fafc;
+}
+
+.listed_power button {
+  font-size: 1.063rem;
+  padding: 0.375rem 1rem;
+  border-radius: 6px;
+}
+
+.listedPower__content {
+  width: 100%;
+  margin-left: 0;
+  gap: 0.5rem;
+}
+
+.listed_extras_flaws {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding-right: 0;
+}
+
+.listed_mod_item {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 0.313rem 1rem;
+  border-radius: 6px;
+  min-width: 6rem;
+}
+
+.--flat {
+  background-color: #eab308;
+  color: #090d16;
+}
+
+.--extra {
+  background-color: #22c55e;
+  color: #052e16;
+}
+
+.--flaw {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+.listed_option,
+.listed_multiPower,
+.listed_multiPower--disabled,
+.listed_AltEffect,
+.listed_AltEffect--disabled,
+.listed_trait {
+  font-size: 0.875rem;
+  padding: 0.25rem 0.625rem;
+  width: fit-content;
+  max-width: 100%;
+}
+
+/* Modal de Adicionar Poder / Vantagem (2 colunas limpas em 16:9) */
+.add_trait_modal {
+  display: grid;
+  grid-template-columns: minmax(360px, 45%) minmax(0, 1fr);
+  gap: 1rem;
+  width: min(92vw, 1180px);
+  height: min(78vh, 720px);
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.add_power__wrapper,
+.add_trait_wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  gap: 0.5rem;
+}
+
+.effect_tab_header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.375rem;
+  flex-shrink: 0;
+}
+
+.add_pwr__tab_btn,
+.add_power__selection {
+  padding: 0.438rem 0.625rem;
+  font-size: 1rem;
+  border-radius: 6px;
+}
+
+#add_trait__effects,
+#add_trait__powers,
+.add_trait_wrapper__list,
+.add_trait_wrapper__effect_list {
+  flex: 1;
+  min-height: 0;
+  max-height: none;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background-color: rgba(4, 9, 22, 0.75);
+  border-radius: 8px;
+}
+
+.effect_button__block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.313rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: 8px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.effect_button__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding-bottom: 0.25rem;
+}
+
+.effect_button__title {
+  font-size: 1.313rem;
+  line-height: 1.2;
+}
+
+.effect__costPerRank {
+  float: none;
+  padding-right: 0;
+  font-size: 0.906rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.effect_button__description {
+  font-size: 0.906rem;
+  line-height: 1.4;
+}
+
+/* Paginação compacta — nunca mais botões gigantes */
+.add_power__wrapper > footer.grid_column {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.power_page__buttons {
+  flex: 1;
+  margin: 0;
+  padding: 0.563rem 0.875rem;
+  font-size: 1.063rem;
+  border: 1px solid rgba(218, 165, 32, 0.6);
+  border-radius: 6px;
+}
+
+.add_trait_wrapper__description {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 1.125rem 1.375rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  background: rgba(13, 26, 66, 0.4);
+  border: 1px solid rgba(218, 165, 32, 0.35);
+  border-radius: 8px;
+  overflow-y: auto;
+}
+
+.powerView__subSectionTitle {
+  font-size: 1.1rem;
+  padding-right: 0.5rem;
+}
+
+.multiple_powers__header input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #ffe600;
+}
+
+.device_header select {
+  font-size: 0.95rem;
+  padding: 4px 8px;
+}
+
+.arrayList__block__list {
+  grid-template-columns: 4.5rem minmax(0, 1fr) 7.5rem;
+  gap: 0.625rem 0.75rem;
+  align-items: center;
+  padding: 0.625rem;
+}
+
+.arrayList__block__list > div:not(.listed_power) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.arrayList__block__list input[type="radio"],
+.arrayList__block__list input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #ffe600;
+  cursor: pointer;
+}
+
+.add_mod__button {
+  font-size: 1.05rem;
+  padding: 0.5rem 0.875rem;
+  margin: 0.25rem 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.add_mod__button img {
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: contain;
+}
+
+.mod_type__icon img {
+  width: 1.15rem;
+  height: 1.15rem;
+  object-fit: contain;
+}
+
+.modifier_container input[type="number"] {
+  width: 3rem;
+  text-align: center;
+}
+
+.modifier_block select {
+  font-size: 0.9rem;
+}
+
+/* Editor de Poder (Modal PowerElement) */
+.powerElement {
+  width: min(92vw, 1140px);
+  max-width: 100%;
+  max-height: calc(100vh - var(--menubar-height) - 7.5rem);
+  font-size: 0.938rem;
+  grid-template-columns: minmax(11.25rem, 1.6fr) repeat(4, minmax(6.25rem, 1fr));
+  gap: 0.625rem;
+  padding: 0.625rem;
+}
+
+.power_rank__block {
+  font-size: 1.063rem;
+}
+
+.power_rank__block .power_rank__total,
+.power_rank__total {
+  font-size: 1.375rem;
+  padding: 0.375rem 0.625rem;
+}
+
+.power_rank__input {
+  font-size: 2rem;
+  width: 5rem;
+  text-align: center;
+}
+
+.static_powerRank_block_items b {
+  font-size: 1.188rem;
+}
+
+.default_rank__input {
+  width: 3.875rem;
+  padding: 0.313rem 0.5rem;
+}
+
+.rank_field__block button {
+  padding: 0.313rem 0.75rem;
+}
+
+/* ==========================================================================
+   10. EQUIPAMENTOS, OFENSIVA, COMPLICAÇÕES, PESSOAL, PROGRESSÃO, CONFIG
+   ========================================================================== */
+#equipment_section,
+#offensive-section,
+#complications__body,
+.personal_tab,
+#progression_section,
+#configuration-section {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+#equipment_section {
+  height: auto;
+  row-gap: 0.75rem;
+}
+
+#equipment_section__header {
+  font-size: 1.375rem;
+}
+
+.equipments_container__list {
+  font-size: 1rem;
+}
+
+.--equip_modal button:not(.equip_listed__header) {
+  font-size: 0.938rem;
+}
+
+.add_equipment_modal {
+  width: min(92vw, 1160px);
+  height: min(78vh, 720px);
+  max-width: 100%;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.equip_modal__wrapper {
+  min-height: 0;
+  height: 100%;
+  gap: 0.75rem;
+}
+
+.equip_modal__description,
+.equip_list_column {
+  height: 100%;
+  max-height: 100%;
+}
+
+#offensive-section {
+  font-size: 1.188rem;
+}
+
+#offensive-section__table {
+  height: auto;
+  overflow-y: visible;
+}
+
+.offensive-section__table__range-section {
+  font-size: 1.375rem;
+}
+
+.offensive_item__benchmarks {
+  font-size: 0.875rem;
+}
+
+#complications__body__list,
+#journals__list {
+  height: auto;
+  overflow-y: visible;
+}
+
+.personal_tab {
+  grid-template-rows: auto auto;
+  gap: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+.personal-charInfo {
+  gap: 0.625rem 0.875rem;
+}
+
+.char-infos {
+  width: 100%;
+  height: 11.25rem;
+  padding: 0.5rem 0.625rem;
+  font-size: 0.875rem;
+}
+
+#configuration-section {
+  font-size: 1.188rem;
+  gap: 0.875rem;
+  max-width: 820px;
+  margin-top: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: rgba(13, 26, 66, 0.55);
+  border: 1px solid rgba(218, 165, 32, 0.4);
+  border-radius: 12px;
+}
+
+.config-Field fieldset input[type="number"] {
+  width: 4.25rem;
+}
+
+.config-container {
+  height: auto;
+  width: min(86vw, 660px);
+  max-width: 100%;
+}
+
+.config-modal__powerLevel {
+  font-size: 2rem !important;
+}
+
+.config-modal__powerPoints,
+#config_total_PP {
+  font-size: 1.125rem;
+}
+
+#skill_description_modal {
+  width: min(84vw, 780px);
+  height: min(65vh, 540px);
+}
+
+/* ==========================================================================
+   11. TELA NOVO PERSONAGEM (/config) — LAYOUT 16:9 EQUILIBRADO
+   ========================================================================== */
+#config_page {
+  position: relative;
+  top: 0;
+  left: auto;
+  right: auto;
+  height: 100%;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: minmax(380px, 520px) minmax(420px, 640px);
+  grid-template-rows: auto auto auto;
+  justify-content: center;
+  align-content: start;
+  gap: 1rem 1.5rem;
+  padding: 1rem 1.5rem 1.5rem;
+  background: radial-gradient(circle at top center, #0e1d44 0%, #050a18 75%);
+  font-size: 0.969rem;
+}
+
+#config_page__header {
+  grid-column: 1 / -1;
+  text-align: center;
+  gap: 0.375rem;
+}
+
+#config_page__header h1,
+#config_page__header h2 {
+  margin: 0;
+}
+
+#config_page__header span,
+#config_page__header p {
+  font-size: 1rem;
+  letter-spacing: 0.6px;
+}
+
+#config_page__options_block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  padding: 1.375rem 1.5rem;
+  background: rgba(13, 26, 66, 0.6);
+  border: 1px solid rgba(218, 165, 32, 0.4);
+  border-radius: 12px;
+  text-align: left;
+}
+
+.config_option__columns {
+  display: grid;
+  grid-template-columns: 10.313rem minmax(0, 1fr);
+  grid-auto-flow: initial;
+  align-items: center;
+  justify-content: stretch;
+  gap: 0.75rem;
+  text-align: left;
+}
+
+#config_page input[type="text"],
+#config_page select {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.906rem;
+}
+
+.config_option__numberInputBlock {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 0.5rem;
+}
+
+.config_option__numberInputBlock input {
+  width: 4.5rem;
+  padding: 0.375rem 0.5rem;
+  font-size: 1rem;
+}
+
+.config_option__numberInputBlock button {
+  width: 2.125rem;
+  height: 2.125rem;
+  padding: 0;
+  font-size: 1.125rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#config_option__info {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 0.875rem 1rem;
+}
+
+#config_option__info p {
+  margin: 0 0 0.375rem;
+}
+
+#config_option__totalPoints {
+  font-size: 1.5rem;
+  margin: 0.25rem 0 0;
+  padding: 0.625rem 0.875rem;
+  background: rgba(0, 133, 255, 0.14);
+  border: 1px solid rgba(0, 133, 255, 0.45);
+  border-radius: 8px;
+}
+
+#config_page__showcase {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 1.25rem 1.375rem;
+  background: rgba(13, 26, 66, 0.6);
+  border: 1px solid rgba(218, 165, 32, 0.4);
+  border-radius: 12px;
+}
+
+#config_page__showcase header {
+  font-size: 0.938rem;
+  text-align: center;
+}
+
+#config_page__showcase header span {
+  font-size: 1.375rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+#config_page__template_list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 0.625rem;
+  min-height: 16.25rem;
+  max-height: 48vh;
+  overflow-y: auto;
+  background: rgba(4, 9, 22, 0.65);
+  border-radius: 8px;
+}
+
+.config_page__template_item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.375rem 0.75rem;
+  padding: 0.75rem 0.875rem;
+  border-radius: 8px;
+}
+
+.config_page__template_item div:first-of-type {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.625rem;
+  padding-bottom: 0.375rem;
+}
+
+.config_page__template_item span {
+  font-size: 1.5rem;
+}
+
+.config_page__template_item p {
+  grid-column: 1 / -1;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0.25rem 0 0;
+  color: #e2e8f0;
+}
+
+.config_page__template_item input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+  accent-color: #ffe600;
+}
+
+#config_page > button,
+#config_page .homePageButtons {
+  font-size: 1.375rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+}
+
+/* ==========================================================================
+   12. HOME PAGE & QUIZ (16:9)
+   ========================================================================== */
+#homePage {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(15rem, 340px));
+  grid-template-rows: auto auto auto;
+  row-gap: 1.25rem;
+  column-gap: 1.375rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+  align-content: center;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+.home-header {
+  grid-column: 1 / -1;
+  padding-top: 0;
+  font-size: 1.438rem;
+}
+
+.home-header img {
+  width: min(440px, 80vw);
+  height: auto;
+}
+
+.homeOptionGrid {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid rgba(218, 165, 32, 0.45);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.homeOptionGrid p {
+  font-size: 1rem;
+  line-height: 1.55;
+  padding: 1.125rem 1.25rem;
+  margin: 0;
+}
+
+.homePageButtons,
+.homePageValidBt,
+.homePageInvalidBt {
+  font-size: 1.875rem;
+  padding: 0.875rem 1.125rem;
+}
+
+.homePage-footer {
+  grid-column: 1 / -1;
+  width: fit-content;
+  max-width: 100%;
+  justify-self: center;
+}
+
+.homePage-footer .homePageButtons {
+  font-size: 1.188rem;
+  padding: 0.625rem 1.5rem;
+  border-radius: 8px;
+}
+
+#quiz_page {
+  position: relative;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  padding: 1rem 1.5rem;
+}
+
+#quiz_header {
+  font-size: clamp(1.5rem, 2.2vw, 2.125rem);
+}
+
+.quiz_choice__title {
+  font-size: 1.25rem;
+}
+
+/* ==========================================================================
+   13. MODAIS GERAIS (Extração, Importação, Validação, Ajuda)
+   ========================================================================== */
+.modal {
+  position: fixed;
+  top: var(--menubar-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: calc(100vh - var(--menubar-height));
+  height: calc(100dvh - var(--menubar-height));
+  z-index: 9000;
+  padding: 0.875rem;
+}
+
+.modal-content {
+  max-width: 94%;
+  max-height: calc(100% - 1.25rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #081022;
+  border: 1px solid rgba(218, 165, 32, 0.6);
+  border-radius: 12px;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.85);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 1.375rem;
+  padding: 0.625rem 1.125rem;
+  flex-shrink: 0;
+  border-radius: 10px 10px 0 0;
+  text-align: left;
+}
+
+.modal-header .modal-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.modal-header button {
+  float: none;
+  flex-shrink: 0;
+  width: 1.875rem;
+  height: 1.875rem;
+  padding: 0;
+  font-size: 0.938rem;
+  margin-right: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-body {
+  padding: 0.875rem 1.125rem;
+  overflow-y: auto;
+  min-height: 0;
+  flex: 1;
+}
+
+#extraction_modal {
+  width: min(92vw, 1140px);
+  max-width: 100%;
+  max-height: calc(100vh - var(--menubar-height) - 6.875rem);
+  overflow-y: auto;
+  padding: 0.75rem;
+}
+
+#extraction_options__selection_block {
+  width: 100%;
+  gap: 1rem;
+}
+
+#store_options__block button {
+  font-size: 1.063rem;
+  padding: 0.563rem 0.875rem;
+}
+
+.extractPreview {
+  width: 100%;
+  height: min(46vh, 440px);
+  grid-template-columns: minmax(13.75rem, 34%) minmax(0, 1fr);
+}
+
+.extractPreview textarea {
+  font-size: 0.844rem;
+  width: 100%;
+  padding: 0.625rem;
+}
+
+#import_modal {
+  width: min(86vw, 680px);
+  max-width: 100%;
+  height: auto;
+  max-height: 78vh;
+}
+
+#imported_modal__title,
+#imported_itens__section .listed_exp_imp_char,
+.import_button {
+  font-size: 1.125rem;
+}
+
+#validation-panel-tab {
+  width: min(88vw, 960px);
+  max-width: 100%;
+}
+
+.modal-content:has(#panel__sheet_modal) {
+  max-width: min(92vw, 960px);
+}
+
+.behindTheMask header {
+  font-size: 1.188rem;
+}
+
+/* ==========================================================================
+   14. BREAKPOINTS (NOTEBOOKS COMPACTOS, TABLETS E MOBILE)
+   ========================================================================== */
+@media (max-width: 1280px) {
+  #characterPage--panelFull {
+    grid-template-columns: minmax(0, 1fr) minmax(350px, 38%);
+  }
+
+  #config_page {
+    grid-template-columns: minmax(320px, 1fr) minmax(340px, 1fr);
+    padding: 1.125rem 1.25rem 1.75rem;
+  }
+}
+
+@media (max-width: 1120px) {
+  .portfolio-header {
+    grid-template-columns: auto minmax(12.5rem, 1fr) auto;
+    row-gap: 0.5rem;
+  }
+
+  .port-character-points {
+    justify-self: end;
+  }
+
+  .port-character-errors {
+    grid-column: 1 / 3;
+    justify-content: flex-start;
+  }
+
+  .port-options {
+    grid-column: 3 / 4;
+  }
+
+  .defenses-section__activeDefense,
+  #defenses-section__passiveDefenses {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Botão flutuante para abrir/fechar a ficha resumida no celular/tablet */
+.mobile-sheet-fab {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .mobile-sheet-fab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    position: fixed;
+    right: 14px;
+    bottom: 14px;
+    z-index: 85;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #ffe600 0%, #eab308 100%);
+    color: #060b18;
+    border: 2px solid #fef08a;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75);
+  }
+
+  .mobile-sheet-fab:hover {
+    background: linear-gradient(180deg, #fef08a 0%, #facc15 100%);
+    color: #060b18;
+  }
+
+  #characterPage--panelLess {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #characterPage--panelLess > #characterPage__sidePanel {
+    display: none;
+  }
+
+  #characterPage--panelFull {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #characterPage--panelFull > #characterPage__sidePanel {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 75;
+    border-left: none;
+    box-shadow: none;
+  }
+
+  #characterPage--panelFull #sidePanel__hideButton {
+    display: none;
+  }
+
+  #ability__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #homePage {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  #config_page {
+    grid-template-columns: 1fr;
+  }
+
+  .add_trait_modal {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 0.85fr);
+    height: 100%;
+  }
+
+  .extractPreview {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: 320px;
+  }
+
+  #extraction_options__selection_block {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   15. VERSÃO MOBILE / TELEFONE (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+
+  :root {
+    --menubar-height: 46px;
+  }
+
+  /* Evitar auto-zoom do iOS em inputs */
+  input[type="text"],
+  input[type="number"],
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  /* Header do Portfólio compacto no telefone */
+  .portfolio-header {
+    grid-template-columns: 1fr auto;
+    padding: 8px 10px;
+    gap: 8px;
+    min-height: 0;
+  }
+
+  .portfolio-header > section:first-child {
+    display: none;
+  }
+
+  .port-characters {
+    grid-column: 1 / -1;
+    gap: 6px;
+  }
+
+  .character-selection {
+    flex: 1 1 160px;
+    max-width: none;
+    padding: 6px 10px;
+  }
+
+  .listed_char__options {
+    width: 38px;
+    height: 38px;
+  }
+
+  .port-character-points {
+    grid-column: 1 / 2;
+    justify-self: start;
+    font-size: 18px;
+  }
+
+  .port-character-errors {
+    grid-column: 1 / 2;
+    justify-content: flex-start;
+    font-size: 14px;
+  }
+
+  .port-options {
+    grid-column: 2 / 3;
+    grid-row: 2 / 4;
+    align-self: center;
+  }
+
+  .char_header__port_button {
+    padding: 8px 10px;
+  }
+
+  .char_header__port_button img,
+  .char_header__port_button_img {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Abas deslizáveis por toque */
+  #characterPage__header {
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+  }
+
+  .header__button,
+  .header__button--selected {
+    flex: 0 0 78px;
+    padding: 6px 4px 5px;
+    font-size: 13px;
+    scroll-snap-align: start;
+  }
+
+  .header__button__icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  #header__button__description {
+    font-size: 12.5px;
+    padding: 5px 10px;
+  }
+
+  .Tab-Content {
+    padding: 12px 10px 76px;
+  }
+
+  /* Habilidades 2x4 no celular */
+  #ability__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 6px;
+  }
+
+  .ability_field {
+    padding: 10px 8px;
+    row-gap: 8px;
+    column-gap: 6px;
+  }
+
+  .ability_field__header {
+    font-size: 18px;
+    padding: 4px 6px;
+  }
+
+  .ability_field input[type="number"],
+  .ability_field--disabled {
+    width: 64px;
+    height: 48px;
+    font-size: 28px !important;
+  }
+
+  .ability_field__buttonGrid button {
+    width: 34px;
+    height: 28px;
+    font-size: 18px;
+  }
+
+  .ability_field__nullBlock,
+  .ability_field__pointsBlock {
+    font-size: 13.5px;
+  }
+
+  /* Defesas em coluna única com título horizontal no topo */
+  .defenses-section__activeDefense,
+  #defenses-section__passiveDefenses {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .defense_comp,
+  .defense_comp--invalid {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+
+  .defense_comp__header {
+    writing-mode: horizontal-tb;
+    transform: none;
+    padding: 6px 10px;
+    font-size: 18px;
+    border-radius: 8px 8px 0 0;
+  }
+
+  .defense_comp__body {
+    border-radius: 0 0 8px 8px;
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+
+  .defense_comp__totalInput {
+    width: 48px;
+    height: 40px;
+    font-size: 20px !important;
+  }
+
+  .defense_comp__abilityRank {
+    width: 48px;
+    height: 38px;
+    font-size: 20px;
+  }
+
+  .defense_comp__totalText {
+    font-size: 26px;
+  }
+
+  #toughness_section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-radius: 0 0 8px 8px;
+    padding: 10px;
+    font-size: 15px;
+  }
+
+  #toughness__total {
+    grid-column: 1 / -1;
+    font-size: 28px;
+    padding: 6px 14px;
+  }
+
+  /* Perícias com rolagem horizontal suave sem esmagar colunas */
+  #skills_section {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #skill_table,
+  #skill_body {
+    min-width: 520px;
+    grid-template-columns: minmax(120px, 1.8fr) 44px 124px 46px minmax(85px, 1.2fr) 48px 34px;
+    font-size: 15px;
+  }
+
+  .skill_item {
+    font-size: 15.5px;
+  }
+
+  .skill_item input[type="number"] {
+    width: 46px;
+    height: 32px;
+    font-size: 16px !important;
+  }
+
+  /* Vantagens empilhadas no celular */
+  .feature__block {
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .feature__name {
+    font-size: 18px;
+  }
+
+  .feature-input-text {
+    grid-column: 1 / -1;
+  }
+
+  #languages-table {
+    grid-template-columns: 1fr;
+    max-height: none;
+  }
+
+  /* Poderes no celular */
+  .listed_power {
+    padding: 12px;
+  }
+
+  .listed_power header {
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+  }
+
+  .listed_power__name {
+    grid-column: 1 / -1;
+    font-size: 20px;
+  }
+
+  .listed_mod_item {
+    font-size: 13px;
+    padding: 4px 10px;
+    min-width: 72px;
+  }
+
+  /* Home, Config e Quiz no celular */
+  #homePage {
+    grid-template-columns: 1fr;
+    padding: 16px 14px 28px;
+    gap: 16px;
+    align-content: start;
+  }
+
+  .home-header img {
+    width: min(280px, 78vw);
+  }
+
+  .homePageButtons,
+  .homePageValidBt,
+  .homePageInvalidBt {
+    font-size: 22px;
+    padding: 12px 14px;
+  }
+
+  #config_page {
+    grid-template-columns: 1fr;
+    padding: 14px 12px 28px;
+    gap: 14px;
+  }
+
+  #config_page__options_block,
+  #config_page__showcase {
+    padding: 14px;
+  }
+
+  .config_option__columns {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  #config_page__template_list {
+    max-height: 42vh;
+  }
+
+  #configuration-section {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+
+  /* Modais em tela cheia abaixo da barra superior no telefone */
+  .modal {
+    top: var(--menubar-height);
+    height: calc(100vh - var(--menubar-height));
+    height: calc(100dvh - var(--menubar-height));
+    padding: 0;
+  }
+
+  .modal-content {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 0;
+    border: none;
+  }
+
+  .modal-header {
+    border-radius: 0;
+    font-size: 18px;
+    padding: 10px 14px;
+  }
+
+  .modal-header button {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .modal-body {
+    padding: 10px 12px;
+  }
+
+  .add_trait_modal,
+  .add_equipment_modal {
+    width: 100%;
+    height: 100%;
+  }
+
+  .equip_modal__wrapper {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  .powerElement {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+    max-height: none;
+    padding: 6px 2px 16px;
+  }
+
+  .powerElement > * {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    min-width: 0;
+  }
+
+  .powerElement .power_header__title_block,
+  .powerElement .power_rank__container,
+  .powerElement .device_header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    height: auto;
+    padding: 4px 0;
+  }
+
+  .powerElement .power_totalSpent {
+    margin: 2px 0;
+    padding: 8px 12px;
+  }
+
+  .powerElement > div:empty {
+    display: none;
+  }
+
+  .powerElement .powerList__block {
+    min-height: 120px;
+    max-height: none;
+  }
+
+  .powerElement .powerList__block__list,
+  .powerElement .arrayList__block__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+    max-height: none;
+    overflow-y: visible;
+  }
+
+  .powerElement .arrayList__block__list > div:not(.listed_power) {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 6px 10px;
+    background: rgba(8, 16, 36, 0.8);
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  .powerElement .grid_column {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: space-between;
+  }
+
+  .powerElement .grid_column > * {
+    flex: 1 1 90px;
+    min-width: 0;
+  }
+
+  .powerElement input[type="text"],
+  .powerElement select {
+    width: 100%;
+  }
+
+  .powerElement .benefits_block,
+  .powerElement .impervious_defense__block {
+    margin: 0 !important;
+    padding: 10px 12px;
+  }
+
+  .powerElement .impervious_defense__block {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .powerElement .modifier_list,
+  .powerElement .modifier_list--invalid {
+    padding: 4px 0;
+  }
+
+  .powerElement .add_mod__button {
+    font-size: 16px;
+    padding: 8px 12px;
+    width: 100%;
+  }
+
+  .powerElement .modifier_list > .modifier_block,
+  .powerElement .modifier_list--invalid > .modifier_block {
+    display: none;
+  }
+
+  .powerElement .modifier_container {
+    min-height: 60px;
+    max-height: none;
+    overflow: visible;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .powerElement .modifier_container .modifier_block {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 10px;
+    background: rgba(6, 12, 28, 0.78);
+    border: 1px solid rgba(218, 165, 32, 0.35);
+    border-radius: 6px;
+    overflow: visible;
+  }
+
+  .powerElement .modifier_container .modifier_block input[type="text"] {
+    width: 100%;
+    padding: 6px 8px;
+  }
+
+  .powerElement .modifier_container .modifier_block input[type="number"] {
+    width: 48px;
+    height: 32px;
+    padding: 2px 4px;
+  }
+
+  .powerElement .modifier_container .modifier_block fieldset {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .powerElement .modifier_container .modifier_block button {
+    min-width: 30px;
+    height: 30px;
+    padding: 0 8px;
+  }
+
+  #extraction_modal,
+  #import_modal,
+  #validation-panel-tab,
+  #skill_description_modal {
+    width: 100%;
+    max-height: none;
+  }
+
+  #sidePanel__body {
+    padding: 6px;
+    padding-bottom: 64px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+  html {
+    font-size: 13px;
+  }
+}

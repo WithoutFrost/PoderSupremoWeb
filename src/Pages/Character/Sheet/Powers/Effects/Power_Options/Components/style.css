@@ -1,0 +1,20 @@
+.effect_option__block {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(3, 20%) 28% 5%;
+    align-items: center;
+}
+.effect_option__block:hover {
+    border-width: 1px;
+    border-style: solid;
+    border-image: linear-gradient(
+        to left, 
+        rgba(0, 0, 0, 0.25) 1%, 
+        var(--clr-primary) 50%, 
+        rgba(0, 0, 0, 0.25) 100%) 100% 0 100% 0/3px 0 3px 0 stretch;   
+}
+
+.effectOption_benefits {
+    padding-left: 0.5vw;
+    font-size: 1vw;
+}

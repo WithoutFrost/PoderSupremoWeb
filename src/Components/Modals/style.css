@@ -1,0 +1,100 @@
+.modal {
+    position: fixed;
+    left: 0;
+    top: var(--menubar-height);
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 200; /* Sit on top */
+    width: 100%; /* Full width */
+    height: calc(100% - var(--menubar-height)); /* Full height below menu bar */
+    overflow: auto; /* Enable scroll if needed */
+    color: #eee;
+}
+
+.modal-content {
+    min-width: 50%;
+    /* background-image: var(--clr-bg-gradient-top-bot); */
+    background-color: #001;
+    border-radius: 10px;
+    text-align: left;
+    font-style: normal;
+    border: 2px solid var(--clr-tertiary);
+}
+
+.modal-header, .modal-footer {
+    padding: 0.5vh 0;
+    text-align: center;
+    color: black;
+    z-index: 97;
+}
+
+.modal-header {
+    font-size: 2vw;
+    font-weight: bold;
+    border-radius: 8px 8px 0 0;
+    background-color: var(--clr-primary-drkst);
+}
+
+.modal-header button {
+    float: right;
+    margin-right: 1vw;
+    border-radius: 6px;
+}
+
+.modal-body {
+    padding: 0.5vh 0.5vw;
+    border-top: 2px solid #eee;
+}
+
+.modal-footer {
+    border-radius: 0 0 8px 8px;
+}
+
+/* Footer com apenas uma opção */
+.modal-footer button {
+    border-top: 2px solid #eee;
+    width: 95%;
+    border-radius: 0 0 10px 10px;
+}
+.modal-footer button:hover { 
+    font-weight: bold; 
+}
+
+/***************************************************/
+/* Modais de Adicionar Vantagens, Poderes e afins. */
+/***************************************************/
+.add_trait_modal {
+    display: flex;
+    width: 80vw;
+    height: 80vh;
+    font-weight: normal;
+}
+.add_trait_wrapper { width: 50%; }
+
+/* Container de Adicionar Itens */
+.add_trait_wrapper__list { max-height: 95%; }
+/* Container de Adicionar Poderes */
+
+.add_trait_wrapper__list, .add_trait_wrapper__effect_list {
+    display: grid;
+    align-content: flex-start;
+    overflow-y: auto;
+    border-radius: 6px;
+}
+
+.add_trait_wrapper__description {
+    font-size: var(--fs-primary);
+    /* height: 90%; */
+    width: 50%;
+    padding: 0.6vw;
+    overflow-y: auto;
+    text-align: left;
+    border: 2px solid var(--clr-tertiary);
+    border-radius: 6px;
+    color: #EEEEEd;
+}

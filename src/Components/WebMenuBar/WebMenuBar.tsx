@@ -36,9 +36,9 @@ const SHEET_TABS = [
   { num: 11, label: 'Configuração' },
 ];
 
-const ZOOM_STORAGE_KEY = 'poder-supremo-web:ui-zoom-v4';
+const ZOOM_STORAGE_KEY = 'poder-supremo-web:ui-zoom-v5';
 const ZOOM_STEPS = [0.8, 0.9, 1, 1.1, 1.2, 1.35];
-const DEFAULT_ZOOM = 1;
+const DEFAULT_ZOOM = 1.2;
 
 export default function WebMenuBar(): React.ReactElement {
   const menuState = useSyncExternalStore(subscribeWebMenuState, getWebMenuState);
@@ -67,7 +67,7 @@ export default function WebMenuBar(): React.ReactElement {
 
   const stepZoom = (delta: number) => {
     const idx = ZOOM_STEPS.indexOf(uiZoom);
-    const nextIdx = Math.min(ZOOM_STEPS.length - 1, Math.max(0, (idx === -1 ? 2 : idx) + delta));
+    const nextIdx = Math.min(ZOOM_STEPS.length - 1, Math.max(0, (idx === -1 ? 4 : idx) + delta));
     setUiZoom(ZOOM_STEPS[nextIdx]);
   };
 
@@ -408,7 +408,7 @@ export default function WebMenuBar(): React.ReactElement {
             type="button"
             className="web-menubar__zoom-val"
             onClick={() => setUiZoom(DEFAULT_ZOOM)}
-            title="Resetar escala para o padrão (100%)"
+            title="Resetar escala para o padrão (120%)"
           >
             {Math.round(uiZoom * 100)}%
           </button>
